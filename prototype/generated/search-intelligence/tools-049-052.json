@@ -1,0 +1,512 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "提分计划表",
+        "一周冲刺安排",
+        "每日补弱任务表",
+        "七天行动方案",
+        "短期提分排课",
+        "提分日历",
+        "周度补强计划"
+      ],
+      "concepts": [
+        "提分计划",
+        "每日任务",
+        "训练量",
+        "复盘检测",
+        "补弱",
+        "短期冲刺",
+        "阶段安排"
+      ],
+      "id": "S09",
+      "intentPhrases": [
+        "诊断完不会排每天",
+        "知道弱项但没行动",
+        "把补弱拆成每天任务",
+        "一周该怎么安排",
+        "每天练多少才合适",
+        "不知道每天做啥提分",
+        "诊断结果怎么落地",
+        "短期冲刺怎么排"
+      ],
+      "nextToolIds": [
+        "S05",
+        "H03",
+        "S10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "S05"
+          ],
+          "query": "把弱项拆成每天的具体任务和检测，一周内能看到进度",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S08",
+            "H03"
+          ],
+          "query": "这孩子哪弱我都知道了，可每天到底让他练啥咋整啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S08",
+            "H03"
+          ],
+          "query": "月考诊断完短板，家长问我接下来一周怎么带他练，我还没头绪",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "H03"
+          ],
+          "query": "手里有份个人试卷诊断，想顺着排成接下来七天每天该做的事",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "S10"
+          ],
+          "query": "诊断做完了，能不能帮我排成一周的每日安排",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S05",
+            "H03",
+            "S07"
+          ],
+          "query": "每次找出问题就放着了，学生过几天又忘，缺个能盯每天练的东西",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "H03"
+          ],
+          "query": "帮我整个7天提分plam，每天任务和量写清楚",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "H03",
+            "S10"
+          ],
+          "query": "先把诊断排成一周计划，再配上每天的错题变式和个性化作业",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S06",
+        "S07",
+        "S08",
+        "S10",
+        "S05",
+        "H03"
+      ]
+    },
+    {
+      "aliases": [
+        "考前必看清单",
+        "抢分清单",
+        "冲刺重点表",
+        "考前取舍单",
+        "临场提分策略",
+        "必拿分清单",
+        "考前急救包"
+      ],
+      "concepts": [
+        "考前抢分",
+        "必拿分",
+        "风险点",
+        "时间分配",
+        "临场策略",
+        "取舍",
+        "冲刺清单"
+      ],
+      "id": "S10",
+      "intentPhrases": [
+        "考前不知道先看啥",
+        "时间不够怎么取舍",
+        "哪些分必须拿到手",
+        "临场怎么多抢分",
+        "考前几天怎么安排",
+        "容易丢分的点在哪",
+        "冲刺重点怎么定",
+        "帮我列个考前清单"
+      ],
+      "nextToolIds": [
+        "S03",
+        "D06",
+        "E05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "S09",
+            "S06"
+          ],
+          "query": "考前帮我理出哪些分必须拿、哪些先放掉，每块大概花多久",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "S06",
+            "D06"
+          ],
+          "query": "还有三天就考了，这一堆东西咋看得完啊，帮我捋捋重点",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "E05",
+            "D06"
+          ],
+          "query": "班里几个孩子考前发慌，家长也问重点，我想给份清楚的取舍和应对",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S03",
+            "E05"
+          ],
+          "query": "手上有上次诊断和错题，想据此做份考前优先看的清单",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "S09",
+            "S06"
+          ],
+          "query": "马上期末了，帮我列份考前优先级，哪些分先抓",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "S09",
+            "D06"
+          ],
+          "query": "每次考前复习都贪多，重点没抓住，时间全砸低分项上了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "S06",
+            "D06"
+          ],
+          "query": "给我整个考前qiang分list，把必拿的圈出来",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S03",
+            "E05",
+            "S09",
+            "D06"
+          ],
+          "query": "先出考前抢分清单，再把必拿分的得分点和配套变式一起整好",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S09",
+        "S03",
+        "S01",
+        "E05",
+        "S06",
+        "D06"
+      ]
+    },
+    {
+      "aliases": [
+        "学生画像",
+        "学情画像",
+        "学生综合分析",
+        "学生能力侧写",
+        "个性化学生档案",
+        "学生情况摸底",
+        "学生全貌报告"
+      ],
+      "concepts": [
+        "学生画像",
+        "优势短板",
+        "学习习惯",
+        "学习动机",
+        "个性分析",
+        "综合诊断",
+        "支持建议"
+      ],
+      "id": "G01",
+      "intentPhrases": [
+        "对学生只有模糊印象",
+        "想全面看清一个孩子",
+        "把零散观察整合起来",
+        "学生到底卡在哪了",
+        "给学生做综合分析",
+        "优缺点动机一起梳理",
+        "画像化了解学生",
+        "摆脱凭印象判断"
+      ],
+      "nextToolIds": [
+        "G02",
+        "G05",
+        "G04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G02",
+            "S06",
+            "G04"
+          ],
+          "query": "把一个学生的优势短板、习惯和动机整理成一份清楚的画像",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G02",
+            "S06",
+            "G05"
+          ],
+          "query": "这孩子我总觉得哪儿不对劲又说不上来，帮我捋一捋",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G04",
+            "S06",
+            "F03"
+          ],
+          "query": "开家长会前想对几个重点关注的学生有个完整判断，不能只凭印象",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "G02",
+            "G04"
+          ],
+          "query": "手里有这学期几次成绩和作业记录，想据此给这孩子做个全面的画像",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G02",
+            "S06",
+            "G04"
+          ],
+          "query": "帮我对一个学生做综合分析，各方面都覆盖到",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G04",
+            "F08",
+            "G02"
+          ],
+          "query": "每次写评语或谈心都只能凭感觉，缺一份能看清全貌的东西",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G02",
+            "S06",
+            "G05"
+          ],
+          "query": "给班里这小孩做个learnng profile，优缺点和动机都要",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "G05",
+            "G04",
+            "G02",
+            "S06"
+          ],
+          "query": "先给学生出一份学习画像，再顺短板排帮扶方案和成长报告",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G02",
+        "S06",
+        "G04",
+        "G05",
+        "G06",
+        "E10"
+      ]
+    },
+    {
+      "aliases": [
+        "习惯诊断",
+        "学法体检",
+        "学习方法分析",
+        "习惯问题排查",
+        "假努力检测",
+        "低效学习排查",
+        "用功不出分诊断"
+      ],
+      "concepts": [
+        "学习习惯",
+        "时间管理",
+        "专注力",
+        "复习方法",
+        "作业习惯",
+        "假努力",
+        "学法问题"
+      ],
+      "id": "G02",
+      "intentPhrases": [
+        "成绩上不去查习惯",
+        "看着用功就是不出分",
+        "是不是在假努力",
+        "时间花得多没效果",
+        "复习和作业习惯怎样",
+        "注意力是不是有问题",
+        "哪个习惯拖了后腿",
+        "学习方法有没有问题"
+      ],
+      "nextToolIds": [
+        "G01",
+        "G05",
+        "G03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "S06",
+            "G05"
+          ],
+          "query": "分析一个孩子的时间安排、专注、复习和写作业，指出哪方面在拖后腿",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "S06",
+            "G03"
+          ],
+          "query": "这孩子天天学到很晚可成绩就是不涨，是不是方法不对，帮我看看",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "S06",
+            "F10"
+          ],
+          "query": "家长说孩子在家很用功，可作业和考试老出问题，我想先排查是不是习惯的事",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "G01",
+            "H06"
+          ],
+          "query": "手边有这阵子的作业记录和几次小测，想据此看看他哪方面习惯有问题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "G05",
+            "S06"
+          ],
+          "query": "帮我诊断下这个孩子平时怎么学的，哪块方法需要改",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "G01",
+            "S04"
+          ],
+          "query": "成绩总在原地，分不清是知识点不会还是方法拖后腿，头疼",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "S06",
+            "G03"
+          ],
+          "query": "帮我查下这孩子学法有没问题，是不是假努立",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "G05",
+            "G03",
+            "G01",
+            "S06"
+          ],
+          "query": "先做一份学习习惯诊断，再据此排帮扶方案，并准备一次谈心提纲",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G01",
+        "S06",
+        "G05",
+        "G03",
+        "G08",
+        "S04"
+      ]
+    }
+  ]
+}

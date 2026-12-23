@@ -1,0 +1,480 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "没动力学生怎么谈",
+        "学习劲头面谈清单",
+        "厌学学生沟通问题",
+        "提不起劲谈话框架",
+        "学习意愿个别谈话",
+        "鼓劲谈话问题设计",
+        "不想学学生聊天话术",
+        "动力激发面谈提纲"
+      ],
+      "concepts": [
+        "学习动机",
+        "访谈提纲",
+        "低压力提问",
+        "行动约定",
+        "倾听追问",
+        "谈心话术",
+        "厌学归因"
+      ],
+      "id": "G03",
+      "intentPhrases": [
+        "不知道怎么开口聊",
+        "怕一谈就变说教",
+        "学生提不起劲",
+        "想问出真实原因",
+        "手上有厌学学生",
+        "不知道先问什么",
+        "谈完没有后续",
+        "怕伤学生自尊",
+        "成绩下滑没动力"
+      ],
+      "nextToolIds": [
+        "G05",
+        "G01",
+        "F02"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G01"
+          ],
+          "query": "帮我准备一份能让厌学学生开口的谈话问题",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G07"
+          ],
+          "query": "班里那个孩子一点劲都提不起来，咋跟他聊啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G07",
+            "G02"
+          ],
+          "query": "这学期有个学生上课老是趴着，作业也不交",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "G02"
+          ],
+          "query": "手上记录了他最近三周课堂表现和两次月考分数，想约他面谈",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G01"
+          ],
+          "query": "有个学生完全不想学，需要个一对一谈话思路",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G09"
+          ],
+          "query": "每次找没劲的学生谈话都变成我一个人在说，根本问不出东西",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G05"
+          ],
+          "query": "学生不想学，给个谈心提冈呗",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "G05",
+            "G01"
+          ],
+          "query": "先弄一套跟没动力学生聊的问题，聊完再帮他定每周小目标和检查节点",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G08",
+        "G01",
+        "G02",
+        "G07",
+        "G05",
+        "F02"
+      ]
+    },
+    {
+      "aliases": [
+        "学期成长总结",
+        "学生个人小结",
+        "阶段表现汇总",
+        "一学期回顾报告",
+        "成长情况报告",
+        "学生表现梳理",
+        "学期成长档案",
+        "个人成长综述"
+      ],
+      "concepts": [
+        "成长报告",
+        "学期表现",
+        "进步梳理",
+        "下一步建议",
+        "行为参与",
+        "阶段总结"
+      ],
+      "id": "G04",
+      "intentPhrases": [
+        "学期末要写总结",
+        "平时记录太零散",
+        "想呈现一学期变化",
+        "需要成长方面报告",
+        "材料东一块西一块",
+        "想汇总学业和表现",
+        "进步不知道怎么写",
+        "家长想看孩子成长"
+      ],
+      "nextToolIds": [
+        "F08",
+        "F03",
+        "G10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F08",
+            "G01"
+          ],
+          "query": "想给每个学生出一份本学期进步和变化的总结材料",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G10",
+            "E10"
+          ],
+          "query": "这学期一堆零碎表现，咋拢成一份完整的呀",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G10",
+            "F08"
+          ],
+          "query": "快放假了，学校要求每个学生交一份本学期成长方面的材料",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "E10"
+          ],
+          "query": "手里有他这学期月考成绩、课堂表现和几次活动记录，想汇总",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G10",
+            "F08"
+          ],
+          "query": "班里每个学生都要一份阶段性表现小结",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G10",
+            "G07"
+          ],
+          "query": "平时表现东记一点西记一点，到学期末拼不出完整样子",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F08",
+            "F03"
+          ],
+          "query": "学生这学期成长report咋整",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F03",
+            "F08"
+          ],
+          "query": "先做每个学生的学期成长报告，再生成给家长的成绩沟通材料",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G01",
+        "G10",
+        "F07",
+        "F08",
+        "F03",
+        "E10"
+      ]
+    },
+    {
+      "aliases": [
+        "后进生帮扶计划",
+        "学困生转化方案",
+        "落后学生提升计划",
+        "个别辅导方案设计",
+        "帮扶措施清单",
+        "后进生转化计划",
+        "一对一个别帮扶",
+        "提分帮扶方案"
+      ],
+      "concepts": [
+        "帮扶方案",
+        "后进生转化",
+        "可追踪目标",
+        "检查节点",
+        "分层措施",
+        "责任分工",
+        "落地抓手"
+      ],
+      "id": "G05",
+      "intentPhrases": [
+        "帮扶目标太虚",
+        "后进生怎么拉一把",
+        "定了计划没法追踪",
+        "不知道从哪入手帮",
+        "想写可检查的目标",
+        "学困生转化没抓手",
+        "一对一辅导没思路",
+        "成绩差的不知道怎么帮"
+      ],
+      "nextToolIds": [
+        "S09",
+        "H03",
+        "G03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S09",
+            "G01"
+          ],
+          "query": "想给后进生写一份有目标有检查节点的提升计划",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G03",
+            "S06"
+          ],
+          "query": "班里几个跟不上的，帮扶计划咋定得能落地",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "G02"
+          ],
+          "query": "每次帮扶计划都写提高成绩，到期末根本看不出效果",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07"
+          ],
+          "query": "有这个学生这学期几次大考分数和作业批改记录，想定个帮扶计划",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G03",
+            "S09"
+          ],
+          "query": "几个学生一直垫底，想出份能追踪的提升方案",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S09",
+            "G01"
+          ],
+          "query": "帮扶目标每次都写得太虚，到期末根本不知道有没有效果",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G03",
+            "H03"
+          ],
+          "query": "后进生帮扶放案怎么弄",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S09",
+            "H03"
+          ],
+          "query": "先出一份学困生帮扶方案，再把他每天的任务排进一周计划",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G03",
+        "G01",
+        "G02",
+        "S06",
+        "S07",
+        "H03",
+        "S09"
+      ]
+    },
+    {
+      "aliases": [
+        "优等生拔高计划",
+        "尖子生拓展方案",
+        "培优方案设计",
+        "学霸挑战任务",
+        "学有余力拓展计划",
+        "尖子生进阶方案",
+        "优秀生拔高任务",
+        "培优拔高设计"
+      ],
+      "concepts": [
+        "培优拔高",
+        "挑战性任务",
+        "项目拓展",
+        "竞赛建议",
+        "尖子生培养",
+        "分层进阶"
+      ],
+      "id": "G06",
+      "intentPhrases": [
+        "尖子生吃不饱",
+        "优秀生重复刷题",
+        "不知道怎么加难度",
+        "想给学有余力加任务",
+        "培优没有抓手",
+        "优秀生缺少挑战",
+        "拔高不知道往哪拔",
+        "竞赛拓展怎么安排"
+      ],
+      "nextToolIds": [
+        "H09",
+        "E05",
+        "S08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S08",
+            "H09"
+          ],
+          "query": "想给班里尖子生安排有挑战的拓展任务和目标",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E05",
+            "P07"
+          ],
+          "query": "几个学霸刷题刷腻了，咋给他们加点难度",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H09",
+            "S05"
+          ],
+          "query": "班里前几名每次都满分，上课讲的他们早会了，闲得发呆",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S08",
+            "E05"
+          ],
+          "query": "手里有这几个优秀生最近几次考试的满分卷和错题本，想给他们拔高",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S08",
+            "H09"
+          ],
+          "query": "班里有几个吃不饱的，想出份拔高方案",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S08",
+            "P07"
+          ],
+          "query": "尖子生每次作业都是满分，但也没见他们有更高目标",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E05",
+            "H09"
+          ],
+          "query": "尖子生拔高放案怎么弄",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E05",
+            "H09"
+          ],
+          "query": "先给尖子生定拔高目标和项目任务，再出一套变式难题给他们练",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G05",
+        "G01",
+        "S08",
+        "H09",
+        "E05",
+        "P07"
+      ]
+    }
+  ]
+}

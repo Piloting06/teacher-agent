@@ -1,0 +1,511 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "互动环节设计",
+        "课堂破冰活动",
+        "热场小游戏",
+        "调动学生参与",
+        "课堂气氛活跃",
+        "参与式课堂活动",
+        "全班互动",
+        "课堂暖场"
+      ],
+      "concepts": [
+        "参与度",
+        "互动设计",
+        "破冰",
+        "分组讨论",
+        "课堂气氛",
+        "学生主动参与"
+      ],
+      "id": "C03",
+      "intentPhrases": [
+        "学生上课不举手",
+        "课堂气氛太沉闷",
+        "想让全班都参与",
+        "互动环节没人响应",
+        "学生注意力涣散",
+        "课堂太安静了",
+        "调动学生积极性",
+        "课堂冷场怎么办"
+      ],
+      "nextToolIds": [
+        "C04",
+        "C05",
+        "C09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C04",
+            "C05",
+            "C09",
+            "P09"
+          ],
+          "query": "帮我设计几个能让全班都动起来的课堂环节",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C04",
+            "C01",
+            "C10"
+          ],
+          "query": "上课学生都不咋说话,气氛太闷了咋整",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C09",
+            "C04",
+            "C02"
+          ],
+          "query": "一节四十分钟的课讲到中段全班开始走神,需要穿插点互动",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P09",
+            "C04",
+            "C09"
+          ],
+          "query": "已有这节课的教案,想往里面加几处学生参与的活动",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C04",
+            "C01",
+            "C02"
+          ],
+          "query": "想让平时不爱发言的学生也参与进来",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C04",
+            "C01",
+            "C10"
+          ],
+          "query": "互动环节总是那几个积极学生在答,其他人根本不接话",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C04",
+            "C09",
+            "C05"
+          ],
+          "query": "帮设计个课堂互动activty,带分组和时间",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C04",
+            "C09",
+            "C05"
+          ],
+          "query": "设计一组课堂互动活动,顺便安排好每个环节的时间和分组",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "C01",
+        "C02",
+        "C04",
+        "C05",
+        "P09",
+        "C09",
+        "C10"
+      ]
+    },
+    {
+      "aliases": [
+        "小组任务设计",
+        "分组合作学习",
+        "合作探究任务",
+        "组内角色分工",
+        "小组学习单",
+        "搭档合作任务",
+        "合作学习方案",
+        "小组活动分工"
+      ],
+      "concepts": [
+        "角色分工",
+        "任务单",
+        "合作学习",
+        "组内分工",
+        "评价表",
+        "责任到人"
+      ],
+      "id": "C04",
+      "intentPhrases": [
+        "分组后没人干活",
+        "小组合作走过场",
+        "组员搭便车",
+        "任务分工不均",
+        "想让人人有事做",
+        "合作学习没效果",
+        "小组讨论乱糟糟",
+        "成果质量上不去"
+      ],
+      "nextToolIds": [
+        "C03",
+        "C09",
+        "C10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C05",
+            "C09"
+          ],
+          "query": "帮我安排小组任务,让每个人都有明确角色和活干",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C10",
+            "C01"
+          ],
+          "query": "分了组结果就组长一个人干活,咋办啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C09",
+            "C10"
+          ],
+          "query": "公开课上要展示小组合作,但平时小组讨论老是乱糟糟的",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P04",
+            "C03",
+            "P09"
+          ],
+          "query": "手上有这个探究主题和学情分析,想设计配套的小组任务单",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C09",
+            "C05"
+          ],
+          "query": "想让分组讨论真的出成果而不是走形式",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C09",
+            "C07"
+          ],
+          "query": "小组活动热闹是热闹,完了啥也没产出",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C05",
+            "C09"
+          ],
+          "query": "做个group work任务单带角色分工和评价rubric",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C03",
+            "C07",
+            "C09"
+          ],
+          "query": "设计合作学习任务,带角色和评价表,做完正好接随堂检测",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "C03",
+        "C05",
+        "P09",
+        "C09",
+        "C10",
+        "C01",
+        "P04"
+      ]
+    },
+    {
+      "aliases": [
+        "复习闯关游戏",
+        "课堂知识竞赛",
+        "趣味复习活动",
+        "课堂小游戏",
+        "抢答闯关",
+        "游戏化复习",
+        "竞赛式复习课",
+        "知识点闯关"
+      ],
+      "concepts": [
+        "游戏化",
+        "竞赛",
+        "复习闯关",
+        "规则与计分",
+        "知识点匹配",
+        "抢答"
+      ],
+      "id": "C05",
+      "intentPhrases": [
+        "复习课学生犯困",
+        "想搞个课堂竞赛",
+        "知识竞赛怎么设计",
+        "复习环节太枯燥",
+        "抢答游戏设计",
+        "闯关式复习",
+        "让复习有趣点",
+        "题目和规则配套"
+      ],
+      "nextToolIds": [
+        "C03",
+        "C07",
+        "E03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "E03"
+          ],
+          "query": "帮我搞一套带规则和题目的课堂闯关,用来复习",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "C07"
+          ],
+          "query": "复习课太干了,整点好玩的让学生提提神",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C09",
+            "E03"
+          ],
+          "query": "期末复习连上三节课,学生明显坐不住,想加个竞赛环节换换节奏",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "E03",
+            "C03"
+          ],
+          "query": "已经有这份知识点清单和几道复习题,想改成抢答闯关的形式",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "C07"
+          ],
+          "query": "想把枯燥的知识点复习变成比赛",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "C07"
+          ],
+          "query": "一到复习环节学生就犯困,讲题没人听",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "E03"
+          ],
+          "query": "做个class review game,带计分和规则那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C03",
+            "C07",
+            "E03"
+          ],
+          "query": "设计一个复习闯关游戏,题目和计分都带上,后面接一组检测题",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "C03",
+        "C04",
+        "C06",
+        "E03",
+        "P09",
+        "C07"
+      ]
+    },
+    {
+      "aliases": [
+        "实验方案设计",
+        "课堂探究实验",
+        "学生分组实验",
+        "实验步骤梳理",
+        "演示实验准备",
+        "实验记录单",
+        "实验器材清单",
+        "条件受限实验"
+      ],
+      "concepts": [
+        "实验设计",
+        "器材与步骤",
+        "变量控制",
+        "安全提醒",
+        "记录表",
+        "探究实验"
+      ],
+      "id": "C06",
+      "intentPhrases": [
+        "实验器材不够",
+        "实验流程不清楚",
+        "实验安全怎么保证",
+        "演示实验怎么做",
+        "变量怎么控制",
+        "实验记录表设计",
+        "条件有限做实验",
+        "学生实验秩序乱"
+      ],
+      "nextToolIds": [
+        "C03",
+        "C07",
+        "D08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P09",
+            "C03",
+            "C07"
+          ],
+          "query": "帮我安排一节学生实验,要器材清单、步骤和安全提醒",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "C03",
+            "D07"
+          ],
+          "query": "实验室器材不太够,这个实验到底咋做啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P09",
+            "D07",
+            "C03"
+          ],
+          "query": "学校实验条件一般,想找一个用日常材料就能做的探究活动",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "P05",
+            "D07"
+          ],
+          "query": "教材上给了这个实验插图和要求,但步骤太简略,需要展开",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C04",
+            "C03",
+            "P09"
+          ],
+          "query": "想把一个演示实验改成学生分组动手的",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C09",
+            "C04",
+            "C10"
+          ],
+          "query": "做实验时秩序乱、记录也乱,数据根本没法用",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P09",
+            "C03",
+            "D08"
+          ],
+          "query": "设计个exp,变量和记录表都带上,带安全提示",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C07",
+            "C03",
+            "P09"
+          ],
+          "query": "设计一套课堂实验方案,含步骤和安全提醒,做完配一份随堂检测",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P05",
+        "P09",
+        "C03",
+        "C07",
+        "D08",
+        "D07"
+      ]
+    }
+  ]
+}

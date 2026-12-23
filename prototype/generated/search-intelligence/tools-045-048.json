@@ -1,0 +1,537 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "错题变式",
+        "一题多练",
+        "同类题生成",
+        "变式出题",
+        "错题延伸",
+        "触类旁通练习",
+        "题型迁移练习"
+      ],
+      "concepts": [
+        "错题变式",
+        "同源迁移",
+        "触类旁通",
+        "巩固训练",
+        "题型拓展",
+        "变式出题"
+      ],
+      "id": "S05",
+      "intentPhrases": [
+        "错题再练几道",
+        "同类题巩固",
+        "换个数又不会",
+        "一题多变",
+        "订正后还出错",
+        "同源题拓展",
+        "变式练习",
+        "举一反三训练"
+      ],
+      "nextToolIds": [
+        "S04",
+        "S02",
+        "H03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E05",
+            "S04",
+            "H03",
+            "S02"
+          ],
+          "query": "想给这道错题配几道同类变式练手",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "E05",
+            "H02",
+            "S02"
+          ],
+          "query": "这题学生老错，帮我多弄几个差不多题型的",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "E05",
+            "H07",
+            "S02"
+          ],
+          "query": "讲完订正了还是错，想趁热再练几道",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E05",
+            "S04",
+            "H03",
+            "E03"
+          ],
+          "query": "从这次试卷里挑出的错题，想延伸出几道",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E05",
+            "S04",
+            "H02",
+            "S02"
+          ],
+          "query": "学生一错再错，帮我多出点同类题巩固巩固",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "E05",
+            "H07",
+            "S02"
+          ],
+          "query": "光订正没用，下次换个数又不会了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E05",
+            "S04",
+            "H03",
+            "E03"
+          ],
+          "query": "这道错体帮忙再生几道类似的练练",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S04",
+            "H03",
+            "S02",
+            "H07"
+          ],
+          "query": "先把错题变式练起来，再查错因出份个性化作业",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S04",
+        "E05",
+        "S02",
+        "H03",
+        "H07",
+        "E03",
+        "S01"
+      ]
+    },
+    {
+      "aliases": [
+        "试卷诊断",
+        "丢分分析",
+        "薄弱点排查",
+        "失分结构",
+        "试卷体检",
+        "优先补什么",
+        "补强排序"
+      ],
+      "concepts": [
+        "试卷诊断",
+        "失分结构",
+        "薄弱点",
+        "补强优先级",
+        "丢分分布",
+        "提分突破口"
+      ],
+      "id": "S06",
+      "intentPhrases": [
+        "这张卷子先补哪",
+        "哪里丢分最多",
+        "薄弱环节在哪",
+        "先从哪下手",
+        "失分分布",
+        "重点补哪些",
+        "卷子诊断",
+        "该补的优先级"
+      ],
+      "nextToolIds": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S08",
+            "S04",
+            "S09"
+          ],
+          "query": "看看这张卷子最该先补哪几个知识点",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S08",
+            "S09",
+            "S04"
+          ],
+          "query": "这张卷子帮我捋捋哪块最差先补",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S08",
+            "S09",
+            "S04"
+          ],
+          "query": "学生考完发下卷子，不知道从哪开始补",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S08",
+            "E10",
+            "S04"
+          ],
+          "query": "拿这次月考卷子分析一下薄弱点在哪",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S08",
+            "S09",
+            "S04"
+          ],
+          "query": "卷子考得不理想，想找出重点补的方向",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S08",
+            "S09",
+            "S04"
+          ],
+          "query": "一张卷子到处都丢分，实在不知道先抓哪",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S08",
+            "S09",
+            "S04"
+          ],
+          "query": "这张卷字帮忙做个诊段看先补啥",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S07",
+            "S09",
+            "S08",
+            "S04"
+          ],
+          "query": "先把这张卷子诊断了，再画缺口地图排七天计划",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S07",
+        "S08",
+        "S04",
+        "S09",
+        "E10",
+        "H06",
+        "S05"
+      ]
+    },
+    {
+      "aliases": [
+        "缺口地图",
+        "知识盲区图",
+        "补漏路线",
+        "错题归因图",
+        "知识漏洞梳理",
+        "薄弱链串联",
+        "错题脉络图"
+      ],
+      "concepts": [
+        "知识缺口",
+        "依赖关系",
+        "补漏顺序",
+        "知识盲区",
+        "前置知识",
+        "漏洞脉络"
+      ],
+      "id": "S07",
+      "intentPhrases": [
+        "错题太散",
+        "知识漏洞在哪",
+        "先补什么再补什么",
+        "错题连成线",
+        "哪些是根上的问题",
+        "补漏顺序",
+        "知识网缺哪块",
+        "整体薄弱在哪"
+      ],
+      "nextToolIds": [
+        "S08",
+        "S09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "S08",
+            "D05"
+          ],
+          "query": "把零散的错题串起来看看整体缺什么",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "S08",
+            "D05"
+          ],
+          "query": "错题一堆乱糟糟的，帮我理出个补漏顺序",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "S08",
+            "S04"
+          ],
+          "query": "错题本记了一堆，但看不出哪里是根上的问题",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "S08",
+            "D05"
+          ],
+          "query": "用这阵子攒下的错题本捋一条补漏路线",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "S08",
+            "D05"
+          ],
+          "query": "错题东一个西一个，想搞清楚根上缺哪块",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "S08",
+            "D05"
+          ],
+          "query": "补了这儿又漏那儿，没有一个整体规划",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S05",
+            "S08",
+            "D05"
+          ],
+          "query": "错题太散帮忙画个知识缺口地徒",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S08",
+            "S09",
+            "S06",
+            "S05"
+          ],
+          "query": "先梳理出补漏顺序，再评测提分空间排七天计划",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S06",
+        "S05",
+        "S08",
+        "S09",
+        "D05",
+        "D06",
+        "S04"
+      ]
+    },
+    {
+      "aliases": [
+        "提分空间评测",
+        "性价比分析",
+        "优先提哪",
+        "提分潜力评估",
+        "投入产出分析",
+        "哪块最好补",
+        "提分回报"
+      ],
+      "concepts": [
+        "提分空间",
+        "可提升分值",
+        "投入产出",
+        "优先区域",
+        "性价比",
+        "提分潜力"
+      ],
+      "id": "S08",
+      "intentPhrases": [
+        "哪里提分最快",
+        "投入时间最值",
+        "最容易补上来",
+        "性价比最高",
+        "先补哪最划算",
+        "哪块还有潜力",
+        "时间花在哪最划算",
+        "提分回报率"
+      ],
+      "nextToolIds": [
+        "S09",
+        "S10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "S09",
+            "S10"
+          ],
+          "query": "找出花最少时间最能涨分的地方",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "S09",
+            "S10"
+          ],
+          "query": "帮我算算抓哪块提分最划算",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "S09",
+            "S10"
+          ],
+          "query": "学生时间有限，得挑性价比最高的方向补",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "E10",
+            "S09"
+          ],
+          "query": "根据这张成绩单看看哪块还有最大提升空间",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "S09",
+            "S10"
+          ],
+          "query": "想知道这个学生最值得花力气的是哪块",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "S09",
+            "S10"
+          ],
+          "query": "时间就那么多，补了半天分数纹丝不动",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "S09",
+            "S10"
+          ],
+          "query": "帮忙评测下哪块提汾空间最大",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S09",
+            "S10",
+            "S06",
+            "S07"
+          ],
+          "query": "先评测提分空间定方向，再排七天计划出抢分清单",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "G01",
+        "E10"
+      ]
+    }
+  ]
+}

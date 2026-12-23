@@ -1,0 +1,499 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "课堂小测",
+        "随堂小卷子",
+        "当堂练习题",
+        "听懂检测",
+        "课中检测",
+        "学情快测",
+        "课堂检测小卷",
+        "当堂反馈题"
+      ],
+      "concepts": [
+        "当堂检测",
+        "即时反馈",
+        "听懂验证",
+        "小测验",
+        "诊断题",
+        "课堂反馈"
+      ],
+      "id": "C07",
+      "intentPhrases": [
+        "想知道学生听懂没",
+        "做个小测试",
+        "课中插一道检测",
+        "随堂出几道题",
+        "学生掌握情况",
+        "当堂反馈练习",
+        "检测学生是否掌握",
+        "课堂几分钟小测"
+      ],
+      "nextToolIds": [
+        "C08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "E03",
+            "C08"
+          ],
+          "query": "想要三五分钟就能做完的当堂小题，带答案，还能看出学生哪里没掌握",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C08",
+            "C01",
+            "H01"
+          ],
+          "query": "刚讲完这节，想弄几道小题当场考一下，看娃们有没有听进去",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C09",
+            "C08"
+          ],
+          "query": "讲到一半学生开始走神，想停下来测一道，但又怕打乱节奏",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P03",
+            "E03"
+          ],
+          "query": "按这节课的教案，帮我配几道当堂检测题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C08",
+            "E03",
+            "H06"
+          ],
+          "query": "想给学生出几道当堂小测，检测一下这节课讲的掌握情况",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C08",
+            "H06",
+            "S07"
+          ],
+          "query": "每次讲完都不知道学生到底听懂没，等作业交上来才发现已经晚了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E03",
+            "S04",
+            "C08"
+          ],
+          "query": "帮我出份随堂小策题，三五分钟，带答案和错因分析",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C08",
+            "H01",
+            "H06"
+          ],
+          "query": "出几道当堂检测题，然后根据错的地方马上重新讲一遍",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "C08",
+        "H01",
+        "E03",
+        "P03",
+        "C01",
+        "H08"
+      ]
+    },
+    {
+      "aliases": [
+        "当堂补救",
+        "错题重新讲",
+        "随堂纠错",
+        "检测后补救",
+        "错误分型讲解",
+        "当场补救练习",
+        "错题即讲",
+        "课堂救场"
+      ],
+      "concepts": [
+        "错误分型",
+        "即时补救",
+        "补偿练习",
+        "重新讲解",
+        "错因归类",
+        "当堂纠错"
+      ],
+      "id": "C08",
+      "intentPhrases": [
+        "学生做错了怎么补救",
+        "检测完不会讲",
+        "当场重新讲一遍",
+        "错在哪一类",
+        "错因分型",
+        "马上补偿练习",
+        "课上补救",
+        "错了重新教"
+      ],
+      "nextToolIds": [
+        "H01",
+        "H06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C07",
+            "S04",
+            "H06"
+          ],
+          "query": "想把检测错题按错误类型归一下类，再配重新讲法和补救练习",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C07",
+            "C09",
+            "S04"
+          ],
+          "query": "刚才小测一塌糊涂，后面咋补救，帮我整一套办法",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C09",
+            "C07",
+            "S02"
+          ],
+          "query": "随堂检测一半学生错同一道题，剩十分钟，不知该重讲还是先过",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "C07",
+            "S04"
+          ],
+          "query": "这二十道检测题错得多的有这几道，帮我理一下怎么补救",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C07",
+            "C02",
+            "S02"
+          ],
+          "query": "学生检测错了一片，不知道怎么当场重新讲清楚",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C09",
+            "H06",
+            "H07"
+          ],
+          "query": "检测完发现问题，可课上时间紧，来不及补救只能下次再说",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "C07",
+            "H06"
+          ],
+          "query": "随堂检测后错提咋分类型，给个重新讲法和练习",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C07",
+            "H01",
+            "H06"
+          ],
+          "query": "检测错题先分类补救，再把同类问题整理成课后作业",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "C07",
+        "S04",
+        "H06",
+        "S02",
+        "H07",
+        "C02"
+      ]
+    },
+    {
+      "aliases": [
+        "课堂时间安排",
+        "一节课时间分配",
+        "课堂节奏控制",
+        "课时节奏规划",
+        "分钟级排课",
+        "课堂计时",
+        "教学流程时间表",
+        "课堂节奏分配"
+      ],
+      "concepts": [
+        "时间分配",
+        "分钟级节奏",
+        "弹性环节",
+        "超时预案",
+        "课堂节奏",
+        "教学流程"
+      ],
+      "id": "C09",
+      "intentPhrases": [
+        "一节课时间怎么安排",
+        "经常前松后紧",
+        "时间不够用",
+        "讲不完",
+        "给课堂排个节奏",
+        "每个环节几分钟",
+        "时间超了怎么办",
+        "课堂计时"
+      ],
+      "nextToolIds": [
+        "C10",
+        "P06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "C10",
+            "H08"
+          ],
+          "query": "想把这节课每个环节排到分钟，超时有备选怎么砍",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "R02"
+          ],
+          "query": "每回讲课都前松后紧，帮我整一下时间咋分配",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P08",
+            "P06",
+            "H08"
+          ],
+          "query": "一节课四十分钟，导入拖了十分钟，后面练习来不及",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P08",
+            "C10"
+          ],
+          "query": "按这份教案，帮我把每个环节的时间分一下",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "C10"
+          ],
+          "query": "一节课总是讲不完，想给每个环节定好时间，还有超时应急办法",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R05",
+            "P06",
+            "R02"
+          ],
+          "query": "每次讲到后面就赶，重点匆匆带过，学生跟不上",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "H08"
+          ],
+          "query": "课堂是间怎么分配，每环节几分钟，超时预留",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P06",
+            "C10",
+            "C03"
+          ],
+          "query": "把一节课时间排好，再针对可能拖堂的环节准备备用讲解",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P06",
+        "C03",
+        "P08",
+        "H08",
+        "R02",
+        "C10"
+      ]
+    },
+    {
+      "aliases": [
+        "课堂冷场应对",
+        "突发救场",
+        "学生不会答怎么办",
+        "跑题拉回来",
+        "课堂破冰",
+        "临场应对话术",
+        "课堂尴尬化解",
+        "冷场救场"
+      ],
+      "concepts": [
+        "冷场应对",
+        "跑题引导",
+        "临场话术",
+        "备选路径",
+        "课堂破冰",
+        "突发处理"
+      ],
+      "id": "C10",
+      "intentPhrases": [
+        "课堂冷场怎么办",
+        "学生不会答",
+        "跑题怎么拉回来",
+        "没人举手",
+        "临场尴尬",
+        "课堂气氛冷",
+        "突发情况应对",
+        "备用教学路径"
+      ],
+      "nextToolIds": [
+        "R05",
+        "C01"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "C02",
+            "C09"
+          ],
+          "query": "想要课堂冷场或学生答不上时，能立刻接上的话术和备选讲法",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "C03",
+            "P08"
+          ],
+          "query": "上课突然没人接话，场子冷了，帮我整几个救场的说法",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "C02",
+            "C08"
+          ],
+          "query": "讲到难点提问，全班低头没人举手，不知怎么圆过去",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "C02",
+            "C09"
+          ],
+          "query": "这节课提问设计里有两处容易冷场，帮我配上应对话术",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "C02",
+            "C03"
+          ],
+          "query": "上课经常冷场，学生答不上来，想知道怎么自然地接住",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "R05",
+            "C08"
+          ],
+          "query": "课堂一冷场我就紧张，硬往下讲，结果学生更跟不上",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "C02",
+            "C09"
+          ],
+          "query": "课堂冷厂没人接话，有备选话术和讲解路径吗",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C01",
+            "C02",
+            "C09"
+          ],
+          "query": "课堂上冷场和学生答不上怎么接住，顺便把容易卡的提问也改一下",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "C01",
+        "C02",
+        "C03",
+        "C09",
+        "P08",
+        "C08"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "出新题",
+        "原创命题",
+        "按考点出题",
+        "难度可控出题",
+        "缺题补题",
+        "随机出题",
+        "拟题助手",
+        "考点出题"
+      ],
+      "concepts": [
+        "原创命题",
+        "知识点标签",
+        "难度梯度",
+        "分步解析",
+        "考点覆盖",
+        "情境创设",
+        "题干原创",
+        "答案校验"
+      ],
+      "id": "E03",
+      "intentPhrases": [
+        "缺新题",
+        "想要原创题",
+        "按知识点出题",
+        "控制难度出题",
+        "题不够用",
+        "补几道练习",
+        "按目标命题",
+        "来点没做过的"
+      ],
+      "nextToolIds": [
+        "E04",
+        "E07",
+        "E06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E07",
+            "E02"
+          ],
+          "query": "我想要几道带解析和知识点标签的新题目",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "H01",
+            "C07"
+          ],
+          "query": "暑假班缺几道新题，帮我整点中等难度的",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "C01",
+            "E07"
+          ],
+          "query": "下周公开课要展示例题，手头那些都讲过了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E01",
+            "H01"
+          ],
+          "query": "我这里有个单元知识点清单，照着出几道题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E07",
+            "C07"
+          ],
+          "query": "来十道选择题，难度从简单到中等递进",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E05",
+            "S05",
+            "C07"
+          ],
+          "query": "题库里翻来覆去就那几道，学生答案都背熟了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E07"
+          ],
+          "query": "帮出几道题，要带ans和分步解析",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E04",
+            "E06",
+            "E02"
+          ],
+          "query": "先出二十道单元新题，再拼成卷子配张答题卡",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E04",
+        "E01",
+        "E02",
+        "E07",
+        "C07",
+        "H01",
+        "T01"
+      ]
+    },
+    {
+      "aliases": [
+        "组卷工具",
+        "拼卷子",
+        "自动组卷",
+        "题库选题",
+        "按蓝图组卷",
+        "整套试卷",
+        "快速拼卷",
+        "凑一份卷"
+      ],
+      "concepts": [
+        "试卷蓝图",
+        "双向细目",
+        "题库组卷",
+        "分值分布",
+        "难度比例",
+        "题型搭配",
+        "知识点覆盖",
+        "完整试卷"
+      ],
+      "id": "E04",
+      "intentPhrases": [
+        "拼一套卷子",
+        "按蓝图组卷",
+        "题库选题",
+        "凑一份试卷",
+        "组卷太费时",
+        "按分值配题",
+        "整套卷子",
+        "照细目表排"
+      ],
+      "nextToolIds": [
+        "E06",
+        "E07",
+        "E08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E02",
+            "E06"
+          ],
+          "query": "我要一份按知识点和分值配好的完整试卷",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E03",
+            "E02",
+            "E01"
+          ],
+          "query": "帮我凑一套期中卷，题别太难，时长九十分钟",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E02",
+            "E08"
+          ],
+          "query": "期末考试在即，教研组要统一交一份标准卷",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E01",
+            "E06"
+          ],
+          "query": "这是双向细目表，照着这个给我拼一套卷",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E01",
+            "E06"
+          ],
+          "query": "组一套满分一百的卷子，选择填空大题都要有",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E03",
+            "E02",
+            "E01"
+          ],
+          "query": "每次手动从题库选题拼卷，一下午就耗没了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E02",
+            "E06"
+          ],
+          "query": "按blueprint拼一套卷，题量适中题面别太密",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E06",
+            "E07",
+            "E02"
+          ],
+          "query": "拼好整套卷子后，再生成答题卡和评分细则",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E01",
+        "E02",
+        "E03",
+        "E05",
+        "E06",
+        "E07",
+        "E08"
+      ]
+    },
+    {
+      "aliases": [
+        "变式训练",
+        "改编原卷",
+        "同源变式题",
+        "一题多变",
+        "换条件出题",
+        "相似题组",
+        "举一反三出题",
+        "迁移题组"
+      ],
+      "concepts": [
+        "同源题",
+        "变式改编",
+        "条件迁移",
+        "题组训练",
+        "参数替换",
+        "情境迁移",
+        "平行题",
+        "一题多变"
+      ],
+      "id": "E05",
+      "intentPhrases": [
+        "原题改一改",
+        "同源变式",
+        "换条件出题",
+        "原卷再练",
+        "变式题组",
+        "改编真题",
+        "相似题再练",
+        "一题多变"
+      ],
+      "nextToolIds": [
+        "E04",
+        "E06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E03",
+            "S05"
+          ],
+          "query": "我要一组和这张卷同源、难度相当的练习题",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S05",
+            "H01",
+            "C07"
+          ],
+          "query": "把这套卷子的题改个数，再给学生练一遍",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "C07",
+            "S05"
+          ],
+          "query": "月考卷讲完了，想让学生再做一组类似的巩固",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E03",
+            "E04",
+            "H01"
+          ],
+          "query": "这是上周的测验卷，照着出几道变化题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E03",
+            "S05",
+            "H01"
+          ],
+          "query": "把这道大题换换条件和数据，出三道同类",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S05",
+            "E03",
+            "C07"
+          ],
+          "query": "原卷反复做，学生答案都背下来，没训练效果",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E03",
+            "S05"
+          ],
+          "query": "这张卷子做个variant版本，难度持平就行",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E04",
+            "E06",
+            "E03"
+          ],
+          "query": "把月考卷改编成变式题组，再拼成练习卷",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E03",
+        "E04",
+        "S05",
+        "H01",
+        "C07",
+        "E02"
+      ]
+    },
+    {
+      "aliases": [
+        "答题卡",
+        "机读卡",
+        "答题纸",
+        "配卡工具",
+        "涂卡区",
+        "考试答题卡",
+        "卷子配套卡",
+        "标准化答题卡"
+      ],
+      "concepts": [
+        "答题卡版式",
+        "题号对应",
+        "机读涂卡",
+        "主观题答题区",
+        "密封线",
+        "分区排版",
+        "客观题框",
+        "作答区域"
+      ],
+      "id": "E06",
+      "intentPhrases": [
+        "配答题卡",
+        "机读卡",
+        "答题区对齐",
+        "题号对应",
+        "标准答题卡",
+        "答题纸",
+        "客观题涂卡",
+        "答题卡版式"
+      ],
+      "nextToolIds": [
+        "E09",
+        "E07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E09",
+            "E03"
+          ],
+          "query": "我要一张和试卷题号、版式完全对应的作答卡",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E07",
+            "E09"
+          ],
+          "query": "卷子拼好了，帮我整一张配套的答题纸",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E09",
+            "E03"
+          ],
+          "query": "明天统考，临时发现机读卡不够，得赶紧补",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E09",
+            "E07"
+          ],
+          "query": "这份卷子定稿了，按这个题号顺序出张卡",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E09",
+            "E04",
+            "E07"
+          ],
+          "query": "出一张机读卡，选择题二十道大题五道",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E03",
+            "E09"
+          ],
+          "query": "每次考完还要单独画卡，题号老对不上",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E09",
+            "E04",
+            "E07"
+          ],
+          "query": "卷子好了，配个answer sheet，要带机读区",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E07",
+            "E09",
+            "E04"
+          ],
+          "query": "给这套卷配张卡，再做评分细则和批改模板",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E04",
+        "E03",
+        "E09",
+        "E07",
+        "E08",
+        "E05"
+      ]
+    }
+  ]
+}

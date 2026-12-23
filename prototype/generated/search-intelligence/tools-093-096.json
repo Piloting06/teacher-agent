@@ -1,0 +1,496 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "试卷讲评课件",
+        "讲评幻灯片",
+        "试卷分析PPT",
+        "讲评投屏",
+        "错题讲评",
+        "考后复盘课件",
+        "试卷讲评页"
+      ],
+      "concepts": [
+        "试卷讲评",
+        "逐题分析",
+        "错题归因",
+        "课堂复盘",
+        "投屏讲解"
+      ],
+      "id": "D03",
+      "intentPhrases": [
+        "把卷子讲给学生听",
+        "试卷考完要复盘",
+        "投屏逐题讲解",
+        "成绩出来要讲卷",
+        "错得多的题要展开",
+        "试卷转成课件",
+        "课堂讲评准备"
+      ],
+      "nextToolIds": [
+        "E05",
+        "H02"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "D04",
+            "E10"
+          ],
+          "query": "想把刚考完的卷子做成投屏讲评课件",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "H06",
+            "E10"
+          ],
+          "query": "这卷子咋讲啊，帮我弄个能投屏的",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "H07",
+            "S04",
+            "E05"
+          ],
+          "query": "明天第一节讲月考卷，最后一道大题全班都丢分",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D02",
+            "H07",
+            "E09"
+          ],
+          "query": "手上有刚批完的物理试卷，想对着题号逐题讲",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "D04",
+            "D02"
+          ],
+          "query": "考完试了想做个讲评用的幻灯片",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "C01",
+            "C07"
+          ],
+          "query": "每次讲卷都对着念，学生走神我自己也累",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "D04",
+            "D02"
+          ],
+          "query": "试卷讲评的ppt咋做，考完复盘用",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H07",
+            "E05",
+            "H02"
+          ],
+          "query": "卷子要讲评，先出个讲评课件，错得多的题再配几道变式练",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H07",
+        "E10",
+        "D04",
+        "D02",
+        "H06",
+        "E05"
+      ]
+    },
+    {
+      "aliases": [
+        "课堂PPT",
+        "课件自动排版",
+        "教学幻灯片",
+        "上课投屏课件",
+        "一课时课件",
+        "课堂展示页",
+        "教案转课件"
+      ],
+      "concepts": [
+        "课件制作",
+        "课堂展示",
+        "幻灯片排版",
+        "教案转课件",
+        "课时课件"
+      ],
+      "id": "D04",
+      "intentPhrases": [
+        "把教案变成课件",
+        "上课要投屏",
+        "课件排版太费时间",
+        "一节课的幻灯片",
+        "拿教案出课件",
+        "课堂演示准备",
+        "教学页面排版"
+      ],
+      "nextToolIds": [
+        "D05",
+        "D01",
+        "C07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "D03",
+            "P10"
+          ],
+          "query": "把这份教案转成课堂用的幻灯片",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "D03",
+            "P08"
+          ],
+          "query": "教案写完了，帮我整成能上课投屏的",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "R01",
+            "P08"
+          ],
+          "query": "下周公开课，手里有教学设计，课件还没动手",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "D01",
+            "P10"
+          ],
+          "query": "教案稿子在这，想直接生成一节课的展示页",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "D03",
+            "P10"
+          ],
+          "query": "这节课想做套课件投屏用",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "D03",
+            "C09"
+          ],
+          "query": "每次备课最头疼做PPT，一排版就到半夜",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "D03",
+            "D01"
+          ],
+          "query": "上课的ppt咋做，拿教案直接转过来",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P06",
+            "D05",
+            "D01"
+          ],
+          "query": "课件做好后，开头再配一张单元思维导图",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P06",
+        "D03",
+        "P10",
+        "D01",
+        "D09",
+        "P08"
+      ]
+    },
+    {
+      "aliases": [
+        "知识思维导图",
+        "知识结构图",
+        "知识树",
+        "单元脉络图",
+        "知识框架图",
+        "章节结构图",
+        "知识网"
+      ],
+      "concepts": [
+        "思维导图",
+        "知识结构",
+        "知识框架",
+        "脉络梳理",
+        "层级关系"
+      ],
+      "id": "D05",
+      "intentPhrases": [
+        "知识点串成网",
+        "知识结构理清楚",
+        "整章画成图",
+        "帮学生建框架",
+        "知识脉络可视化",
+        "复习用结构图",
+        "知识点关系梳理"
+      ],
+      "nextToolIds": [
+        "D06",
+        "D04",
+        "D01"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "D06",
+            "P02"
+          ],
+          "query": "把这一单元的知识画成树状结构图",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "D06",
+            "D01"
+          ],
+          "query": "这章东西太碎，帮我理个框架出来",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D06",
+            "D01",
+            "S07"
+          ],
+          "query": "复习课上学生记不住知识点之间的联系，想给他们看个脉络",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "D01",
+            "D06"
+          ],
+          "query": "手上有教材目录和这章笔记，想整成结构网",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "D06",
+            "P02"
+          ],
+          "query": "这部分知识想画张结构图帮学生看全貌",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "D06",
+            "S07"
+          ],
+          "query": "知识点讲得零散，学生串不起来，复习总是一团乱",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D06",
+            "D01",
+            "P02"
+          ],
+          "query": "知识点mindmap咋弄，把整章理一理",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D06",
+            "D01",
+            "P05"
+          ],
+          "query": "先把整本书的知识脉络理出来，难点再单独做成卡片",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D04",
+        "D06",
+        "D01",
+        "P02",
+        "S07",
+        "P10"
+      ]
+    },
+    {
+      "aliases": [
+        "知识小卡片",
+        "概念速记卡",
+        "公式记忆卡",
+        "易错点卡",
+        "题型卡",
+        "复习记忆卡",
+        "知识点速记"
+      ],
+      "concepts": [
+        "知识卡片",
+        "概念速记",
+        "易错点",
+        "公式记忆",
+        "复习卡牌"
+      ],
+      "id": "D06",
+      "intentPhrases": [
+        "复习资料太长记不住",
+        "知识点做成卡片",
+        "重点抽出来背",
+        "公式整理成卡",
+        "易错点汇总",
+        "概念速记整理",
+        "碎片化记忆"
+      ],
+      "nextToolIds": [
+        "D05",
+        "H01",
+        "S05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "D01",
+            "P05"
+          ],
+          "query": "把这几页复习资料浓缩成可以随身背的小卡",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "D01",
+            "H01"
+          ],
+          "query": "背的东西太多，帮我整成一张张好记的",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "H01",
+            "D01"
+          ],
+          "query": "考前学生拿厚厚一本资料翻不到重点，想给精简版",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "S07",
+            "P05"
+          ],
+          "query": "整理了一堆公式和易错点，想拆成一张张独立的",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "D01",
+            "H01"
+          ],
+          "query": "这部分内容想做成方便背诵的记忆卡",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "D01",
+            "H08"
+          ],
+          "query": "复习材料印了一大沓，学生背不完也不愿看",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "S07",
+            "P05"
+          ],
+          "query": "概念flashcard咋做，公式和易错点分开",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D05",
+            "D01",
+            "H01"
+          ],
+          "query": "先出套记忆卡，再把这些知识点画成导图整体过一遍",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D05",
+        "D01",
+        "D04",
+        "S07",
+        "H01",
+        "P05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "学生周报",
+        "每周情况小结",
+        "周反馈",
+        "班级周报",
+        "本周表现总结",
+        "给家长的周汇报",
+        "周报生成"
+      ],
+      "concepts": [
+        "周度反馈",
+        "表现汇总",
+        "进步记录",
+        "家长知情",
+        "班级周报",
+        "沟通频率"
+      ],
+      "id": "F07",
+      "intentPhrases": [
+        "想给家长发每周小结",
+        "本周表现怎么汇总",
+        "学生这周的情况",
+        "高频沟通太费时间",
+        "每周都要写家长反馈",
+        "班级每周汇报",
+        "进步和问题一起说",
+        "下周给家长什么建议"
+      ],
+      "nextToolIds": [
+        "F08",
+        "F02",
+        "F03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F08",
+            "G04",
+            "H05"
+          ],
+          "query": "想要一份学生这周的表现和下周怎么做的总结给家长看",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "F08"
+          ],
+          "query": "每周都要给家长发反馈，整得头大，咋弄快点",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "F02",
+            "G04"
+          ],
+          "query": "班里四十多个娃，每周五都要单独跟家长说情况，根本写不过来",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H05",
+            "G01",
+            "F08"
+          ],
+          "query": "我手上有一张这周的作业完成表和课堂表现记录，想整理成给家长看的小结",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F08",
+            "G01"
+          ],
+          "query": "想批量给学生写本周进步和需要注意的问题",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "F08"
+          ],
+          "query": "每周跟家长沟通太耗时间了，写到后面全是复制粘贴",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F01",
+            "F02"
+          ],
+          "query": "帮我把学生这周的情况弄成周抱发给家长",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F02",
+            "G01",
+            "G08"
+          ],
+          "query": "先把这周表现汇总给家长，然后针对几个有问题的再单独约谈",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F08",
+        "G04",
+        "H05",
+        "F03",
+        "G01",
+        "F02"
+      ]
+    },
+    {
+      "aliases": [
+        "学期评语",
+        "期末评语",
+        "学生评语",
+        "班主任评语",
+        "操行评语",
+        "评语模板",
+        "成绩单评语"
+      ],
+      "concepts": [
+        "学期评语",
+        "个性化表达",
+        "操行评定",
+        "学生辨识度",
+        "评语温度",
+        "期末总结"
+      ],
+      "id": "F08",
+      "intentPhrases": [
+        "学期末要写评语",
+        "评语写到词穷",
+        "每个学生都不一样",
+        "不想评语千篇一律",
+        "给学生写有温度的话",
+        "成绩单上要评语",
+        "班主任学期评语",
+        "评语要具体有事实"
+      ],
+      "nextToolIds": [
+        "G10",
+        "G04",
+        "F07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F07",
+            "H05",
+            "G04"
+          ],
+          "query": "想要每个学生学期末一段有事实有温度的评价文字",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "H05"
+          ],
+          "query": "期末评语写到词穷了，帮我想想每个孩子怎么说",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "F07",
+            "G10"
+          ],
+          "query": "班里五十个学生，期末成绩单上每人一段评语，写到半夜还都差不多",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "H06",
+            "F03"
+          ],
+          "query": "我有这学期几次考试和课堂表现的记录，想据此给每人写段期末评价",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "H05"
+          ],
+          "query": "想给学生写有辨识度的期末评语，别千篇一律",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "H05"
+          ],
+          "query": "评语写到后面就是套话，家长一看就觉得敷衍",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "F07"
+          ],
+          "query": "期末评雨生成，每个孩子都不一样的那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "G10",
+            "F02",
+            "G04"
+          ],
+          "query": "先把期末评语写好，再整理一份成长档案和给家长的沟通话术",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F07",
+        "H05",
+        "G04",
+        "G01",
+        "G10",
+        "F03"
+      ]
+    },
+    {
+      "aliases": [
+        "家长异议应对",
+        "家长质疑回应",
+        "投诉处理",
+        "家长沟通难题",
+        "应对家长发难",
+        "家校纠纷处理",
+        "家长不满回复"
+      ],
+      "concepts": [
+        "异议回应",
+        "沟通边界",
+        "冲突化解",
+        "家长质疑",
+        "投诉处理",
+        "情绪管理"
+      ],
+      "id": "F09",
+      "intentPhrases": [
+        "家长来质疑怎么办",
+        "家长在群里发难",
+        "被家长投诉了",
+        "不知怎么回应家长",
+        "家长觉得不公",
+        "家长有异议",
+        "沟通时容易激动",
+        "想冷静处理家长不满"
+      ],
+      "nextToolIds": [
+        "F02",
+        "F03",
+        "G08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G09",
+            "F03"
+          ],
+          "query": "想要一套家长来质疑时怎么澄清问题、怎么说清楚的回应思路",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G09"
+          ],
+          "query": "家长在群里发难，我该咋回，别整得火上浇油",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G08",
+            "G09"
+          ],
+          "query": "有家长觉得自家孩子被针对了，来办公室质问，一时间不知道怎么接话",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "H08",
+            "F03"
+          ],
+          "query": "家长刚才发了一长段微信质疑作业安排，我想有理有据地回过去",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G09"
+          ],
+          "query": "被家长投诉了，想冷静梳理一下怎么应对",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G09"
+          ],
+          "query": "一到家长质疑就紧张，话说得又冲又没重点",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G09"
+          ],
+          "query": "家长有异意怎么回，给我个话术框架",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F02",
+            "F03",
+            "G08"
+          ],
+          "query": "先理清怎么回应家长的质疑，再准备一份单独沟通的话术和成绩说明",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F02",
+        "G09",
+        "F03",
+        "T05",
+        "G08",
+        "F01"
+      ]
+    },
+    {
+      "aliases": [
+        "家庭学习指导",
+        "家长辅导建议",
+        "在家怎么辅导",
+        "家庭学习支持",
+        "家长配合学习",
+        "家庭学习环境",
+        "家校共育建议"
+      ],
+      "concepts": [
+        "家庭学习环境",
+        "家长陪伴",
+        "作业检查",
+        "家校共育",
+        "学习支持",
+        "辅导方法"
+      ],
+      "id": "F10",
+      "intentPhrases": [
+        "家长问在家怎么辅导",
+        "家长不会陪孩子学习",
+        "家庭学习环境建议",
+        "给家长的配合方法",
+        "家长想帮忙但不会",
+        "在家检查作业怎么弄",
+        "家庭学习支持",
+        "怎么让家长配合"
+      ],
+      "nextToolIds": [
+        "F02",
+        "G02",
+        "H10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G02",
+            "H09"
+          ],
+          "query": "想要给家长一份在家怎么陪孩子学习、怎么检查作业的具体方法",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G02"
+          ],
+          "query": "老有家长问在家咋辅导，帮我整点能直接发的方法",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "F02",
+            "G02"
+          ],
+          "query": "家长会上好几个家长说想帮忙但不会，不知道给他们什么建议",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G02",
+            "F02",
+            "H05"
+          ],
+          "query": "我有一份这个学生的作业习惯记录，想据此给家长一份家庭辅导建议",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G02"
+          ],
+          "query": "想给家长讲清楚在家怎么配合孩子的学习",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G02",
+            "F02"
+          ],
+          "query": "家长干着急使不上劲，要么不管要么瞎管，辅导反而帮倒忙",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G02"
+          ],
+          "query": "家长问在家怎么fu导，给个建议清单",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "G02",
+            "F02",
+            "G08"
+          ],
+          "query": "先给家长一套在家辅导的方法，再针对几个习惯差的单独约谈",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F02",
+        "F08",
+        "G01",
+        "G02",
+        "H09",
+        "H10"
+      ]
+    }
+  ]
+}

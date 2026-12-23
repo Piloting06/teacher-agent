@@ -1,0 +1,508 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "续费预警",
+        "流失风险分析",
+        "续费判断",
+        "学员流失预警",
+        "续约可能性评估",
+        "到期续费提醒",
+        "续费风险扫描"
+      ],
+      "concepts": [
+        "续费",
+        "流失",
+        "风险信号",
+        "学员留存",
+        "课时消耗",
+        "出勤",
+        "跟进建议",
+        "续约"
+      ],
+      "id": "T09",
+      "intentPhrases": [
+        "担心学员到期不续",
+        "谁可能不再续费",
+        "出勤下滑要不要跟",
+        "家长态度变冷了",
+        "续费前想排查风险",
+        "课时快用完了",
+        "学员有流失迹象",
+        "判断续费可能性"
+      ],
+      "nextToolIds": [
+        "T08",
+        "F02",
+        "T10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T08",
+            "O03",
+            "O04"
+          ],
+          "query": "想知道哪些学员到期可能不再续费",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O03",
+            "T08",
+            "F02"
+          ],
+          "query": "最近几个娃上得越来越少，帮我看看到底咋回事",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T08",
+            "F02",
+            "O03"
+          ],
+          "query": "快到期了，接孩子时好几个家长没以前那么热情了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O03",
+            "O04",
+            "T08"
+          ],
+          "query": "这学期出勤和消课记录整理好了，帮我看看谁有流失风险",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T08",
+            "O04",
+            "O03"
+          ],
+          "query": "有学生课时快用完了，想提前判断续费可能性",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T08",
+            "O03",
+            "F02"
+          ],
+          "query": "每次都是学员走的时候才知道人家不满意，发现太晚了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T08",
+            "T10",
+            "O03"
+          ],
+          "query": "续费risk怎么提前判断出来，有没有啥办法",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F02",
+            "T08",
+            "T10"
+          ],
+          "query": "先看看谁到期可能不续，顺便帮我准备下续费前和家长聊什么",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T08",
+        "O03",
+        "O04",
+        "F02",
+        "T05",
+        "T10"
+      ]
+    },
+    {
+      "aliases": [
+        "老带新活动",
+        "转介绍方案",
+        "老生推荐",
+        "口碑裂变活动",
+        "推荐有礼",
+        "转介绍奖励",
+        "邀请拉新"
+      ],
+      "concepts": [
+        "转介绍",
+        "老带新",
+        "口碑",
+        "裂变",
+        "邀请话术",
+        "奖励",
+        "物料",
+        "活动规则"
+      ],
+      "id": "T10",
+      "intentPhrases": [
+        "老生愿意带朋友来",
+        "口碑变成转介绍",
+        "老带新怎么设计",
+        "推荐有奖励",
+        "家长帮我转发拉新",
+        "邀请话术怎么写",
+        "裂变活动搞起来",
+        "满意度转化成报名"
+      ],
+      "nextToolIds": [
+        "T03",
+        "T02",
+        "O09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T03",
+            "T02",
+            "T05"
+          ],
+          "query": "想设计一个老生带新生来就能拿到奖励的活动",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T03",
+            "T02"
+          ],
+          "query": "家长都说咱教得好，咋就没人帮着介绍朋友来呢",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T03",
+            "T02"
+          ],
+          "query": "班里有个妈妈总在家长群安利我们，想让她变成真正帮我拉新的人",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T03",
+            "T05",
+            "O09"
+          ],
+          "query": "去年搞过一次推荐送礼效果一般，想重新弄一套规则",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T03",
+            "T05",
+            "T02"
+          ],
+          "query": "想让老生口碑真正转起来，别白白浪费了",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T03",
+            "T02"
+          ],
+          "query": "满意度挺高的，可转介绍一个都没有，口碑全浪费了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T03",
+            "T05",
+            "T02"
+          ],
+          "query": "老带新活动怎么设计，referal那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T03",
+            "T02",
+            "O09"
+          ],
+          "query": "设计完老带新规则，顺带把介绍来的新孩子试听课也安排上",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T03",
+        "T02",
+        "T05",
+        "O09",
+        "T01",
+        "T07"
+      ]
+    },
+    {
+      "aliases": [
+        "排课",
+        "自动排课",
+        "课表排期",
+        "排班排课",
+        "冲突检测课表",
+        "教师档期排课",
+        "智能课表"
+      ],
+      "concepts": [
+        "排课",
+        "课表",
+        "时间冲突",
+        "教师档期",
+        "教室资源",
+        "排班",
+        "可执行课表",
+        "冲突说明"
+      ],
+      "id": "O01",
+      "intentPhrases": [
+        "几个老师时间撞了",
+        "教室不够排不开",
+        "学生时间凑不齐",
+        "想自动排出课表",
+        "排课有冲突",
+        "教师档期冲突",
+        "课表排到崩溃",
+        "排一张不冲突的表"
+      ],
+      "nextToolIds": [
+        "O02",
+        "O05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O02",
+            "O05",
+            "M05"
+          ],
+          "query": "把几个老师、几间教室、各班学生的时间排成一张不冲突的表",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O02",
+            "O05",
+            "M03"
+          ],
+          "query": "老师档期天天打架，教室也抢不到，帮我整张课表吧",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O02",
+            "O05",
+            "M05"
+          ],
+          "query": "周六八个班同时开课，老师五个教室四间，真排不开",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O02",
+            "O05",
+            "M05"
+          ],
+          "query": "老师空闲时段和各班人数都记在这了，能不能自动排出课表",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O02",
+            "O05",
+            "M03"
+          ],
+          "query": "老师和学生时间总撞，想自动排出不冲突的课表",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O02",
+            "O05",
+            "M05"
+          ],
+          "query": "每次排课都要来回改好几版，总有老师或教室撞上",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O02",
+            "O05",
+            "M05"
+          ],
+          "query": "排課表老是冲突，有没有auto排课的办法",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "O02",
+            "O05",
+            "O03"
+          ],
+          "query": "先把整周课表排出来，再帮我看看每个老师这周课时合不合理",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "O02",
+        "M05",
+        "O05",
+        "M03",
+        "O03"
+      ]
+    },
+    {
+      "aliases": [
+        "调课",
+        "补课安排",
+        "调课通知",
+        "请假补课",
+        "临时换课",
+        "改课协调",
+        "补课排期"
+      ],
+      "concepts": [
+        "调课",
+        "补课",
+        "临时变动",
+        "通知文本",
+        "影响名单",
+        "可选时间",
+        "协调",
+        "请假"
+      ],
+      "id": "O02",
+      "intentPhrases": [
+        "老师请假要调课",
+        "学生要补课",
+        "临时改时间通知谁",
+        "补课怎么排",
+        "调课影响哪些人",
+        "改课要发通知",
+        "补课时间凑不齐",
+        "临时变动太麻烦"
+      ],
+      "nextToolIds": [
+        "F01",
+        "O01"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F01",
+            "O01",
+            "O04"
+          ],
+          "query": "老师临时请假，帮我找出能调的时间并列出要通知的所有人",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F01",
+            "O01",
+            "O03"
+          ],
+          "query": "老师突然生病明天的课得挪一下，通知谁咋通知啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O01",
+            "F01",
+            "O03"
+          ],
+          "query": "法定假日落了一节课，学生档期都不一样，补课时间实在难凑",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O01",
+            "O03",
+            "F01"
+          ],
+          "query": "老师这周空档和这个班的学员名单都在，帮我找补课时间",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F01",
+            "O01",
+            "O03"
+          ],
+          "query": "要调一节课，得让所有相关人知道时间地点变了",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F01",
+            "O01",
+            "T05"
+          ],
+          "query": "每次改课都要挨个家长发消息，一个班发完半小时没了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O01",
+            "F01",
+            "O04"
+          ],
+          "query": "調课补課怎么协调，有没有现成通知模板",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F01",
+            "O01",
+            "O04"
+          ],
+          "query": "先把这节课调到下周三，再帮我写好发给家长的变更通知",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "O01",
+        "F01",
+        "O03",
+        "T05",
+        "O04"
+      ]
+    }
+  ]
+}

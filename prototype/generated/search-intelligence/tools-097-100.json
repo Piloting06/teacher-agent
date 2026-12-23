@@ -1,0 +1,500 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "教学配图",
+        "知识点插图",
+        "课件配图",
+        "课堂示意图",
+        "插图素材",
+        "教材插图",
+        "配图工具",
+        "示意图生成"
+      ],
+      "concepts": [
+        "插图",
+        "配图",
+        "知识点",
+        "示意图",
+        "可商用",
+        "多比例",
+        "风格"
+      ],
+      "id": "D07",
+      "intentPhrases": [
+        "找不到合适配图",
+        "课件需要配图",
+        "知识点配图",
+        "不会画教学图",
+        "缺一张示意图",
+        "想要可商用插图",
+        "画面太空洞",
+        "讲不清想看图"
+      ],
+      "nextToolIds": [
+        "D04",
+        "D06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "D06",
+            "D05"
+          ],
+          "query": "想要一张细胞分裂全过程的彩色插图",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "D09",
+            "D06"
+          ],
+          "query": "课件好几页全是字，帮我弄几张图填上去",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "D08",
+            "D09"
+          ],
+          "query": "明天讲水循环，黑板上画不清楚，想给学生看图",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D09",
+            "D04",
+            "D01"
+          ],
+          "query": "这段丝绸之路讲稿太干，能不能配几张示意图",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D08",
+            "D05",
+            "D06"
+          ],
+          "query": "想讲透一个知识点，缺张直观的图",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "D08"
+          ],
+          "query": "网上图片不是带水印就是风格不搭，自己又不会画",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D08",
+            "D05"
+          ],
+          "query": "帮生图一张光合作业过程的配图",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D04",
+            "D06",
+            "D09"
+          ],
+          "query": "生成几张浮力插图，再把这些图插进课件",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D04",
+        "D05",
+        "D06",
+        "D08",
+        "D09",
+        "D01"
+      ]
+    },
+    {
+      "aliases": [
+        "动画分镜",
+        "动画脚本",
+        "过程动画",
+        "动画分镜稿",
+        "动态演示脚本",
+        "教学动画",
+        "动画策划稿",
+        "分镜设计"
+      ],
+      "concepts": [
+        "动画",
+        "分镜",
+        "旁白",
+        "时间轴",
+        "动态演示",
+        "可视化",
+        "过程"
+      ],
+      "id": "D08",
+      "intentPhrases": [
+        "抽象过程讲不清",
+        "静态图看不懂",
+        "想做动态演示",
+        "动画分镜怎么写",
+        "过程可视化",
+        "想加旁白讲解",
+        "一帧一帧演示",
+        "原理靠动画讲"
+      ],
+      "nextToolIds": [
+        "D07",
+        "D09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "D09",
+            "D04"
+          ],
+          "query": "想给细胞分裂做一份带旁白和分镜的动画",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "D09",
+            "D05"
+          ],
+          "query": "光合作用老讲不明白，能不能弄个动画出来",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "D09",
+            "C02"
+          ],
+          "query": "讲到电流方向，学生总说想象不出来，想做个动态的",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "D09",
+            "D04"
+          ],
+          "query": "这段火山喷发的文字讲解，想改成动态分镜",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "D09",
+            "D05"
+          ],
+          "query": "抽象过程靠图说不清，想要分镜和旁白",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "D04",
+            "D09"
+          ],
+          "query": "PPT靠几张静态图硬讲，原理还是没人听得懂",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "D09"
+          ],
+          "query": "帮写个动画角本，要带分镜和配音",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D07",
+            "D09",
+            "D04"
+          ],
+          "query": "先把动画分镜写出来，再把每一格画面也生成",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D07",
+        "D09",
+        "D04",
+        "D05",
+        "D01"
+      ]
+    },
+    {
+      "aliases": [
+        "微课脚本",
+        "微课讲稿",
+        "短视频讲题",
+        "微课稿",
+        "短课脚本",
+        "视频课脚本",
+        "微课方案",
+        "录课脚本"
+      ],
+      "concepts": [
+        "微课",
+        "脚本",
+        "镜头",
+        "短时讲解",
+        "讲稿",
+        "分镜"
+      ],
+      "id": "D09",
+      "intentPhrases": [
+        "短时间讲清知识点",
+        "录微课没思路",
+        "五分钟讲透一个点",
+        "微课稿怎么写",
+        "镜头怎么安排",
+        "视频讲不到重点",
+        "不知道说什么",
+        "录课超时"
+      ],
+      "nextToolIds": [
+        "D07",
+        "D04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D08",
+            "D07",
+            "D04"
+          ],
+          "query": "想给这个知识点写一份五分钟讲完的稿子",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "D04",
+            "D08"
+          ],
+          "query": "下周要录微课，稿子还没头绪，帮我整一下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D08",
+            "D07",
+            "C07"
+          ],
+          "query": "学校要求每人录三分钟讲一个知识点，完全没思路",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D08",
+            "D04",
+            "D07"
+          ],
+          "query": "这是我的教案，想压成一个短讲解视频",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D08",
+            "D07",
+            "D04"
+          ],
+          "query": "一个知识点想几分钟讲清楚，脚本怎么搭",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D08",
+            "C09",
+            "D04"
+          ],
+          "query": "一讲就超时，重点也讲不透，视频又长又碎",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D08",
+            "D07",
+            "D04"
+          ],
+          "query": "帮弄个微颗脚本，带镜头安排的",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D07",
+            "D04",
+            "D08"
+          ],
+          "query": "先出微课讲稿，再把配图和课件一起准备好",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D08",
+        "D07",
+        "D04",
+        "D01",
+        "C07"
+      ]
+    },
+    {
+      "aliases": [
+        "格式统一",
+        "文档排版",
+        "资料排版",
+        "格式整理",
+        "统一样式",
+        "多文档排版",
+        "文档美化",
+        "排版整理"
+      ],
+      "concepts": [
+        "格式",
+        "排版",
+        "字体",
+        "编号",
+        "页眉页脚",
+        "统一样式"
+      ],
+      "id": "D10",
+      "intentPhrases": [
+        "文档格式乱",
+        "多份资料排版不一",
+        "标题字体不齐",
+        "编号页眉不一致",
+        "想统一文档样式",
+        "拼凑资料要整理",
+        "打印出来不好看",
+        "几个人写的合不到一起"
+      ],
+      "nextToolIds": [
+        "D01",
+        "D02"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D02",
+            "D04"
+          ],
+          "query": "把几份资料的标题字体和编号理成一套样式",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D02",
+            "D06"
+          ],
+          "query": "这些文档东拼西凑格式全乱，帮我整好看点",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D06",
+            "D04"
+          ],
+          "query": "组里每人写一节，拼起来发现标题字号编号全不一样",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D02",
+            "D09"
+          ],
+          "query": "三个老师写的教案，想排成统一格式",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D02",
+            "D06"
+          ],
+          "query": "一堆资料格式不统一，看着头疼想理一理",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D02",
+            "D03"
+          ],
+          "query": "每份资料格式都不一样，打印出来像好几本书拼的",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D02",
+            "D06"
+          ],
+          "query": "帮把这些文档排班统一，叶眉页脚也整好",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D01",
+            "D06",
+            "D02"
+          ],
+          "query": "先把格式统一了，再合成一份完整讲义发学生",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D01",
+        "D02",
+        "D04",
+        "D06",
+        "D03"
+      ]
+    }
+  ]
+}

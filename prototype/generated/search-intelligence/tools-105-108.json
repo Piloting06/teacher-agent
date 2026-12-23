@@ -1,0 +1,496 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "家长沟通话术",
+        "咨询应答话术",
+        "接待家长怎么说",
+        "异议处理话术",
+        "招生话术",
+        "家长疑问应答",
+        "课程顾问话术",
+        "谈单话术"
+      ],
+      "concepts": [
+        "家长异议",
+        "分场景沟通",
+        "成交转化",
+        "课程顾问",
+        "招生接待",
+        "异议回应"
+      ],
+      "id": "T05",
+      "intentPhrases": [
+        "家长咨询接不上话",
+        "不同家长问的点不一样",
+        "家长嫌贵要怎么回",
+        "试听后家长犹豫",
+        "怕被家长问住",
+        "想让家长报名",
+        "对比机构怎么回应",
+        "咨询下一步推什么"
+      ],
+      "nextToolIds": [
+        "T06",
+        "T02"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F09",
+            "T04",
+            "T03"
+          ],
+          "query": "想要一套按家长类型分场景的沟通话术和异议应对",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T03",
+            "T04"
+          ],
+          "query": "明天一上午好几个家长到访，接待话术帮我整一套呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F09",
+            "T04",
+            "T02"
+          ],
+          "query": "到访家长有的盯着价格有的盯着老师资历，我得分别应付",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F09",
+            "T09"
+          ],
+          "query": "上周跟一位家长微信聊了半天还卡在费用上，怎么把他劝回来",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T04",
+            "F09",
+            "T06"
+          ],
+          "query": "家长老说我再想想，怎么追问能把单签下来",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T04",
+            "F09",
+            "C10"
+          ],
+          "query": "一到咨询就紧张，被家长反问几句就接不上茬",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T04",
+            "F09"
+          ],
+          "query": "家长咨询话述怎么写，最好分场景那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T02",
+            "T06"
+          ],
+          "query": "先给我一套接待家长的说法，谈完顺带出入学测评和课程方案",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T04",
+        "T02",
+        "T03",
+        "F09",
+        "T10"
+      ]
+    },
+    {
+      "aliases": [
+        "课程方案定制",
+        "一对一课程规划",
+        "提分计划书",
+        "学员排课方案",
+        "个性化学习规划",
+        "辅导课程设计",
+        "课程包搭配",
+        "课次计划表"
+      ],
+      "concepts": [
+        "课程方案",
+        "阶段目标",
+        "课次安排",
+        "个性化规划",
+        "学习计划",
+        "教学进度",
+        "阶段检测"
+      ],
+      "id": "T06",
+      "intentPhrases": [
+        "给每个学生做课程规划",
+        "家长要详细上课安排",
+        "方案千篇一律",
+        "按学生水平排课次",
+        "怎么设阶段目标和检测",
+        "不同学生方案要不同",
+        "想给家长一份计划",
+        "学期上几次讲什么"
+      ],
+      "nextToolIds": [
+        "T07",
+        "P06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T07",
+            "T05",
+            "P07"
+          ],
+          "query": "想要一份带阶段目标、课次和检测的个性化上课方案",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T07",
+            "T02"
+          ],
+          "query": "这孩子基础弱，帮我弄一份针对性的课程计划呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T02",
+            "P07",
+            "T05"
+          ],
+          "query": "新报名的学生水平参差，每人都得单独出一份上课安排",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T02",
+            "T07",
+            "S09"
+          ],
+          "query": "我把孩子入学测的成绩发你，按这个做一份学习规划",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P07",
+            "T07",
+            "T05"
+          ],
+          "query": "给学员出的方案老是套模板，怎么弄得更贴身",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T07",
+            "T05",
+            "T02"
+          ],
+          "query": "每次给家长的方案都差不多，家长觉得不够用心",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T07",
+            "S09",
+            "P06"
+          ],
+          "query": "做个课规，要分阶段，最好带课次和检测节点",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T07",
+            "T08",
+            "P06"
+          ],
+          "query": "先做一份贴合孩子的上课计划，接着把提分路径也展示给家长看",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T07",
+        "T02",
+        "S09",
+        "P07",
+        "T05"
+      ]
+    },
+    {
+      "aliases": [
+        "提分路径图",
+        "提分规划展示",
+        "进步路线图",
+        "学习提升路径",
+        "分数提升方案",
+        "提分曲线报告",
+        "阶段提分计划",
+        "涨分路线"
+      ],
+      "concepts": [
+        "提分路径",
+        "阶段里程碑",
+        "当前水平",
+        "目标达成",
+        "进步可视化",
+        "成长曲线"
+      ],
+      "id": "T07",
+      "intentPhrases": [
+        "向家长证明能提分",
+        "给家长看提分过程",
+        "现在到目标怎么走",
+        "画出一条提分路线",
+        "家长要看到分阶段进步",
+        "里程碑节点怎么设",
+        "让家长相信课程有效",
+        "从当前分到目标分"
+      ],
+      "nextToolIds": [
+        "T08",
+        "T06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T06",
+            "S08",
+            "T02"
+          ],
+          "query": "想要一份从当前水平到目标分、带阶段里程碑的提分路线",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T06",
+            "T05",
+            "S08"
+          ],
+          "query": "家长老问上你们课能涨多少分，帮我整条提分路径出来",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T06",
+            "T05",
+            "T03"
+          ],
+          "query": "试听完家长还在犹豫，我想让他看到分阶段会怎么进步",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "T02",
+            "T06"
+          ],
+          "query": "孩子这次月考成绩单在这，帮我规划一条到学期末的进步路线",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T08",
+            "F03",
+            "T06"
+          ],
+          "query": "怎么把学生的进步过程做成让家长看得懂的图",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S08",
+            "S06",
+            "T05"
+          ],
+          "query": "家长总觉得报了班也不知道能涨几分，我心里也没底",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T06",
+            "T08",
+            "T02"
+          ],
+          "query": "做个提份路径图给家长，要分阶段带节点",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T08",
+            "T06",
+            "S08"
+          ],
+          "query": "先出一份提分路线给家长看，再配上学员阶段性服务报告",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T06",
+        "T08",
+        "T02",
+        "S08",
+        "S06"
+      ]
+    },
+    {
+      "aliases": [
+        "学员学情报告",
+        "续费服务报告",
+        "阶段学习总结",
+        "学员进度报告",
+        "学习成果汇报",
+        "出勤作业汇报",
+        "续费前总结",
+        "学情阶段小结"
+      ],
+      "concepts": [
+        "阶段服务",
+        "学习成果",
+        "续费汇报",
+        "出勤记录",
+        "进步总结",
+        "阶段小结"
+      ],
+      "id": "T08",
+      "intentPhrases": [
+        "续费前要学习总结",
+        "汇报学生进步",
+        "汇总出勤作业测评",
+        "让家长看到续费价值",
+        "阶段性成果怎么呈现",
+        "给家长看阶段表现",
+        "续费节点缺材料",
+        "整理这段时间服务记录"
+      ],
+      "nextToolIds": [
+        "T09",
+        "T10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "T07",
+            "O03"
+          ],
+          "query": "想要一份汇总出勤、作业、测评和进步的阶段性服务总结",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "T10",
+            "G04"
+          ],
+          "query": "快续费了，帮我把这孩子这学期的表现整一份给家长",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "F07",
+            "T07"
+          ],
+          "query": "续费前一个月，家长问孩子学得怎么样，我手上零散得很",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O03",
+            "T09",
+            "F07"
+          ],
+          "query": "我把孩子的打卡和月考记录整理在这了，帮我汇总成报告",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G04",
+            "F07",
+            "T09"
+          ],
+          "query": "怎么把一个学员这段时间的服务过程变成家长满意的总结",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "T07",
+            "O03"
+          ],
+          "query": "每次续费前都拿不出像样的学习成果给家长看",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "T10",
+            "F07"
+          ],
+          "query": "做份阶段性服雾报告，续费用",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T09",
+            "T10",
+            "T07"
+          ],
+          "query": "先出一份阶段服务总结，再判断这个学员续费风险高不高",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T09",
+        "T07",
+        "F07",
+        "G04",
+        "O03"
+      ]
+    }
+  ]
+}

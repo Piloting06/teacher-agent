@@ -1,0 +1,508 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "课后练习出题",
+        "一课一练生成",
+        "随堂作业编题",
+        "配套作业设计",
+        "当天作业出题",
+        "目标匹配作业",
+        "课后练习题组",
+        "作业题生成"
+      ],
+      "concepts": [
+        "课后练习",
+        "目标匹配",
+        "答案解析",
+        "配套作业",
+        "一课一练"
+      ],
+      "id": "H01",
+      "intentPhrases": [
+        "想出配套作业",
+        "找不到合适的练习题",
+        "作业和教学目标脱节",
+        "要出当天作业",
+        "配一节课的练习",
+        "临时找题来不及",
+        "出一份课后练习",
+        "想要带答案的作业"
+      ],
+      "nextToolIds": [
+        "H08",
+        "H04",
+        "H02"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "H08",
+            "E03"
+          ],
+          "query": "出一套和今天讲课重点对得上的练习，要带答案和详解",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "H08",
+            "C07"
+          ],
+          "query": "明天的课后作业帮我随便弄一下，别和课上讲的两码事",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "C07",
+            "H08"
+          ],
+          "query": "刚上完这节课，学生还需要巩固，可手头没有合适的配套题",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P03",
+            "H02"
+          ],
+          "query": "我手上有这节课的教案和目标，想据此出几道对应的练习",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H02",
+            "E03",
+            "C07"
+          ],
+          "query": "想要一节课对应的练习题组，要带详细解析",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P06",
+            "E03"
+          ],
+          "query": "每次布置作业都是临时翻教辅拼几道，学生做的和这节课目标根本对不上",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E03",
+            "H08",
+            "C07"
+          ],
+          "query": "出一份和这节内容配的练习，要带答案和解悉",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H08",
+            "H04",
+            "P03"
+          ],
+          "query": "先出一套配套练习，顺便评估下难度和预计用时，学生做完还得批改",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P03",
+        "P06",
+        "C07",
+        "H02",
+        "H08",
+        "E03"
+      ]
+    },
+    {
+      "aliases": [
+        "分层作业设计",
+        "三档作业",
+        "基础提高作业",
+        "分层练习",
+        "分层任务单",
+        "难易分层作业",
+        "A层B层C层作业",
+        "分层练习设计"
+      ],
+      "concepts": [
+        "分层作业",
+        "基础巩固提升",
+        "差异化教学",
+        "学生水平差异",
+        "三层任务",
+        "因材施教"
+      ],
+      "id": "H02",
+      "intentPhrases": [
+        "想分层布置作业",
+        "班里水平差距大",
+        "一套题不够用",
+        "想出基础巩固提高三档",
+        "给不同水平学生出题",
+        "优等生学困生兼顾",
+        "分层任务设计",
+        "一份作业分不出层次"
+      ],
+      "nextToolIds": [
+        "H08",
+        "H03",
+        "H04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "P07",
+            "H08"
+          ],
+          "query": "想要基础、巩固、提高三档练习，每个层次都配答案",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P04",
+            "H01",
+            "H08"
+          ],
+          "query": "班里好的吃不饱差的跟不上，作业帮我分成三档弄一下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P04",
+            "P07",
+            "H03"
+          ],
+          "query": "期中后两极分化明显，想给优等生和学困生布置不同难度的作业",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "E05",
+            "H08"
+          ],
+          "query": "我手上有一套平时用的练习卷，想按难易拆成基础题和拔高题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H03",
+            "P07"
+          ],
+          "query": "想要三个难度档次的练习，分别针对不同水平的学生",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P04",
+            "P07",
+            "H03"
+          ],
+          "query": "全班一套作业太简单优等生觉得无聊，太难了后进生又不会",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H08",
+            "P07"
+          ],
+          "query": "帮出一份分层作业，基础巩固提升三个leval都要",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H08",
+            "H03",
+            "H01"
+          ],
+          "query": "先出三档分层练习，看看难度分布合不合适，后面还要针对个别学生再单独调",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P07",
+        "P04",
+        "H01",
+        "H03",
+        "H08",
+        "S10"
+      ]
+    },
+    {
+      "aliases": [
+        "个性化作业设计",
+        "一人一作业",
+        "针对性练习",
+        "定制作业",
+        "学生专属作业",
+        "薄弱点作业",
+        "个别化练习",
+        "因人施作业"
+      ],
+      "concepts": [
+        "个性化作业",
+        "薄弱点",
+        "学生定制",
+        "针对性练习",
+        "错题对应",
+        "因人施教"
+      ],
+      "id": "H03",
+      "intentPhrases": [
+        "想针对每个学生出作业",
+        "学生薄弱点各不相同",
+        "想给某几个学生补差",
+        "一人一份个性化练习",
+        "按错题定制作业",
+        "给后进生单独出题",
+        "针对性练习设计",
+        "不同学生不同练习"
+      ],
+      "nextToolIds": [
+        "S07",
+        "S04",
+        "H04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S04",
+            "H02"
+          ],
+          "query": "给每个学生出一套针对他薄弱点的练习，各不相同",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "S05",
+            "H02"
+          ],
+          "query": "班里好几个学生错的地方都不一样，想一人一份单独练习帮我整一下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "S06",
+            "H02"
+          ],
+          "query": "刚讲完一个单元，从平时表现看每个学生卡住的地方不一样，想一人一套对症作业",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "S05",
+            "S07"
+          ],
+          "query": "我整理了几个学生各自的错题类型，想按这些薄弱点出针对性练习",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "H02",
+            "S06"
+          ],
+          "query": "想给几个薄弱点不同的学生，各出一份对症的作业",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "H02",
+            "G05"
+          ],
+          "query": "统一布置的作业对有的学生太简单有的又太难，针对性太差",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "S07",
+            "H02"
+          ],
+          "query": "出几份个姓化作业，一人一卷，针对薄弱点",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S07",
+            "S06",
+            "S09"
+          ],
+          "query": "先按薄弱点出一人一份的练习，做完想看看谁的问题最大再规划下一步",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H02",
+        "H01",
+        "S04",
+        "S07",
+        "S06",
+        "S05",
+        "G05"
+      ]
+    },
+    {
+      "aliases": [
+        "作业批改",
+        "批作业助手",
+        "批改帮手",
+        "自动批改",
+        "批作业工具",
+        "作业检查",
+        "判作业",
+        "批改作业"
+      ],
+      "concepts": [
+        "作业批改",
+        "正误判断",
+        "批改建议",
+        "问题标注",
+        "批改效率",
+        "批注反馈"
+      ],
+      "id": "H04",
+      "intentPhrases": [
+        "想快速批改作业",
+        "批作业太费时间",
+        "作业正误判断",
+        "想看哪些题错得多",
+        "批改重复太累",
+        "帮我判作业",
+        "作业问题标注",
+        "想提高批改效率"
+      ],
+      "nextToolIds": [
+        "H05",
+        "H06",
+        "H07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H05",
+            "H06",
+            "H01"
+          ],
+          "query": "判完一份作业，告诉我每道题对错，再标出问题给个修改建议",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H05",
+            "H06",
+            "E09"
+          ],
+          "query": "明天要交的作业帮我判一下，哪错了标出来，省得一本本翻",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E09",
+            "H06",
+            "H05"
+          ],
+          "query": "收上来五十多本作业，今晚根本批不完，想快点过一遍",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E09",
+            "H06",
+            "H07"
+          ],
+          "query": "学生作业已经收齐了，想对照标准答案逐题批改并标出每本的问题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H05",
+            "H06",
+            "H01"
+          ],
+          "query": "想判一份作业，逐题判断对错并给出批改建议",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E09",
+            "H05",
+            "H06"
+          ],
+          "query": "重复批作业占了我太多时间，机械对答案眼睛都要花了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E09",
+            "H05",
+            "H06"
+          ],
+          "query": "作业批改太慢，帮我自动判一下，每题对错标计出来",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H06",
+            "H07",
+            "H05"
+          ],
+          "query": "先把这批作业判完标出问题，然后帮我汇总全班错得多的地方，再准备一节讲评课",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H01",
+        "H05",
+        "H06",
+        "H07",
+        "E09",
+        "C08"
+      ]
+    }
+  ]
+}

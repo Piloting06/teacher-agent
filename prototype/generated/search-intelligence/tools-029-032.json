@@ -1,0 +1,479 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "实践作业",
+        "动手作业",
+        "非纸笔作业",
+        "项目式作业",
+        "调查型作业",
+        "综合实践任务",
+        "跨学科作业",
+        "体验式作业"
+      ],
+      "concepts": [
+        "项目式学习",
+        "跨学科实践",
+        "探究任务",
+        "真实情境",
+        "动手制作"
+      ],
+      "id": "H09",
+      "intentPhrases": [
+        "想布置动手做的任务",
+        "作业形式太单一",
+        "不要总做练习册",
+        "设计项目或调查",
+        "学生光在抄写背默",
+        "想弄点实践作业",
+        "体验式课后任务",
+        "作业脱离真实生活"
+      ],
+      "nextToolIds": [
+        "H08",
+        "H02",
+        "C04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "C04"
+          ],
+          "query": "想要几份能动手做的课后任务",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "C04"
+          ],
+          "query": "天天刷题烦死了，弄点不一样的咋办",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02"
+          ],
+          "query": "班上孩子作业全是抄写背默，想换换形式",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "P09",
+            "C04"
+          ],
+          "query": "这单元知识点我都列好了，能配点调查或制作活动吗",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "C04"
+          ],
+          "query": "想给学生布置个调查身边真实问题的作业",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02"
+          ],
+          "query": "作业老一套，孩子根本没兴趣做",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "C04"
+          ],
+          "query": "想布制一个项目是作业，project那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H08",
+            "H01"
+          ],
+          "query": "先设计个动手实践任务，再帮我看看用时合不合理",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H01",
+        "H02",
+        "H08",
+        "C04",
+        "P09",
+        "C06"
+      ]
+    },
+    {
+      "aliases": [
+        "假期作业计划",
+        "寒假作业安排",
+        "暑假作业规划",
+        "假期打卡任务",
+        "假期学习计划",
+        "长假作息表",
+        "假期每日任务"
+      ],
+      "concepts": [
+        "假期规划",
+        "阶段任务",
+        "每日打卡",
+        "节奏控制",
+        "检查节点"
+      ],
+      "id": "H10",
+      "intentPhrases": [
+        "假期作业怎么排",
+        "拆成每天的小任务",
+        "别让假期突击",
+        "要有定期检查节点",
+        "分周布置假期任务",
+        "假期学习计划",
+        "每日打卡任务",
+        "暑假作业怕做不完"
+      ],
+      "nextToolIds": [
+        "H08",
+        "F07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H08",
+            "F07"
+          ],
+          "query": "想要一份分到每天、带检查点的长假学习计划",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H08"
+          ],
+          "query": "暑假作业别堆一起，帮我拆成每天的任务呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H08",
+            "F07"
+          ],
+          "query": "一到开学就发现学生寒假全靠最后几天突击抄",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H08"
+          ],
+          "query": "我有这次假期的作业清单，能帮我排成每周任务吗",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H08",
+            "H01"
+          ],
+          "query": "想把长假作业分成几周，每周末安排个检查",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H08",
+            "F07"
+          ],
+          "query": "放假作业一发就没人管，等开学再查已经晚了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H08"
+          ],
+          "query": "暑假作业Planner帮我排一下每日打卡",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H08",
+            "H01"
+          ],
+          "query": "先排好暑假每天的任务，再帮我估一下总量会不会太多",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H01",
+        "H08",
+        "H02",
+        "S09",
+        "F07",
+        "H06"
+      ]
+    },
+    {
+      "aliases": [
+        "命题规划",
+        "试卷蓝图",
+        "命题框架",
+        "出卷规划表",
+        "考试蓝图",
+        "命题方案",
+        "试卷结构规划",
+        "出卷框架"
+      ],
+      "concepts": [
+        "命题蓝图",
+        "知识点分布",
+        "能力层级",
+        "难度结构",
+        "考查目标"
+      ],
+      "id": "E01",
+      "intentPhrases": [
+        "出卷前先规划",
+        "知识点分布不均",
+        "难度比例怎么定",
+        "搭一个命题框架",
+        "题型分值先定好",
+        "能力层级要覆盖",
+        "怕卷子覆盖不全",
+        "考查目标要均衡"
+      ],
+      "nextToolIds": [
+        "E02",
+        "E03",
+        "E04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E03",
+            "E04"
+          ],
+          "query": "出卷前想要一份知识点和能力层级的整体结构规划",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E03"
+          ],
+          "query": "快期末了，出卷的框架帮我先搭一下吧",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E08"
+          ],
+          "query": "组里出题老是谁想出啥出啥，最后卷子知识点不均",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E03"
+          ],
+          "query": "这是本学期的教学进度，能据此先排个考查蓝图吗",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E04"
+          ],
+          "query": "想出一张单元卷，先把各知识点的分值和难度比例定好",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E08"
+          ],
+          "query": "卷子全出完了才发现难题太多、覆盖面不够",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "E03"
+          ],
+          "query": "命提蓝图帮我生成一下blueprint",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E03",
+            "E04",
+            "E02"
+          ],
+          "query": "先定好命题蓝图，再帮我按它出一份完整的卷子",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E02",
+        "E03",
+        "E04",
+        "E07",
+        "E08",
+        "E06"
+      ]
+    },
+    {
+      "aliases": [
+        "双向细目表",
+        "细目表",
+        "命题细目表",
+        "双项细目表",
+        "试卷细目表",
+        "考查细目表",
+        "双向明细表",
+        "题型对照表"
+      ],
+      "concepts": [
+        "双向细目表",
+        "知识维度",
+        "能力维度",
+        "题型对应",
+        "分值统计"
+      ],
+      "id": "E02",
+      "intentPhrases": [
+        "手填细目表太累",
+        "想要双向细目",
+        "自动生成细目",
+        "知识点和题型对应",
+        "出卷要有对照表",
+        "细目表模板",
+        "题号对应知识点",
+        "一改版就要重排"
+      ],
+      "nextToolIds": [
+        "E03",
+        "E04",
+        "E07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E03",
+            "E07"
+          ],
+          "query": "想要一张知识点和题型一一对应的导出表格",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E03"
+          ],
+          "query": "细目表手动填要命，帮我整一份呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E08"
+          ],
+          "query": "组里交材料总催着要细目表，每次手敲效率太低",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E03",
+            "E04"
+          ],
+          "query": "卷子的大题和分值我都列好了，能直接生成双向细目吗",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E03"
+          ],
+          "query": "出单元卷之前想把每个考点对应什么题型先理清楚",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E03"
+          ],
+          "query": "手写细目表一改版就得重排，太费劲了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E03"
+          ],
+          "query": "双向细木表帮我导出一份excel",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E03",
+            "E04",
+            "E07"
+          ],
+          "query": "先把这份细目表理出来，再按它组卷和写评分细则",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E01",
+        "E03",
+        "E04",
+        "E07",
+        "E08",
+        "E06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "评分标准生成",
+        "主观题给分标准",
+        "答案与细则",
+        "分步给分表",
+        "阅卷评分细则",
+        "参考答案生成",
+        "扣分规则表",
+        "主观题评分量表"
+      ],
+      "concepts": [
+        "评分标准",
+        "得分点",
+        "主观题",
+        "扣分规则",
+        "参考答案",
+        "阅卷",
+        "评分细则"
+      ],
+      "id": "E07",
+      "intentPhrases": [
+        "主观题没统一标准",
+        "大题答案写到点上",
+        "不知道怎么给分",
+        "评分细则太粗",
+        "几个老师阅卷要统一",
+        "步骤分怎么拆",
+        "扣分规则说不清",
+        "给分全凭感觉"
+      ],
+      "nextToolIds": [
+        "E06",
+        "E08",
+        "E09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "E08",
+            "E09"
+          ],
+          "query": "帮我给大题写出分步得分点和扣分规则",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "H04"
+          ],
+          "query": "这个作文题咋打分，帮我弄下给分标准",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E08",
+            "E09",
+            "E10"
+          ],
+          "query": "这次期中主观题多，几个老师一起改怕不一致",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "E08"
+          ],
+          "query": "我有道材料分析题，帮我配个答案和给分点",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "H04"
+          ],
+          "query": "大题的评分细则能不能帮我拆细一点",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "E09"
+          ],
+          "query": "学生答案五花八门，我给分全凭感觉，太头疼",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "E08"
+          ],
+          "query": "帮生成下这道题的rubric，分步给分那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E08",
+            "E09"
+          ],
+          "query": "帮我把每道大题的给分点整理出来，然后再检查下卷子有没有错题",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E03",
+        "E04",
+        "E08",
+        "E09",
+        "S03",
+        "E06"
+      ]
+    },
+    {
+      "aliases": [
+        "试卷质检",
+        "试卷查错",
+        "错题歧义检查",
+        "命题校对",
+        "试卷质量审查",
+        "答案一致性校验",
+        "试卷通读检查",
+        "出卷把关"
+      ],
+      "concepts": [
+        "错题",
+        "歧义",
+        "难度分布",
+        "知识覆盖",
+        "答案一致性",
+        "命题质量",
+        "校对"
+      ],
+      "id": "E08",
+      "intentPhrases": [
+        "怕卷子有错题",
+        "题目表述有歧义",
+        "答案前后对不上",
+        "难度分布不合理",
+        "知识点覆盖不全",
+        "卷子先校一遍",
+        "命题把把关",
+        "怕超纲出错题"
+      ],
+      "nextToolIds": [
+        "E06",
+        "E09",
+        "E10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E07",
+            "E09"
+          ],
+          "query": "帮我把这套卷子的错题和歧义题挑出来",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E07",
+            "E09"
+          ],
+          "query": "卷子印之前帮我先校一下，别出笑话",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E07",
+            "E01"
+          ],
+          "query": "年级统考卷马上要付印，我还没来得及通读一遍",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E02",
+            "E07"
+          ],
+          "query": "我组好了一套期末卷，帮我查下有没有超纲和错题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E02",
+            "E07"
+          ],
+          "query": "这套题难度合不合适、知识点有没有漏，帮我看看",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E07",
+            "E09"
+          ],
+          "query": "上次月考有题出错了被家长投诉，这次特别担心",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E07",
+            "E09"
+          ],
+          "query": "帮review下试卷，看看有没有buge题",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E06",
+            "E09"
+          ],
+          "query": "帮我审下这套卷子有没有错题歧义，完了再配答题卡",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E03",
+        "E04",
+        "E07",
+        "E09",
+        "E10",
+        "E01"
+      ]
+    },
+    {
+      "aliases": [
+        "扫描批改",
+        "自动阅卷",
+        "答题卡识别",
+        "客观题批改",
+        "批卷神器",
+        "阅卷机",
+        "涂卡识别",
+        "卷面自动判分"
+      ],
+      "concepts": [
+        "扫描批改",
+        "客观题",
+        "答题卡",
+        "自动阅卷",
+        "识别",
+        "异常卷面",
+        "错题统计"
+      ],
+      "id": "E09",
+      "intentPhrases": [
+        "选择题改不过来",
+        "答题卡要扫",
+        "自动判客观题",
+        "一沓卷子要批",
+        "识别涂卡",
+        "批完要出分",
+        "异常卷面挑出来",
+        "批改太费时间"
+      ],
+      "nextToolIds": [
+        "E10",
+        "H06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E06",
+            "E07",
+            "E10"
+          ],
+          "query": "帮我把这摞答题卡扫出来自动判分",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "E10"
+          ],
+          "query": "选择题一大堆，帮我整下别让我一张张改",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E06",
+            "E10",
+            "H04"
+          ],
+          "query": "两个班一百多张卷子后天要出分，来不及手改",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E06",
+            "E07"
+          ],
+          "query": "我有一套涂卡卷子和标准答案，帮我扫完对分",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E06",
+            "H04"
+          ],
+          "query": "一沓客观题卷子帮我自动批一下",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "E10"
+          ],
+          "query": "每次月考批选择题都改到眼花，太折磨",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E06",
+            "E07"
+          ],
+          "query": "帮我Ocr识别下答题卡然后自动打分",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E10",
+            "H06"
+          ],
+          "query": "帮我把选择题扫了出分，然后看下全班哪些题错得多",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E06",
+        "E07",
+        "E10",
+        "H04",
+        "S06",
+        "E08"
+      ]
+    },
+    {
+      "aliases": [
+        "班级成绩分析",
+        "考后分析",
+        "成绩数据诊断",
+        "班情分析",
+        "成绩分布统计",
+        "班级考情报告",
+        "分层名单生成",
+        "月考数据分析"
+      ],
+      "concepts": [
+        "成绩分析",
+        "分数分布",
+        "题目表现",
+        "知识点短板",
+        "分层名单",
+        "班级诊断"
+      ],
+      "id": "E10",
+      "intentPhrases": [
+        "成绩只有排名看不出问题",
+        "哪些题错得多",
+        "班级分数分布",
+        "知识点短板在哪",
+        "要分层名单",
+        "哪块知识点没讲透",
+        "尖子生后进生分层",
+        "考完怎么复盘"
+      ],
+      "nextToolIds": [
+        "S06",
+        "F03",
+        "S07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E09",
+            "H06",
+            "S06"
+          ],
+          "query": "帮我把这次月考成绩分析出分数分布和各题得分率",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "S06"
+          ],
+          "query": "这成绩表光有排名，帮我看看班上到底哪儿有问题",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "F03"
+          ],
+          "query": "月考完要开质量分析会，我得拿出点真东西来",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "H06"
+          ],
+          "query": "我有个成绩表，帮我分析下哪些知识点是短板",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07"
+          ],
+          "query": "帮我把考试数据整理成分层名单和短板清单",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S06",
+            "S07",
+            "F03"
+          ],
+          "query": "每次考完只知道平均分，就是不知道该怎么改进",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "S06"
+          ],
+          "query": "帮分析下班成绩，给个data breakdown",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F03",
+            "S06"
+          ],
+          "query": "帮我把这次成绩按知识点拆开看短板，再生成几份给家长的沟通报告",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E09",
+        "H06",
+        "S06",
+        "F03",
+        "S07",
+        "E08"
+      ]
+    }
+  ]
+}

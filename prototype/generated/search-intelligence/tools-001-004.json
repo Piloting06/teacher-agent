@@ -1,0 +1,481 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "课标解读",
+        "课标要求",
+        "课标分析",
+        "课标拆解",
+        "新课标要求",
+        "课标要点",
+        "课程标准解读",
+        "课标对照"
+      ],
+      "concepts": [
+        "课标要求",
+        "能力层级",
+        "核心素养",
+        "教学边界",
+        "学业质量标准",
+        "学业要求"
+      ],
+      "id": "P01",
+      "intentPhrases": [
+        "这一课到底要教到什么程度",
+        "课标里这段话怎么理解",
+        "教多了怕超纲教少了不放心",
+        "课标要求太笼统看不懂",
+        "核心素养怎么落到这节课",
+        "哪些是必教哪些可以不教",
+        "课标说到的能力怎么对应",
+        "这课的重点是课标定的吗"
+      ],
+      "nextToolIds": [
+        "P02",
+        "P03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "P03",
+            "P05"
+          ],
+          "query": "想知道这节课按课程标准必须讲到哪个深度",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "P03"
+          ],
+          "query": "课标上那段话我看了半天没整明白咋回事",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05",
+            "P07"
+          ],
+          "query": "换了新教材，总担心期末考会超纲，心里没底",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "P03"
+          ],
+          "query": "我手里有课文和课后练习，不确定对应课标哪一条",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P02"
+          ],
+          "query": "这篇课文要讲到什么程度才算到位",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P02",
+            "P05"
+          ],
+          "query": "每次都是凭感觉教，总觉得讲多了或者没讲够",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05"
+          ],
+          "query": "课表帮我解读一下，这篇课文的核心素洋怎么落地",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P03",
+            "P05"
+          ],
+          "query": "先帮我理清课标要求，再据此定一下教学目标和重难点",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ]
+    },
+    {
+      "aliases": [
+        "教材解读",
+        "教材分析",
+        "教材梳理",
+        "课本内容分析",
+        "编写意图分析",
+        "教材深挖",
+        "课文解读",
+        "单元教材分析"
+      ],
+      "concepts": [
+        "教材分析",
+        "编写意图",
+        "核心概念",
+        "内容结构",
+        "单元衔接",
+        "前后联系"
+      ],
+      "id": "P02",
+      "intentPhrases": [
+        "教材这几页到底想讲什么",
+        "编写者为什么这么编排",
+        "课后练习和例题有什么联系",
+        "这个单元前后怎么衔接",
+        "核心概念到底是什么怎么递进",
+        "教材信息太散串不起来",
+        "这节课在整个单元什么位置",
+        "课文暗含哪些知识点"
+      ],
+      "nextToolIds": [
+        "P03",
+        "P05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05",
+            "P01"
+          ],
+          "query": "想把这节课的课本结构和核心知识点理清楚",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P01",
+            "P03"
+          ],
+          "query": "这课文翻来翻去也看不出个主线，咋整",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05"
+          ],
+          "query": "同组老师讨论时别人都说到点子上，我就抓不住重点",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P01"
+          ],
+          "query": "我手上是这单元几页内容和插图，想知道编排逻辑",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05"
+          ],
+          "query": "这一课的核心知识点有哪些，该按什么顺序讲",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05",
+            "P08"
+          ],
+          "query": "备课总是照着课本念，学生听着没意思我也讲不深",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05"
+          ],
+          "query": "帮我把这章课本深读一下，前后怎么衔街的",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P03",
+            "P05"
+          ],
+          "query": "先把教材这节吃透，然后顺势定出教学目标和重难点",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "D01"
+      ]
+    },
+    {
+      "aliases": [
+        "教学目标",
+        "课时目标",
+        "三维目标",
+        "目标设计",
+        "目标撰写",
+        "教学目标撰写",
+        "目标制定",
+        "学习目标"
+      ],
+      "concepts": [
+        "教学目标",
+        "行为目标",
+        "可观察可评价",
+        "能力层级",
+        "三维目标",
+        "学业表现"
+      ],
+      "id": "P03",
+      "intentPhrases": [
+        "这一课时的目标怎么写才具体",
+        "目标总是写太大没法评价",
+        "知识与能力目标怎么分",
+        "目标里该用什么行为动词",
+        "一节课的目标写几条合适",
+        "目标和课标怎么对应",
+        "学生学完能达到什么程度",
+        "目标写成空话怎么改"
+      ],
+      "nextToolIds": [
+        "P05",
+        "P06",
+        "H01"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "H01",
+            "C07"
+          ],
+          "query": "想要一节具体可测量的课时目标，写出来能照着检查达成情况",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "P02"
+          ],
+          "query": "目标我又写成大话套话了，帮我弄成能落地的",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "R03"
+          ],
+          "query": "教研员来听课，总说我目标太空、评价不了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P01",
+            "P02"
+          ],
+          "query": "我手上有课文和课标，想据此提炼这节课要达成的目标",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "P02"
+          ],
+          "query": "一节课目标写多少条、用什么动词才好检测",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "P02"
+          ],
+          "query": "写出来的目标自己都说不出怎么算达到了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "C07"
+          ],
+          "query": "帮我写这课时的mb，要具体可评价的别太空",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P05",
+            "C07"
+          ],
+          "query": "先定清楚本课时的教学目标，再据此设计重难点和课堂检测",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "C07",
+        "H01"
+      ]
+    },
+    {
+      "aliases": [
+        "学情分析",
+        "学情",
+        "学生分析",
+        "学情诊断",
+        "学情研判",
+        "学情报告",
+        "备课学情",
+        "学生基础分析"
+      ],
+      "concepts": [
+        "学情分析",
+        "认知起点",
+        "已有基础",
+        "学习困难",
+        "前概念",
+        "班级差异"
+      ],
+      "id": "P04",
+      "intentPhrases": [
+        "学生学这课之前会什么",
+        "这课学生会卡在哪里",
+        "学生的认知起点在哪",
+        "哪些是学生的已有经验",
+        "这个班学生普遍什么水平",
+        "学情怎么写才不空",
+        "学生最容易理解错的地方",
+        "学困生学这节会怎样"
+      ],
+      "nextToolIds": [
+        "P03",
+        "P05",
+        "P07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05",
+            "P07"
+          ],
+          "query": "想知道学生学这节课前已具备什么、可能在哪卡住",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P07",
+            "P05"
+          ],
+          "query": "这帮孩子基础参差不齐，学这块会不会懵",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "G01"
+          ],
+          "query": "刚接了个新班，完全不清楚他们之前基础打到哪了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "E10"
+          ],
+          "query": "我手里有上次小测的错题和成绩，想据此判断他们缺啥",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05"
+          ],
+          "query": "学生学这课最容易在哪个点出问题",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "G01"
+          ],
+          "query": "学情分析每次都写得很泛，自己都不信",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05"
+          ],
+          "query": "帮我研判下学生学这节的cognitive起点，会卡在哪",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P03",
+            "P07"
+          ],
+          "query": "先把学生学这节的学情摸清，再据此调整目标和设计分层任务",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P03",
+        "P05",
+        "P07",
+        "H02",
+        "G01",
+        "P06"
+      ]
+    }
+  ]
+}

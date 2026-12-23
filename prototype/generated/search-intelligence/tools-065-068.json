@@ -1,0 +1,510 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "值日表排班",
+        "值日轮换表",
+        "排值日",
+        "值日生安排",
+        "任务排班",
+        "值日分组",
+        "值日分工表",
+        "值日排班"
+      ],
+      "concepts": [
+        "值日",
+        "轮换排班",
+        "公平分配",
+        "替补",
+        "调换规则",
+        "值日表",
+        "任务分工"
+      ],
+      "id": "M05",
+      "intentPhrases": [
+        "想排得公平",
+        "值日老有冲突",
+        "值日排不均匀",
+        "谁该值日搞不清",
+        "排班总有人请假",
+        "想自动排值日",
+        "缺替补调换规则",
+        "值日轮换排不开",
+        "值日分工不明确"
+      ],
+      "nextToolIds": [
+        "M09",
+        "M01"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M04",
+            "M09",
+            "M01"
+          ],
+          "query": "帮我出一份公平的值日轮换表，带替补和调换规则",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M04",
+            "M01",
+            "M03"
+          ],
+          "query": "班里值日老排不均，谁请假就乱套，帮我弄下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M04",
+            "M01",
+            "M09"
+          ],
+          "query": "每周值日总有人请假换人，组长来找我乱得很",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M03",
+            "M04",
+            "M01"
+          ],
+          "query": "这是班里学生名单，帮我排出值日表和调换规则",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M04",
+            "M09",
+            "M01"
+          ],
+          "query": "想做个值日轮换表，要公平，怎么弄",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M01",
+            "M09",
+            "M04"
+          ],
+          "query": "值日表老有学生说不公平，请假替换也没个规矩",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M04",
+            "M03",
+            "M01"
+          ],
+          "query": "值日排班表咋做，要能自动伦换那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M09",
+            "M01"
+          ],
+          "query": "先排好值日轮换表和替换规则，再把值日表现纳入积分奖励",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M04",
+        "M03",
+        "M09",
+        "M01",
+        "O05",
+        "M02"
+      ]
+    },
+    {
+      "aliases": [
+        "活动策划",
+        "班级活动方案",
+        "活动方案设计",
+        "活动组织",
+        "活动策划案",
+        "活动规划",
+        "活动分工",
+        "活动流程设计"
+      ],
+      "concepts": [
+        "活动方案",
+        "活动流程",
+        "分工",
+        "预算",
+        "风险预案",
+        "班级活动",
+        "活动策划"
+      ],
+      "id": "M06",
+      "intentPhrases": [
+        "想办活动没思路",
+        "活动流程不完整",
+        "活动分工乱",
+        "需要活动预算",
+        "活动风险预案",
+        "活动方案怎么写",
+        "活动目标不清",
+        "办活动缺计划",
+        "活动细节没想全"
+      ],
+      "nextToolIds": [
+        "F01",
+        "M02",
+        "M10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M10",
+            "F01"
+          ],
+          "query": "帮我做一份班级活动的完整策划，目标流程分工预算都要",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M10",
+            "M09"
+          ],
+          "query": "班里要搞活动，我没头绪，帮我整一个方案出来",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "F01",
+            "M10"
+          ],
+          "query": "下周运动会前要搞个动员活动，我手上啥都没准备",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M10",
+            "F01",
+            "M09"
+          ],
+          "query": "活动主题已经定了，帮我补全流程分工和预算",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M10",
+            "F01"
+          ],
+          "query": "想策划一次班集体活动，方案要完整，包括风险预案",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M09",
+            "M02",
+            "F01"
+          ],
+          "query": "每次搞活动分工不清，当天乱成一锅粥",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M10",
+            "F01"
+          ],
+          "query": "班里搞活动的cehua案怎么弄，要带分工和预案",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F01",
+            "M10"
+          ],
+          "query": "先把活动方案和分工定下来，再出一份给家长的活动通知和安全预案",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M02",
+        "M10",
+        "O09",
+        "M09",
+        "F01",
+        "T10"
+      ]
+    },
+    {
+      "aliases": [
+        "班级问卷",
+        "班级调查问卷",
+        "匿名问卷",
+        "班级氛围调查",
+        "同学关系问卷",
+        "班级情况调查",
+        "班风问卷",
+        "问卷设计"
+      ],
+      "concepts": [
+        "匿名问卷",
+        "班级氛围",
+        "同学关系",
+        "调查统计",
+        "班风",
+        "班级凝聚力",
+        "问卷维度"
+      ],
+      "id": "M07",
+      "intentPhrases": [
+        "想了解班级氛围",
+        "同学关系摸不清",
+        "想匿名调查",
+        "班风有问题",
+        "想了解学生想法",
+        "班级凝聚力差",
+        "谁被孤立了",
+        "想做班级问卷",
+        "班级矛盾摸不透"
+      ],
+      "nextToolIds": [
+        "M02",
+        "G08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "G08",
+            "G07"
+          ],
+          "query": "帮我设计一份匿名问卷，了解班里的氛围和同学关系",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "G08",
+            "M08"
+          ],
+          "query": "班里最近气氛怪怪的，想搞个问卷摸摸底，帮我弄下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G09",
+            "M02"
+          ],
+          "query": "有几个学生被孤立，我想悄悄做个全班调查看看到底啥情况",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M08",
+            "G08",
+            "M02"
+          ],
+          "query": "这是之前班里的几条问题线索，帮我出一份调查用的问卷",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "G07",
+            "G08"
+          ],
+          "query": "想做个匿名班风调查，要带分析维度",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M08",
+            "G08",
+            "M02"
+          ],
+          "query": "班上气氛不对劲但根本不知道问题出在哪",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "G08",
+            "G09"
+          ],
+          "query": "班级问卷怎么做，医名那种，能统计关系",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M02",
+            "G08"
+          ],
+          "query": "先出一份匿名班级氛围问卷，做完后根据结果开一次主题班会",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M02",
+        "G08",
+        "G07",
+        "M08",
+        "M01",
+        "G09"
+      ]
+    },
+    {
+      "aliases": [
+        "行为记录分析",
+        "行为数据分析",
+        "班级行为记录",
+        "学生行为分析",
+        "违纪记录分析",
+        "行为记录整理",
+        "班级行为追踪",
+        "行为记录统计"
+      ],
+      "concepts": [
+        "行为记录",
+        "行为模式",
+        "高频事件",
+        "时间规律",
+        "触发因素",
+        "违纪",
+        "数据分析"
+      ],
+      "id": "M08",
+      "intentPhrases": [
+        "记录一堆看不出规律",
+        "想找出行为模式",
+        "谁老违纪",
+        "行为高频事件",
+        "行为触发因素",
+        "记录整理不出来",
+        "行为时间规律",
+        "想分析行为数据",
+        "记录攒太多理不清"
+      ],
+      "nextToolIds": [
+        "G07",
+        "M09",
+        "G08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G07",
+            "M09",
+            "G08"
+          ],
+          "query": "帮我把日常行为记录理出高频事件和时间规律",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "G02",
+            "M09"
+          ],
+          "query": "记了一大堆违纪，自己看不出来啥，帮我理一理",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G07",
+            "M09",
+            "G08"
+          ],
+          "query": "每天小本子记行为，攒了一学期了，说不出谁是主要问题",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "G07",
+            "M09"
+          ],
+          "query": "这是半学期的违纪登记，帮我分析下规律和触发因素",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "G07",
+            "M09"
+          ],
+          "query": "一堆日常表现记录，想看出规律和模式怎么整",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "G02",
+            "G08"
+          ],
+          "query": "记录写了很多，但每次总结还是凭感觉",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "G07",
+            "M09"
+          ],
+          "query": "违纪记录fenxi一下，想找规律和高频问题",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M09",
+            "G08"
+          ],
+          "query": "先把这学期违纪表现理出规律，再设计积分激励和找学生谈心",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M07",
+        "G07",
+        "M09",
+        "G02",
+        "G08",
+        "E10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "成绩反馈单",
+        "考试沟通函",
+        "成绩分析给家长",
+        "分数说明信",
+        "成绩变化说明",
+        "家长成绩反馈表",
+        "考后家长报告"
+      ],
+      "concepts": [
+        "成绩变化趋势",
+        "失分原因",
+        "学习优势",
+        "行动方案",
+        "个性化反馈",
+        "排名焦虑"
+      ],
+      "id": "F03",
+      "intentPhrases": [
+        "家长只看排名",
+        "跟家长讲成绩",
+        "成绩波动解释",
+        "这次考差了怎么说",
+        "退步原因给家长",
+        "成绩进步反馈",
+        "月考成绩沟通",
+        "不只说分数"
+      ],
+      "nextToolIds": [
+        "F02",
+        "F07",
+        "F08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "G04",
+            "F02"
+          ],
+          "query": "给家长一份说明成绩升降原因和下一步怎么做的事",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "F02",
+            "F01"
+          ],
+          "query": "家长群天天追着问排名，帮我弄份像样的说法呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "F02",
+            "F09"
+          ],
+          "query": "月考刚出分，好几个家长打电话问孩子为啥退步",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "G04",
+            "F07"
+          ],
+          "query": "手里有全班成绩表，想给每个家长出份变化说明",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G04",
+            "S06"
+          ],
+          "query": "这回考砸了，怎么跟家长讲清楚不止是分数",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "E10",
+            "G04"
+          ],
+          "query": "一发成绩家长就只比排名，原因办法都不听",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "F02",
+            "F07"
+          ],
+          "query": "成绩report给家长，专业点，别光列分数",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F07",
+            "F02",
+            "F08"
+          ],
+          "query": "出份成绩变化说明，顺手把下周跟进周报也排上",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "E10",
+        "F02",
+        "G04",
+        "F07",
+        "F08",
+        "S06"
+      ]
+    },
+    {
+      "aliases": [
+        "家长会流程",
+        "家长会策划",
+        "家长会准备",
+        "家长会议程",
+        "家长会讲稿",
+        "开家长会方案",
+        "家长会发言稿"
+      ],
+      "concepts": [
+        "家长会议程",
+        "班主任发言稿",
+        "班级数据分析",
+        "互动环节设计",
+        "会后任务",
+        "家校协同"
+      ],
+      "id": "F04",
+      "intentPhrases": [
+        "家长会怎么开",
+        "家长会讲什么",
+        "家长会没内容",
+        "准备家长会太累",
+        "家长会流程设计",
+        "家长会发言",
+        "家长会议程安排",
+        "家长会互动环节"
+      ],
+      "nextToolIds": [
+        "F05",
+        "F01",
+        "F09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F05",
+            "E10",
+            "F09"
+          ],
+          "query": "要一份完整家长会安排，含流程发言和数据呈现",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F05",
+            "F01",
+            "E10"
+          ],
+          "query": "马上开家长会了，帮我整一套流程和发言呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F05",
+            "G04",
+            "M02"
+          ],
+          "query": "头回当班主任开家长会，完全不知道从哪讲起",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "G04",
+            "F05"
+          ],
+          "query": "班级成绩和表现记录都齐了，想串成一场会",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F05",
+            "M02",
+            "F09"
+          ],
+          "query": "家长会那天到底讲啥，帮我理个清楚的思路",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F05",
+            "M02",
+            "C03"
+          ],
+          "query": "往年家长会讲完就冷场，互动环节也没设计",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F05",
+            "F01",
+            "E10"
+          ],
+          "query": "parent meeting方案，议程发言稿都要",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F01",
+            "F05",
+            "F09"
+          ],
+          "query": "家长会方案定好，接着把通知和课件一起出了",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F05",
+        "F01",
+        "E10",
+        "G04",
+        "F09",
+        "M02",
+        "F07"
+      ]
+    },
+    {
+      "aliases": [
+        "家长会课件",
+        "家长会幻灯片",
+        "家长会演示",
+        "家长会PPT模板",
+        "家长会投屏",
+        "开家长会用图",
+        "家长会汇报PPT"
+      ],
+      "concepts": [
+        "家长会课件",
+        "可编辑PPT",
+        "数据可视化",
+        "议程展示",
+        "版式排版",
+        "班级汇报"
+      ],
+      "id": "F05",
+      "intentPhrases": [
+        "家长会做课件",
+        "家长会课件",
+        "家长会投屏",
+        "讲稿变课件",
+        "家长会幻灯片",
+        "数据放课件里",
+        "家长会展示",
+        "做家长会汇报"
+      ],
+      "nextToolIds": [
+        "F01",
+        "D10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "D04",
+            "E10"
+          ],
+          "query": "把家长会内容做成一套能直接投影的课件",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "D04",
+            "D10"
+          ],
+          "query": "讲稿写完了，帮我捣鼓成PPT呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "D04",
+            "F01"
+          ],
+          "query": "家长会后天就开，总得在屏幕上放点东西",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "D04",
+            "E10"
+          ],
+          "query": "议程和数据都列好了，就差套幻灯片",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "D04",
+            "D10"
+          ],
+          "query": "开家长会得有套像样的课件，别干站着念",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "D04",
+            "D05"
+          ],
+          "query": "以前家长会屏幕啥也没有，就我干念稿子",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "D04",
+            "F01"
+          ],
+          "query": "家长会pptx，议程加成绩那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F01",
+            "F04",
+            "D10"
+          ],
+          "query": "家长会课件做完，顺手把通知文案也配上",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F04",
+        "D04",
+        "D10",
+        "E10",
+        "F01",
+        "D05"
+      ]
+    },
+    {
+      "aliases": [
+        "家访记录表",
+        "家访计划",
+        "家访记录本",
+        "家访提纲",
+        "家访登记",
+        "家访模板",
+        "家访前后"
+      ],
+      "concepts": [
+        "家访计划",
+        "访谈提纲",
+        "事实记录",
+        "后续措施",
+        "家庭背景",
+        "个案跟进"
+      ],
+      "id": "F06",
+      "intentPhrases": [
+        "家访怎么准备",
+        "家访记录",
+        "家访问什么",
+        "家访完记啥",
+        "家访提纲",
+        "家访后续跟进",
+        "去家访要聊啥"
+      ],
+      "nextToolIds": [
+        "F02",
+        "G05",
+        "F07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G03",
+            "G07"
+          ],
+          "query": "要一份访前定目标、访中记重点、访后有跟进的表",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G08",
+            "G03"
+          ],
+          "query": "明天去家访，帮我捋一下要问啥、回来记啥",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G03",
+            "F02"
+          ],
+          "query": "班里孩子状态不对，想去家里看看又不知聊啥",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F03",
+            "G07",
+            "F02"
+          ],
+          "query": "聊天记录和近期成绩都看了，列个家访要点",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G08",
+            "G03"
+          ],
+          "query": "第一次上门家访，到了不知道从哪开口",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G07",
+            "G05"
+          ],
+          "query": "每次家访完全凭记忆，回头啥也拎不清",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "G03",
+            "G07"
+          ],
+          "query": "家访plan和记录表，要结构化那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "G05",
+            "F07",
+            "F02"
+          ],
+          "query": "家访记完，把这孩子的帮扶方案和周报接着出",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F02",
+        "G03",
+        "G08",
+        "F03",
+        "F07",
+        "G07",
+        "G05"
+      ]
+    }
+  ]
+}

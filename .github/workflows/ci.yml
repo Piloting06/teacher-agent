@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  prototype-tests:
+    name: 前端原型构建与测试
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: prototype
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: prototype/pnpm-lock.yaml
+      - name: 安装依赖
+        run: pnpm install --frozen-lockfile
+      # test:sites 校验 dist/ 里的 Sites 打包产物，必须先构建
+      - name: 生产构建
+        run: pnpm run build
+      - name: Sites Worker 打包测试
+        run: pnpm run test:sites
+      - name: 搜索引擎测试
+        run: pnpm run test:search
+
+  search-router-tests:
+    name: 搜索路由单元测试
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 运行单元测试
+        run: python -m unittest discover -s tests -v

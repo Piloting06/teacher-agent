@@ -1,0 +1,495 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "写教学论文",
+        "论文搭骨架",
+        "经验变论文",
+        "教研论文提纲",
+        "论文写作辅导",
+        "投稿论文框架",
+        "论点怎么提炼",
+        "教学经验写文章"
+      ],
+      "concepts": [
+        "论文写作",
+        "论点提炼",
+        "写作提纲",
+        "教学经验",
+        "证据论证",
+        "学术规范"
+      ],
+      "id": "R09",
+      "intentPhrases": [
+        "想写教学论文",
+        "经验多但不会成文",
+        "论文结构怎么搭",
+        "评职称缺论文",
+        "论点提炼不出来",
+        "投期刊被退稿",
+        "实践要变文章",
+        "缺论据怎么补"
+      ],
+      "nextToolIds": [
+        "R10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R08",
+            "R05"
+          ],
+          "query": "帮我把这几年的教学做法整理成一篇能投出去的文章大纲",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R08",
+            "R05",
+            "R10"
+          ],
+          "query": "攒了一肚子教学心得，咋整成论文啊，真没头绪",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R08",
+            "R05"
+          ],
+          "query": "带了一学期项目式学习，想把成果写成论文投期刊，一开头就卡住",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R05",
+            "R02",
+            "R08"
+          ],
+          "query": "我有教学反思和几份听课记录，能帮我看看够不够撑一篇论文",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R08",
+            "R05"
+          ],
+          "query": "想把平时课堂上的好做法写成文章发表，论点结构帮我理理",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R08",
+            "R02",
+            "R05"
+          ],
+          "query": "论文写了一半发现全是空话，根本拿不出证据，该补啥",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R08",
+            "R05"
+          ],
+          "query": "教研paper的outline怎么搭，我自己再往里填内容",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R08",
+            "R02",
+            "R10"
+          ],
+          "query": "先帮我把教学论文的框架搭出来，再列清楚缺哪些课例证据，最后看看能不能并进职称材料",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R08",
+        "R05",
+        "R10",
+        "R01",
+        "R02"
+      ]
+    },
+    {
+      "aliases": [
+        "评职称打材料",
+        "述职报告怎么写",
+        "申报材料归类",
+        "成果汇总梳理",
+        "职称业绩整理",
+        "述职稿框架",
+        "多年教学材料归档",
+        "评职称清单"
+      ],
+      "concepts": [
+        "职称评审",
+        "述职报告",
+        "成果分类",
+        "证据清单",
+        "业绩材料",
+        "材料归档"
+      ],
+      "id": "R10",
+      "intentPhrases": [
+        "要评职称了",
+        "述职报告写啥",
+        "材料太散乱",
+        "成果要汇总",
+        "多年教学怎么呈现",
+        "申报材料清单",
+        "业绩整理不清",
+        "跨年度材料难归"
+      ],
+      "nextToolIds": [
+        "R09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R09",
+            "G10",
+            "R05"
+          ],
+          "query": "帮我把这几年的教学成果分类整理成评职称能用的材料清单",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G10",
+            "R09",
+            "R05"
+          ],
+          "query": "快评职称了，一柜子材料翻不出来，咋归拢啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G10",
+            "G04",
+            "R05"
+          ],
+          "query": "学校通知下周交述职报告，做了五年班主任一时不知道从哪写起",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R05",
+            "G10",
+            "R02"
+          ],
+          "query": "我有这几年的教案、获奖证书和公开课记录，能帮我理出述职框架吗",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G10",
+            "R05",
+            "G04"
+          ],
+          "query": "要把跨了好几年的教学成绩和带班经历汇总成一份述职稿",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R09",
+            "G10",
+            "R05"
+          ],
+          "query": "材料堆了一大摞，分不清哪些能算分，哪些是凑数的",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R09",
+            "G10",
+            "R05"
+          ],
+          "query": "申报材料业续太多，帮我分下哪些算核心成果",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R09",
+            "G10",
+            "R05"
+          ],
+          "query": "先把述职材料的框架和证据清单理出来，顺便看看论文还缺几篇，能不能一并补上",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R09",
+        "R05",
+        "G10",
+        "G04",
+        "R02"
+      ]
+    },
+    {
+      "aliases": [
+        "做学生讲义",
+        "整理单元讲义",
+        "知识点串讲义",
+        "一课一讲义",
+        "学习资料汇编",
+        "复习讲义",
+        "教材笔记练习汇总",
+        "学生自学手册"
+      ],
+      "concepts": [
+        "学习讲义",
+        "知识讲解",
+        "例题练习",
+        "复习清单",
+        "系统资料",
+        "单元整理"
+      ],
+      "id": "D01",
+      "intentPhrases": [
+        "想给学生做讲义",
+        "教材笔记练习太散",
+        "整理成系统资料",
+        "做复习讲义",
+        "知识点串成讲义",
+        "学生自学用资料",
+        "一课配一套讲义",
+        "讲义要带例题练习"
+      ],
+      "nextToolIds": [
+        "D05",
+        "D06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "D06",
+            "P06"
+          ],
+          "query": "帮我把这一章的知识点、例题和练习整理成一份学生能用的讲义",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D02",
+            "D05",
+            "D06"
+          ],
+          "query": "手头教材笔记练习一堆，咋给学生整成一份能看的讲义啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "D06",
+            "D10"
+          ],
+          "query": "学生总说复习没材料，我想把这学期的重难点串成一本小讲义发下去",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "D06",
+            "D02"
+          ],
+          "query": "我有教材这几页的批注和几道例题，能帮我扩成一份完整讲义吗",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "H01",
+            "D06"
+          ],
+          "query": "想把这单元的知识点讲清楚再配点例题练习，做成学生自学用的资料",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D10",
+            "D05",
+            "D06"
+          ],
+          "query": "给学生的资料东一块西一块，自己看着都乱，没法系统复习",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D05",
+            "D06",
+            "H01"
+          ],
+          "query": "给学生做份学习讲意，知识讲解例题练习复习都齐活",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D05",
+            "D10",
+            "D06"
+          ],
+          "query": "先帮我生成这章的学习讲义，再配一张知识点思维导图，最后统一一下格式",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D02",
+        "D05",
+        "D06",
+        "D04",
+        "D10",
+        "P06"
+      ]
+    },
+    {
+      "aliases": [
+        "试卷转Word",
+        "扫描卷变文档",
+        "旧试卷重排",
+        "题卷录入Word",
+        "试卷转可编辑",
+        "纸质卷子电子化",
+        "题目版式重排",
+        "扫描卷OCR"
+      ],
+      "concepts": [
+        "试卷重排",
+        "Word文档",
+        "扫描识别",
+        "版式还原",
+        "公式表格",
+        "可编辑文档"
+      ],
+      "id": "D02",
+      "intentPhrases": [
+        "扫描卷打不开",
+        "试卷变可编辑",
+        "题目版式乱了",
+        "旧卷转Word",
+        "公式表格要保留",
+        "纸质卷子电子化",
+        "题卷重排",
+        "扫描件改不了"
+      ],
+      "nextToolIds": [
+        "D01",
+        "D03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D10",
+            "E09"
+          ],
+          "query": "帮我把这张扫描的旧试卷还原成能编辑、带公式表格的Word文档",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E09",
+            "D01",
+            "D10"
+          ],
+          "query": "学生拍的卷子乱七八糟，咋弄成能改的Word啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E02",
+            "D03",
+            "D01"
+          ],
+          "query": "区里发的模拟卷只有扫描件，我要删两题改个分值，根本编辑不了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D01",
+            "D03",
+            "E09"
+          ],
+          "query": "我手上有一份扫描的数学卷子，公式和图都挺多，能帮我排成Word吗",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D10",
+            "D01",
+            "E09"
+          ],
+          "query": "想把一张扫进来的试卷整理成排版整齐、能改的电子版",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D10",
+            "E09",
+            "D01"
+          ],
+          "query": "扫描的卷子转出来公式全乱码，表格也错位，根本没法用",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D10",
+            "E09",
+            "D01"
+          ],
+          "query": "扫描卷转wrod总是丢公式，能不能保留排版",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D01",
+            "D03",
+            "E02"
+          ],
+          "query": "先把这份扫描卷重排成干净的Word，再挑几道题做成讲评课件",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D01",
+        "D03",
+        "D10",
+        "E09",
+        "E02"
+      ]
+    }
+  ]
+}

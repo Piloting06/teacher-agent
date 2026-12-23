@@ -1,0 +1,490 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "情绪观察本",
+        "学生情绪记录表",
+        "心理状态观察记录",
+        "学生状态追踪表",
+        "情绪变化记录",
+        "关注学生记录册",
+        "学生心情观察日记"
+      ],
+      "concepts": [
+        "情绪",
+        "观察记录",
+        "变化趋势",
+        "预警信号",
+        "心理状态",
+        "行为追踪"
+      ],
+      "id": "G07",
+      "intentPhrases": [
+        "担心学生状态",
+        "学生最近不对劲",
+        "记录缺乏条理",
+        "想追踪情绪变化",
+        "班里有几个情绪不稳的",
+        "需要关注哪些信号",
+        "观察记录没格式",
+        "怕学生出心理问题"
+      ],
+      "nextToolIds": [
+        "G08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "M08",
+            "G04"
+          ],
+          "query": "想把学生最近的情绪变化整理成有条理的记录",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G03"
+          ],
+          "query": "班里那几个情绪不太稳的学生，咋整能记清楚点",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "G03",
+            "F07"
+          ],
+          "query": "这周小测后好几个孩子闷闷不乐，想系统地记下他们的状态",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M08",
+            "G04"
+          ],
+          "query": "手上零散记了些学生平时的表现，想理成能看出趋势的表",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "G08",
+            "G03"
+          ],
+          "query": "担心某个学生最近状态不对，想把观察记成有条理的样子",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M08",
+            "G04"
+          ],
+          "query": "孩子情绪上的事记了一大堆流水账，根本看不出变化",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "G04",
+            "M08"
+          ],
+          "query": "学生情绪观察记彔想做成结构化的",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "G08",
+            "F02",
+            "F07"
+          ],
+          "query": "先把这些天观察到的学生状态记下来，再帮我准备一次谈心，最后通知家长",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G08",
+        "G01",
+        "G04",
+        "M08",
+        "G03",
+        "F07"
+      ]
+    },
+    {
+      "aliases": [
+        "谈心提纲",
+        "师生谈话准备",
+        "个别谈话设计",
+        "谈心话术",
+        "找学生聊聊的准备",
+        "面谈方案",
+        "谈心框架"
+      ],
+      "concepts": [
+        "谈心",
+        "倾听",
+        "开场白",
+        "谈话边界",
+        "行动约定",
+        "共情沟通"
+      ],
+      "id": "G08",
+      "intentPhrases": [
+        "找学生谈心",
+        "谈话总变成说教",
+        "不知道怎么开口",
+        "面谈准备",
+        "谈心没有效果",
+        "想让学生愿意说",
+        "个别谈话设计",
+        "谈完没有后续"
+      ],
+      "nextToolIds": [
+        "G07",
+        "F02"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G07",
+            "G03",
+            "G05"
+          ],
+          "query": "想要一份能让学生愿意开口、不变成说教的谈心方案",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G03",
+            "G07"
+          ],
+          "query": "明天要找学生谈话，帮我整一份开场和追问的问题",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G07",
+            "G05",
+            "G01"
+          ],
+          "query": "这孩子最近成绩掉得厉害又不说话，想好好聊聊但怕讲大道理",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G03",
+            "G07"
+          ],
+          "query": "之前几次和学生聊的效果不好，都是我在讲，想换个路子",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G07",
+            "G03",
+            "G05"
+          ],
+          "query": "一找学生谈话就变成我训他，想换个法子",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G03",
+            "G01"
+          ],
+          "query": "每次面谈都变成说教，孩子根本不接话",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G07",
+            "G03",
+            "G05"
+          ],
+          "query": "师生谈心话術怎么准备比较好",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "G07",
+            "G04",
+            "F07"
+          ],
+          "query": "帮我准备谈心提纲，聊完再把学生情绪一起记录下来",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G07",
+        "G03",
+        "G05",
+        "F02",
+        "G01"
+      ]
+    },
+    {
+      "aliases": [
+        "冲突调解话术",
+        "师生矛盾处理",
+        "学生打架调解",
+        "青春期沟通话术",
+        "同伴冲突处理",
+        "矛盾修复方案",
+        "冲突应对话术"
+      ],
+      "concepts": [
+        "冲突调解",
+        "去激化",
+        "事实澄清",
+        "关系修复",
+        "青春期",
+        "同伴矛盾"
+      ],
+      "id": "G09",
+      "intentPhrases": [
+        "师生冲突",
+        "学生打架",
+        "同伴矛盾",
+        "青春期顶撞",
+        "处理冲突",
+        "学生吵架",
+        "怎么化解矛盾",
+        "修复师生关系"
+      ],
+      "nextToolIds": [
+        "M02",
+        "F01"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "M02",
+            "F09"
+          ],
+          "query": "想要一套能平息冲突、理清事实再修复关系的话术",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "G08",
+            "M01"
+          ],
+          "query": "班上俩孩子吵起来还顶撞老师，这事儿咋处理",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "M01",
+            "F01"
+          ],
+          "query": "体育课上两个男生因分组吵起来越闹越大，我得赶紧稳住",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M08",
+            "G08",
+            "M01"
+          ],
+          "query": "学生自己写的经过和几个旁观同学的描述，想据此理个处理步骤",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "M02",
+            "M01"
+          ],
+          "query": "学生之间起冲突了，不知道该怎么说才不激化",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "M01",
+            "M02"
+          ],
+          "query": "一处理学生矛盾就各打五十大板，越调解越僵",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "M02",
+            "M01"
+          ],
+          "query": "青春期学生冲实怎么沟通比较好",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M02",
+            "F01",
+            "F02"
+          ],
+          "query": "先帮我搞定这起学生冲突的沟通，再准备一节班会讲相处，最后给家长说明",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G08",
+        "M01",
+        "M02",
+        "F09",
+        "G03",
+        "M08"
+      ]
+    },
+    {
+      "aliases": [
+        "学生成长档案",
+        "学生作品集",
+        "成长记录册",
+        "成长档案袋",
+        "学生发展档案",
+        "成长材料汇总",
+        "学生成长历程"
+      ],
+      "concepts": [
+        "成长档案",
+        "时间线",
+        "获奖记录",
+        "代表作品",
+        "成长叙事",
+        "活动评价"
+      ],
+      "id": "G10",
+      "intentPhrases": [
+        "材料太分散",
+        "获奖证书到处都是",
+        "学生档案乱",
+        "整理成长材料",
+        "作品评价没归拢",
+        "想做成长档案",
+        "活动材料没整理",
+        "给学生写成长叙事"
+      ],
+      "nextToolIds": [
+        "F08",
+        "G04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G04",
+            "F08",
+            "G01"
+          ],
+          "query": "想把学生这几年的获奖作品评价理出一条时间线和成长故事",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G04",
+            "F08",
+            "F07"
+          ],
+          "query": "学生的证书作品活动照片到处都是，帮我归拢成一份成长档案",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F08",
+            "G04",
+            "G07"
+          ],
+          "query": "学期末要给每个孩子出一份成长册，材料散在好几个文件夹",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F08",
+            "G04",
+            "G01"
+          ],
+          "query": "手上有这学期的活动照片、几张奖状扫描件和我的评语，想拼成完整档案",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G04",
+            "F08",
+            "G01"
+          ],
+          "query": "学生零零碎碎的材料想整理成一份成长记录",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G04",
+            "F08"
+          ],
+          "query": "孩子的成长材料东一份西一份，到要用的时候找不到",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G04",
+            "F08",
+            "G01"
+          ],
+          "query": "学生这几年的材料想整理成挡案",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F08",
+            "G04",
+            "G07"
+          ],
+          "query": "先把学生材料按时间理清楚，再据此写学期评语，最后生成阶段报告",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "G04",
+        "F08",
+        "G01",
+        "F07",
+        "G07"
+      ]
+    }
+  ]
+}

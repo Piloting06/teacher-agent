@@ -1,0 +1,499 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "每周经营汇报",
+        "分岗位周报",
+        "周度数据汇总",
+        "一周工作总结",
+        "校区周报",
+        "机构周报模板",
+        "多岗位数据周报",
+        "周复盘报告"
+      ],
+      "concepts": [
+        "周报",
+        "数据汇总",
+        "招生",
+        "教学服务",
+        "运营复盘",
+        "多岗位协同",
+        "工作总结"
+      ],
+      "id": "O07",
+      "intentPhrases": [
+        "各岗位数据汇总",
+        "一周经营数据整理",
+        "招生教学服务周报",
+        "分块整理本周情况",
+        "老板要看周报",
+        "每周复盘材料",
+        "多岗位数据合并",
+        "一周工作总结报告"
+      ],
+      "nextToolIds": [
+        "O10",
+        "O08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O08",
+            "O10",
+            "O03"
+          ],
+          "query": "把这周招生教学服务运营数据汇总成一份周报",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O10",
+            "O08"
+          ],
+          "query": "每周写周报头大，能不能帮我弄一下呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O10",
+            "O05",
+            "O03"
+          ],
+          "query": "校长周一开会要看各岗位数据，我手上好几张表",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O03",
+            "O05",
+            "O10"
+          ],
+          "query": "手里有出勤和课时统计表，想合成周报给老板看",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O10",
+            "O08"
+          ],
+          "query": "各岗位每周数据太散，拼一份周报好费劲",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O03",
+            "O05",
+            "O08"
+          ],
+          "query": "最怕周五，翻六七个群和表格凑这份总结",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O10",
+            "O08"
+          ],
+          "query": "要个周抱模板，自动拼多岗位数据那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "O10",
+            "O08",
+            "O03"
+          ],
+          "query": "先出这周各岗周报，再看看哪个数据看着不对",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "O08",
+        "O10",
+        "O03",
+        "O05",
+        "T08"
+      ]
+    },
+    {
+      "aliases": [
+        "渠道效果对比",
+        "招生渠道分析",
+        "线索来源分析",
+        "招生投放效果",
+        "获客成本分析",
+        "渠道转化报表",
+        "招生ROI分析",
+        "老带新效果"
+      ],
+      "concepts": [
+        "招生渠道",
+        "线索",
+        "到访",
+        "试听转化",
+        "获客成本",
+        "投放效果"
+      ],
+      "id": "O08",
+      "intentPhrases": [
+        "哪个招生渠道有效",
+        "线索到访转化成本",
+        "招生钱花哪有效",
+        "渠道投放效果对比",
+        "不同来源线索质量",
+        "招生投入产出",
+        "试听到访转化率",
+        "老带新渠道效果"
+      ],
+      "nextToolIds": [
+        "O10",
+        "T10",
+        "O09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "T03",
+            "T10"
+          ],
+          "query": "对比各招生渠道的线索到访试听和转化成本",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O10",
+            "O07"
+          ],
+          "query": "钱砸了好几个渠道，到底哪个有效咋算啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T10",
+            "O10",
+            "T05"
+          ],
+          "query": "地推老带新抖音全在投，老板问哪个划算",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "O10",
+            "T01"
+          ],
+          "query": "这个月各渠道线索表和成单记录都在手边",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O10",
+            "O07"
+          ],
+          "query": "不清楚招生钱花在哪个渠道最划算",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T03",
+            "T05",
+            "O10"
+          ],
+          "query": "各渠道线索不少，到访转化却一塌糊涂",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "O10"
+          ],
+          "query": "招生qu道效果对比，看ROI哪个最高",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "O10",
+            "T10",
+            "O09"
+          ],
+          "query": "先分析各渠道转化，再定下月投哪和老带新活动",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "O07",
+        "O10",
+        "T03",
+        "T10",
+        "T05",
+        "T01"
+      ]
+    },
+    {
+      "aliases": [
+        "招生活动方案",
+        "节点活动策划",
+        "校区活动方案",
+        "节日营销策划",
+        "活动物料分工",
+        "活动复盘模板",
+        "营销节点方案",
+        "活动执行清单"
+      ],
+      "concepts": [
+        "活动策划",
+        "节点营销",
+        "物料",
+        "人员分工",
+        "活动复盘",
+        "主题节奏"
+      ],
+      "id": "O09",
+      "intentPhrases": [
+        "节点活动怎么做",
+        "活动执行细节安排",
+        "招生活动策划",
+        "活动物料人员分工",
+        "节日营销方案",
+        "活动主题和节奏",
+        "复盘活动效果",
+        "节点活动方案"
+      ],
+      "nextToolIds": [
+        "O08",
+        "F01",
+        "T10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T10",
+            "T03",
+            "F01"
+          ],
+          "query": "出一个完整招生活动方案含主题物料和分工",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T10",
+            "O08",
+            "F01"
+          ],
+          "query": "又到招生季了，活动咋搞帮我整一套呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T10",
+            "M06",
+            "T03"
+          ],
+          "query": "每次节日活动都老一套，老师学生都疲了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O08",
+            "T10",
+            "F01"
+          ],
+          "query": "去年万圣节活动记录还在，想升级一版方案",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T10",
+            "O08"
+          ],
+          "query": "想做节点活动但流程细节总是不够用",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O08",
+            "O07"
+          ],
+          "query": "活动办完没效果，复盘也不知道看啥指标",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O08",
+            "O07",
+            "T10"
+          ],
+          "query": "双11活动方案，要有节奏和复pan指标",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F01",
+            "T10",
+            "O08"
+          ],
+          "query": "先出六一活动方案，再做家长通知和转介绍",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T10",
+        "T03",
+        "M06",
+        "O08",
+        "O07",
+        "F01"
+      ]
+    },
+    {
+      "aliases": [
+        "经营问题诊断",
+        "机构体检报告",
+        "经营健康检查",
+        "校区数据诊断",
+        "经营问题定位",
+        "收入续费排查",
+        "经营优先动作",
+        "数据问题排查"
+      ],
+      "concepts": [
+        "经营诊断",
+        "收入",
+        "续费",
+        "满班率",
+        "人效",
+        "问题定位"
+      ],
+      "id": "O10",
+      "intentPhrases": [
+        "机构哪里出了问题",
+        "经营数据看不出问题",
+        "收入续费下滑原因",
+        "满班率人效分析",
+        "核心问题在哪",
+        "数据多但没方向",
+        "经营优先动作",
+        "经营问题定位"
+      ],
+      "nextToolIds": [
+        "T09",
+        "O09",
+        "O08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "T09",
+            "O08"
+          ],
+          "query": "从收入续费满班率人效找出核心问题和优先动作",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "O08",
+            "T09"
+          ],
+          "query": "数据一堆就是不知道机构哪儿不对劲",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "O08",
+            "O03"
+          ],
+          "query": "这个月收入掉了续费也差，老板让我找原因",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "O04",
+            "O08"
+          ],
+          "query": "近三个月财务和续费报表都在，帮我查问题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "O08",
+            "T09"
+          ],
+          "query": "数据很多但定位不出机构经营核心问题",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O05",
+            "O03",
+            "O09"
+          ],
+          "query": "满班率低人效差，可看不出该先抓哪个",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "T09",
+            "O08"
+          ],
+          "query": "机构体检，看看收入续非哪块出了问题",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T09",
+            "O09",
+            "O08"
+          ],
+          "query": "先诊断经营问题在哪，再排优先动作和续费风险",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "O07",
+        "O08",
+        "O03",
+        "T09",
+        "O04",
+        "O05"
+      ]
+    }
+  ]
+}

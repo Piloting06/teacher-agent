@@ -1,0 +1,507 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "班级积分系统",
+        "积分兑换方案",
+        "多元评价表",
+        "班级奖励规则",
+        "积分银行",
+        "荣誉兑换",
+        "班级评价机制"
+      ],
+      "concepts": [
+        "积分制",
+        "多元评价",
+        "荣誉兑换",
+        "正向激励",
+        "过程性评价",
+        "积分银行",
+        "评价维度"
+      ],
+      "id": "M09",
+      "intentPhrases": [
+        "想做积分奖励",
+        "奖励只看成绩怕攀比",
+        "搞个积分兑换",
+        "多元评价方式",
+        "班级荣誉体系",
+        "积分怎么管理",
+        "不想只奖励成绩好的",
+        "想设计激励机制"
+      ],
+      "nextToolIds": [
+        "M08",
+        "G04",
+        "F08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M01",
+            "M10",
+            "G01",
+            "M08"
+          ],
+          "query": "要一套覆盖学习态度和合作的多元积分兑换方案",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M10",
+            "M06",
+            "G01"
+          ],
+          "query": "班里发奖老发本子，想换换花样咋整",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M08",
+            "M01",
+            "G02"
+          ],
+          "query": "后排几个调皮的最近积极了，想用积分稳住，又怕攀比",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M01",
+            "M04",
+            "M08"
+          ],
+          "query": "手上有个草拟的奖惩条例，想升级成系统积分制",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G01",
+            "G04",
+            "F08"
+          ],
+          "query": "不想只奖励成绩好的，要做成多元评价",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "M01",
+            "G01"
+          ],
+          "query": "小红花发到手软，学生还嫌不公平，头疼",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M08",
+            "M01",
+            "M04"
+          ],
+          "query": "做个班机积分系统，怕攀比咋办",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M08",
+            "F08",
+            "G04"
+          ],
+          "query": "先把积分兑换方案弄出来，再配记录表和学期评语",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M01",
+        "M04",
+        "M08",
+        "M10",
+        "G01",
+        "G04"
+      ]
+    },
+    {
+      "aliases": [
+        "班级文化设计",
+        "班名口号生成",
+        "班级主题策划",
+        "班级形象包装",
+        "班级理念提炼",
+        "班徽班训设计",
+        "文化墙策划"
+      ],
+      "concepts": [
+        "班级文化",
+        "班级理念",
+        "视觉主题",
+        "班名口号",
+        "文化墙",
+        "活动矩阵",
+        "班级认同感"
+      ],
+      "id": "M10",
+      "intentPhrases": [
+        "想给班级定主题",
+        "班名和口号不搭",
+        "搞个班级文化",
+        "墙面布置没主题",
+        "班级口号想不出来",
+        "想统一班级视觉",
+        "班级活动没主线"
+      ],
+      "nextToolIds": [
+        "M02",
+        "M06",
+        "D07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M06",
+            "M09",
+            "M01"
+          ],
+          "query": "要一套班名口号加墙面布置的统一主题方案",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "M06",
+            "M02"
+          ],
+          "query": "班里文化墙老换不出花样，帮我整一套呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M01",
+            "M02",
+            "M09"
+          ],
+          "query": "新接手一个班，想从头把班级氛围做起来，没方向",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M01",
+            "M06",
+            "M02"
+          ],
+          "query": "有句班训了，但班名和活动还各管各的",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M06",
+            "M09"
+          ],
+          "query": "想把班级口号和墙面串成一条线",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M09",
+            "M01"
+          ],
+          "query": "班名口号活动各搞各的，学生都说看不懂",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D07",
+            "M06",
+            "M02"
+          ],
+          "query": "想做个班级VI，班名口号墙体布置统一一下",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M02",
+            "M06",
+            "D07"
+          ],
+          "query": "先把班级文化和主题定下来，再做配套班会和活动策划",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M01",
+        "M02",
+        "M06",
+        "M09",
+        "M04",
+        "D07"
+      ]
+    },
+    {
+      "aliases": [
+        "家长群通知",
+        "班级通知模板",
+        "群通知文案",
+        "家长会通知",
+        "活动通知生成",
+        "班级群发助手",
+        "通知写法"
+      ],
+      "concepts": [
+        "家长通知",
+        "群通知",
+        "通知要素",
+        "时间地点",
+        "准备事项",
+        "沟通语气",
+        "家校信息"
+      ],
+      "id": "F01",
+      "intentPhrases": [
+        "想发个家长通知",
+        "通知总漏信息",
+        "群通知写不生动",
+        "家长会怎么通知",
+        "活动通知模板",
+        "通知语气太硬",
+        "想写得清楚又不冷冰冰"
+      ],
+      "nextToolIds": [
+        "F04",
+        "M06",
+        "F07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "M06",
+            "F02"
+          ],
+          "query": "要一条写清楚时间地点和准备事项的家长会通知",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "F07",
+            "F02"
+          ],
+          "query": "明天家长会，群通知帮我弄一下呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M06",
+            "F02",
+            "H10"
+          ],
+          "query": "秋游前要发通知，每次都有家长漏带东西",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M06",
+            "F04",
+            "F02"
+          ],
+          "query": "手上有张活动安排表，帮我转成家长看得懂的通知",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F02",
+            "F07",
+            "F09"
+          ],
+          "query": "想发个清楚又不生硬的活动通知",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F09",
+            "F07",
+            "F02"
+          ],
+          "query": "群里发通知总有人问东问西，信息老写不全",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F04",
+            "F09",
+            "F02"
+          ],
+          "query": "家长hui通知怎么写得全又不冷冰冰",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M06",
+            "F09",
+            "F07"
+          ],
+          "query": "先把秋游通知写好，再配一份活动方案和家长群答疑话术",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F02",
+        "F04",
+        "F07",
+        "M06",
+        "F09",
+        "H10"
+      ]
+    },
+    {
+      "aliases": [
+        "家长沟通话术",
+        "一对一谈话",
+        "敏感问题怎么谈",
+        "家长谈话准备",
+        "私聊家长怎么说",
+        "沟通话术模板",
+        "家长沟通技巧"
+      ],
+      "concepts": [
+        "家长沟通",
+        "敏感话题",
+        "沟通话术",
+        "事实影响建议",
+        "家校合作",
+        "谈话结构",
+        "共情表达"
+      ],
+      "id": "F02",
+      "intentPhrases": [
+        "不知怎么和家长开口",
+        "敏感问题怎么谈",
+        "家长谈话没思路",
+        "怕家长不配合",
+        "成绩退步怎么沟通",
+        "行为问题怎么跟家长说",
+        "想准备沟通话术"
+      ],
+      "nextToolIds": [
+        "F03",
+        "F06",
+        "G05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F03",
+            "F09",
+            "F06"
+          ],
+          "query": "要一份事实影响建议加合作请求的家长谈话稿",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F03",
+            "G08",
+            "F09"
+          ],
+          "query": "明天约了个家长，话术帮我捋一捋",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G02",
+            "F03",
+            "G08"
+          ],
+          "query": "班里有个孩子最近上课总走神，约了家长来谈，不知道从哪开口",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F09",
+            "F03",
+            "G09"
+          ],
+          "query": "有段微信聊天记录，家长情绪挺大，想准备个回应",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G08",
+            "F09",
+            "F06"
+          ],
+          "query": "敏感问题想跟家长聊，又怕开口就僵",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F09",
+            "G09",
+            "F03"
+          ],
+          "query": "一跟家长说孩子的问题就吵架，每次都不欢而散",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F03",
+            "G08",
+            "F06"
+          ],
+          "query": "1对1家长沟通怎么开头",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F03",
+            "G05",
+            "F06"
+          ],
+          "query": "先把谈话话术准备好，再生成一份成绩报告和后续跟进计划",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "F01",
+        "F03",
+        "F09",
+        "F06",
+        "G08",
+        "G09"
+      ]
+    }
+  ]
+}

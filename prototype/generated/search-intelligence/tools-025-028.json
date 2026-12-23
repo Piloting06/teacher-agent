@@ -1,0 +1,508 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "批改评语",
+        "作业评语",
+        "评语帮写",
+        "批语生成",
+        "评语助手",
+        "作业批语",
+        "评语模板",
+        "反馈评语"
+      ],
+      "concepts": [
+        "评语",
+        "批改反馈",
+        "鼓励语",
+        "个性化评语",
+        "正向激励",
+        "书面反馈"
+      ],
+      "id": "H05",
+      "intentPhrases": [
+        "评语千篇一律",
+        "想写不一样的评语",
+        "不知道怎么鼓励学生",
+        "每次都是那几句话",
+        "评语想写得具体些",
+        "批改后想配评语",
+        "想针对个人写反馈",
+        "评语写不出新意"
+      ],
+      "nextToolIds": [
+        "H06",
+        "H07",
+        "F08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F08",
+            "H04",
+            "G04"
+          ],
+          "query": "想给每份作业写出不一样的反馈和鼓励",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "F08",
+            "S04"
+          ],
+          "query": "批改完了评语写不出花来，帮我整几句",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "F08",
+            "H06"
+          ],
+          "query": "全班五十本作业，每本评语都差不多，家长都看腻了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "H06",
+            "D01"
+          ],
+          "query": "今天数学作业批改完，想给几个突出的配句评语",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F08",
+            "H04",
+            "G04"
+          ],
+          "query": "批改后想给每个人写点具体又走心的反馈",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "F08",
+            "S04"
+          ],
+          "query": "每次写评语就那几个词，自己都觉得敷衍",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "F08",
+            "H06"
+          ],
+          "query": "批改评语词穷了，来几条不一样的thx",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H06",
+            "H07",
+            "C08"
+          ],
+          "query": "帮我把批改评语写了，再总结下全班这次作业的通病",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H04",
+        "F08",
+        "H06",
+        "G04",
+        "S04"
+      ]
+    },
+    {
+      "aliases": [
+        "班级错题分析",
+        "作业通病总结",
+        "共性问题",
+        "错题统计",
+        "高频错误",
+        "全班错题",
+        "作业问题诊断",
+        "错误归类"
+      ],
+      "concepts": [
+        "共性问题",
+        "高频错误",
+        "错题统计",
+        "错误归类",
+        "学生分组",
+        "补救重点",
+        "班级诊断"
+      ],
+      "id": "H06",
+      "intentPhrases": [
+        "想知道全班哪道题错最多",
+        "批完作业想总结问题",
+        "想把错题归类",
+        "不知道这次作业问题在哪",
+        "想统计高频错题",
+        "哪些学生错在同一题",
+        "想给全班分个组",
+        "找出共性错误"
+      ],
+      "nextToolIds": [
+        "H07",
+        "C08",
+        "S07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "H04",
+            "E10"
+          ],
+          "query": "想知道这次作业全班错得最多的是哪几道题",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "H07",
+            "C08"
+          ],
+          "query": "批完一大摞作业，能不能帮我捋一捋大家都栽哪了",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "C08",
+            "E10"
+          ],
+          "query": "每次批完作业只知道哪些人错，不清楚整体规律",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "H07",
+            "E10",
+            "S04"
+          ],
+          "query": "这是本次单元练习的批改记录，想看看普遍问题出在哪",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "H04",
+            "C08"
+          ],
+          "query": "批完作业想总结下这次大家的主要问题",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "S07",
+            "C08"
+          ],
+          "query": "一本一本翻，看不出全班到底卡在哪个知识点",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H04",
+            "H07",
+            "E10"
+          ],
+          "query": "作业错题太多，帮我stat下哪些是高频错点",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H07",
+            "D03",
+            "C02"
+          ],
+          "query": "先帮我统计全班作业的高频错误，再排一节讲评课",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H04",
+        "H07",
+        "H05",
+        "C08",
+        "E10",
+        "S04"
+      ]
+    },
+    {
+      "aliases": [
+        "作业讲评",
+        "讲评课",
+        "错题讲评",
+        "作业讲解",
+        "讲评方案",
+        "作业订正课",
+        "讲评设计",
+        "错题讲解"
+      ],
+      "concepts": [
+        "讲评课",
+        "错题讲解",
+        "变式题",
+        "错因分析",
+        "典型题",
+        "讲评顺序"
+      ],
+      "id": "H07",
+      "intentPhrases": [
+        "不知道作业哪道题该讲",
+        "想安排讲评顺序",
+        "错题不知道怎么讲",
+        "想上节作业讲评课",
+        "讲评没思路",
+        "想准备变式题",
+        "哪些题值得展开讲",
+        "作业订正怎么安排"
+      ],
+      "nextToolIds": [
+        "D03",
+        "C02",
+        "S05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "D03",
+            "C02"
+          ],
+          "query": "想安排一节作业讲评课，知道先讲什么后讲什么",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "S04",
+            "S05"
+          ],
+          "query": "明天要讲作业错题，讲哪些咋讲没头绪，帮我想想",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "C09",
+            "D03"
+          ],
+          "query": "一节课四十分钟，作业错题多根本讲不完，得挑着讲",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "H04",
+            "S04"
+          ],
+          "query": "这是昨天布置的练习和正确率，想据此准备一节讲评",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "C02",
+            "S05"
+          ],
+          "query": "作业错了一大片，想好好讲讲但又怕讲不完",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "C02",
+            "C03"
+          ],
+          "query": "每次讲评都是从头到尾过一遍，学生越听越走神",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H06",
+            "S05",
+            "C02"
+          ],
+          "query": "明天作业讲平，求个讲解顺序和配套变式题",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D03",
+            "D04",
+            "C02"
+          ],
+          "query": "帮我定下讲评顺序和重点题，再把课件一起做出来",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H06",
+        "D03",
+        "D04",
+        "C02",
+        "S05",
+        "S04"
+      ]
+    },
+    {
+      "aliases": [
+        "作业量评估",
+        "作业难度分析",
+        "用时预估",
+        "题量评估",
+        "难度评估",
+        "作业时长",
+        "作业负担评估",
+        "题量分析"
+      ],
+      "concepts": [
+        "难度分布",
+        "预计用时",
+        "题量控制",
+        "删减建议",
+        "作业负担",
+        "难度梯度"
+      ],
+      "id": "H08",
+      "intentPhrases": [
+        "怕作业布置太多",
+        "想知道作业要做多久",
+        "作业难度合不合适",
+        "想预估作业用时",
+        "题量会不会超",
+        "难度分布想看看",
+        "作业要不要删几道",
+        "怕学生写不完"
+      ],
+      "nextToolIds": [
+        "H02",
+        "H01",
+        "H10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "E08"
+          ],
+          "query": "想知道这份作业学生大概要做多久，难度够不够",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "H10"
+          ],
+          "query": "作业布置下去怕太多，帮我看看题量合不合适",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "H10"
+          ],
+          "query": "老有家长反映孩子写作业写到很晚，想查查是不是量大了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "E08"
+          ],
+          "query": "这是我选的一套课后练习，想估一下难度和用时",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "E08"
+          ],
+          "query": "这份作业布置下去会不会太难或者太多",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "H10"
+          ],
+          "query": "每次估不准作业量，要么太简单要么写不完",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H01",
+            "H02",
+            "E01"
+          ],
+          "query": "作业量把不准，帮我评古下难度和大概用时",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H02",
+            "H01",
+            "H03"
+          ],
+          "query": "先帮我看看这作业量合不合理，再调成基础提高两套",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "H01",
+        "H02",
+        "H10",
+        "H03",
+        "E08"
+      ]
+    }
+  ]
+}

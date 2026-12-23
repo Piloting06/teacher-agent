@@ -1,0 +1,492 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "招生测试卷",
+        "入学摸底卷",
+        "分层诊断卷",
+        "报名测评题",
+        "招生水平测试",
+        "新生分班卷",
+        "能力测评卷"
+      ],
+      "concepts": [
+        "招生测评",
+        "分层测试",
+        "能力诊断",
+        "摸底卷",
+        "考点分析"
+      ],
+      "id": "T01",
+      "intentPhrases": [
+        "想测新生水平",
+        "出一套招生卷",
+        "分层诊断能力",
+        "体现专业度的测试",
+        "摸底题怎么出",
+        "给家长看的专业测评",
+        "基础和提高分层",
+        "新生报名要测试"
+      ],
+      "nextToolIds": [
+        "T02",
+        "T04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T02",
+            "E03",
+            "E04"
+          ],
+          "query": "想出一套分层的入学水平测试题，带答案和考点分析",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T02",
+            "T04",
+            "T03"
+          ],
+          "query": "新生来报名了，帮我把摸底卷子弄一下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T02",
+            "T03",
+            "E04"
+          ],
+          "query": "暑假招生高峰，前台需要一个能体现专业能力的测试包",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E04",
+            "E05",
+            "T02"
+          ],
+          "query": "手里有去年的入学卷，想改成今年新版分层卷",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E01",
+            "E03",
+            "T02"
+          ],
+          "query": "出一套诊断型卷子，分基础和提高两档",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T02",
+            "E01",
+            "E08"
+          ],
+          "query": "现在的招生测试就是随便找几道题，家长觉得不专业",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T02",
+            "E03",
+            "E04"
+          ],
+          "query": "生成个分层的招生测平题，带能力维度",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T02",
+            "T03",
+            "T04"
+          ],
+          "query": "出一份分层入学卷，然后接上测评报告和试听课",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T02",
+        "E03",
+        "E04",
+        "T03",
+        "E01",
+        "P07"
+      ]
+    },
+    {
+      "aliases": [
+        "入学测评报告",
+        "测评分析报告",
+        "家长诊断报告",
+        "入学测试结论",
+        "能力分析报告",
+        "测评结果解读",
+        "招生分析报告"
+      ],
+      "concepts": [
+        "测评报告",
+        "优劣势分析",
+        "提分空间",
+        "课程建议",
+        "家长沟通"
+      ],
+      "id": "T02",
+      "intentPhrases": [
+        "分数变成报告",
+        "家长看得懂的结论",
+        "测评结果解读",
+        "出入学分析报告",
+        "优劣势怎么说",
+        "提分空间评估",
+        "给家长的测评反馈"
+      ],
+      "nextToolIds": [
+        "T06",
+        "T03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T01",
+            "T07",
+            "F03"
+          ],
+          "query": "想把入学测试分数变成家长看得懂的优劣势报告",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T01",
+            "F03",
+            "T05"
+          ],
+          "query": "孩子考完试了，家长问结果，帮我把结论整出来",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T06",
+            "T07",
+            "T05"
+          ],
+          "query": "家长带娃来咨询，测评刚做完，要一个能打动家长的报告",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "T06",
+            "S08"
+          ],
+          "query": "成绩表在手上了，想生成一份带课程建议的分析",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S08",
+            "T06",
+            "T07"
+          ],
+          "query": "根据分数自动出一份能力诊断和课程建议",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F03",
+            "F02",
+            "T07"
+          ],
+          "query": "每次都口头跟家长讲分数，没依据家长也不信",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T01",
+            "T07",
+            "F03"
+          ],
+          "query": "帮我把分数变成家长能看懂的入取报告",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T06",
+            "T07",
+            "T01"
+          ],
+          "query": "出入学测评报告，再做个性化课程方案和提分路径",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T01",
+        "T06",
+        "T07",
+        "S08",
+        "F03",
+        "E10"
+      ]
+    },
+    {
+      "aliases": [
+        "试听课方案",
+        "体验课设计",
+        "招生示范课",
+        "体验课流程",
+        "试听课教案",
+        "公开课方案",
+        "招生体验课"
+      ],
+      "concepts": [
+        "试听课",
+        "体验课",
+        "课堂流程",
+        "互动设计",
+        "成果展示"
+      ],
+      "id": "T03",
+      "intentPhrases": [
+        "设计体验课",
+        "试听课怎么上",
+        "招生课有亮点",
+        "体验课流程安排",
+        "互动和成果展示",
+        "拉开差距的课",
+        "家长来听课"
+      ],
+      "nextToolIds": [
+        "D04",
+        "T05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "C03",
+            "P09"
+          ],
+          "query": "想要一个有互动环节和成果展示的体验课流程",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P08",
+            "D04"
+          ],
+          "query": "周末有体验课，帮我把整堂课的安排弄一下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "T01",
+            "T05"
+          ],
+          "query": "招生季家长来试听，需要一套能拉开差距的课堂设计",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "P09",
+            "P06"
+          ],
+          "query": "课件大纲已经写了，想把体验课流程完善一下",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P08",
+            "P09",
+            "C03"
+          ],
+          "query": "设计一节体验课，要有亮点和互动环节",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P08",
+            "C03"
+          ],
+          "query": "试听课每次都上成普通课，家长听完没感觉",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "D04",
+            "P08"
+          ],
+          "query": "帮我做一个试听棵的流程方案",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D04",
+            "T05",
+            "P06"
+          ],
+          "query": "先定体验课方案，再做配套课件和课后家长沟通话术",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P06",
+        "P08",
+        "P09",
+        "C03",
+        "D04",
+        "T01"
+      ]
+    },
+    {
+      "aliases": [
+        "咨询诊断提纲",
+        "课程顾问话术",
+        "需求挖掘清单",
+        "家长咨询问题",
+        "咨询提问大纲",
+        "顾问诊断问题",
+        "招生咨询提纲"
+      ],
+      "concepts": [
+        "课程咨询",
+        "需求诊断",
+        "提问清单",
+        "家长沟通",
+        "证据收集"
+      ],
+      "id": "T04",
+      "intentPhrases": [
+        "挖家长真实需求",
+        "咨询不变成介绍",
+        "诊断家长现状",
+        "咨询问什么",
+        "结构化咨询流程",
+        "收集咨询证据",
+        "别被家长带着走"
+      ],
+      "nextToolIds": [
+        "T05",
+        "T06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T06",
+            "F02"
+          ],
+          "query": "想要一份能挖出家长真实需求的咨询提问清单",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T06",
+            "T02"
+          ],
+          "query": "明天有家长来咨询，帮我把要问的问题理一下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "F02",
+            "T06"
+          ],
+          "query": "课程顾问老被家长带着走，需要一套系统的诊断话术",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T02",
+            "T06"
+          ],
+          "query": "之前的咨询记录翻出来了，想整理成结构化诊断提纲",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T06",
+            "T07"
+          ],
+          "query": "做一份咨询诊断提纲，包含需求挖掘和现状判断",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T02",
+            "F02"
+          ],
+          "query": "每次咨询就是讲课程介绍，聊完也不知道家长要什么",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T05",
+            "T06",
+            "F02"
+          ],
+          "query": "理一个家长咨询诊段提纲",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "T05",
+            "T06",
+            "T07"
+          ],
+          "query": "先做咨询诊断提纲，再配家长话术和个性化课程方案",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "T05",
+        "T02",
+        "F02",
+        "T06",
+        "T07"
+      ]
+    }
+  ]
+}

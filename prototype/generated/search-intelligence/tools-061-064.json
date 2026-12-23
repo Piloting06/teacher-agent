@@ -1,0 +1,503 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "班规共创",
+        "班级公约",
+        "班规怎么定",
+        "学生参与定班规",
+        "班规讨论",
+        "定规矩",
+        "立班规",
+        "班规模板"
+      ],
+      "concepts": [
+        "班规",
+        "班级公约",
+        "共创",
+        "规则意识",
+        "契约精神",
+        "讨论流程"
+      ],
+      "id": "M01",
+      "intentPhrases": [
+        "班规没人听",
+        "学生不认同班规",
+        "想让学生参与定规矩",
+        "班规执行不下去",
+        "新学期要立规矩",
+        "怎么和学生一起定班规",
+        "班规太生硬没人听",
+        "想要一份班规模板"
+      ],
+      "nextToolIds": [
+        "M02",
+        "M04",
+        "M09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M10",
+            "M07"
+          ],
+          "query": "帮我出一份学生能一起讨论决定的班规方案",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M09",
+            "M08",
+            "M07"
+          ],
+          "query": "班规定了一堆学生压根不听，咋整啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M07",
+            "M04"
+          ],
+          "query": "刚接手一个新班，纪律比较散，想立点规矩又不想直接强压",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M10",
+            "M09"
+          ],
+          "query": "手上有几条自己写的班规草稿，想让学生参与完善",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M09",
+            "M10"
+          ],
+          "query": "班级公约怎么定，学生才会真正愿意遵守",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "M02",
+            "M09"
+          ],
+          "query": "班规全是我一个人宣布，学生根本不买账",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M02",
+            "M10",
+            "M07"
+          ],
+          "query": "帮忙做个班规共创方按，让学生有参与感",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M02",
+            "M04",
+            "M09"
+          ],
+          "query": "先弄个班规共创方案，再开节班会一起讨论，最后安排几个岗位负责盯执行",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M02",
+        "M04",
+        "M07",
+        "M09",
+        "M10"
+      ]
+    },
+    {
+      "aliases": [
+        "班会设计",
+        "班会方案",
+        "主题班会",
+        "班会教案",
+        "班会课怎么上",
+        "班会流程",
+        "班会活动",
+        "开班会"
+      ],
+      "concepts": [
+        "主题班会",
+        "班会流程",
+        "活动设计",
+        "德育",
+        "班会总结",
+        "班级活动"
+      ],
+      "id": "M02",
+      "intentPhrases": [
+        "班会没内容",
+        "班会临时拼凑",
+        "不知道班会怎么上",
+        "每周班会没思路",
+        "班会想上得有意思",
+        "开学第一次班会",
+        "安全教育主题班会",
+        "班会流程怎么设计"
+      ],
+      "nextToolIds": [
+        "D04",
+        "C03",
+        "M06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M06",
+            "C03",
+            "M09"
+          ],
+          "query": "帮我设计一节完整的主题班会，有流程有活动有总结",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M06",
+            "C03",
+            "C05"
+          ],
+          "query": "明天班会课还没想好上啥呢，帮我整一份呗",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "M06"
+          ],
+          "query": "班会课老是我一个人讲，学生干坐着，想改改",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G09",
+            "C03",
+            "M06"
+          ],
+          "query": "手上有份学校发的防欺凌通知，想拿它做一节班会",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "G04",
+            "C03"
+          ],
+          "query": "期中考完那节班会怎么上，不想光念成绩",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M06",
+            "C03",
+            "M09"
+          ],
+          "query": "班会每次都临场发挥，东拼西凑的，没个章法",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M06",
+            "D04",
+            "C03"
+          ],
+          "query": "帮忙弄个期中班会jiao案，含流程和互动活动",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D04",
+            "C03",
+            "M06"
+          ],
+          "query": "这节班会流程先理出来，再做成课件，中间穿插点互动",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M06",
+        "C03",
+        "M01",
+        "M09",
+        "C04"
+      ]
+    },
+    {
+      "aliases": [
+        "排座位",
+        "座位表",
+        "排座",
+        "换座位",
+        "编座位",
+        "座位安排",
+        "座位调整",
+        "排座位表"
+      ],
+      "concepts": [
+        "座位表",
+        "排座位",
+        "视力保护",
+        "座位轮换",
+        "同伴关系",
+        "身高排序"
+      ],
+      "id": "M03",
+      "intentPhrases": [
+        "座位怎么排",
+        "换座位太头疼",
+        "矮个子坐后面看不见",
+        "兼顾成绩关系排座",
+        "近视学生座位安排",
+        "换座位家长有意见",
+        "座位表排得公平",
+        "新学期排座位"
+      ],
+      "nextToolIds": [
+        "M05",
+        "M04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "E10",
+            "M08"
+          ],
+          "query": "帮我排出几套座位方案，要兼顾身高视力还有同学关系",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "M04",
+            "M05"
+          ],
+          "query": "又到换座位的时候了，帮我想想怎么排比较公平",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "M08",
+            "M05"
+          ],
+          "query": "班里近视的不少，还有几对坐一起就管不住嘴，座位真难排",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E10",
+            "M07",
+            "G02"
+          ],
+          "query": "手边有全班身高表和这次月考成绩，想据此排个座位",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M04",
+            "M07",
+            "M05"
+          ],
+          "query": "新学期第一天，全班座位怎么安排比较合理",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "F02",
+            "M08"
+          ],
+          "query": "一换座位就有家长闹，说孩子坐后面看不见黑板",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M07",
+            "E10",
+            "M05"
+          ],
+          "query": "帮忙排个座位biao，兼顾身高和同学关系",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M05",
+            "M04",
+            "M01"
+          ],
+          "query": "先把全班座位排好，再顺便安排一下值日表和班委分工",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M05",
+        "M04",
+        "M07",
+        "E10",
+        "M08"
+      ]
+    },
+    {
+      "aliases": [
+        "班干部",
+        "班委",
+        "班委分工",
+        "班级岗位",
+        "班干部设置",
+        "班委安排",
+        "班级小助手",
+        "选班委"
+      ],
+      "concepts": [
+        "班干部",
+        "班委分工",
+        "岗位设置",
+        "轮换机制",
+        "职责",
+        "人人有事做"
+      ],
+      "id": "M04",
+      "intentPhrases": [
+        "班委就那几个人",
+        "岗位分不清",
+        "班干部没人愿意当",
+        "怎么设班级岗位",
+        "班干部轮换",
+        "一个人干好几样",
+        "班委分工不均",
+        "想让人人有事做"
+      ],
+      "nextToolIds": [
+        "M05",
+        "M09",
+        "M02"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M05",
+            "M09",
+            "M10"
+          ],
+          "query": "帮我设计一套班级岗位，让人人都有事干、职责清楚",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M05",
+            "M01",
+            "M09"
+          ],
+          "query": "班里活儿老是那几个班委在扛，咋分工才均衡",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M09",
+            "M02",
+            "G01"
+          ],
+          "query": "新学期选班委，不想每次都是成绩好的那几个全包了",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M05",
+            "M09",
+            "M02"
+          ],
+          "query": "现有班委名单在手，但分工乱糟糟的，想重新理一理",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M09",
+            "M10",
+            "M05"
+          ],
+          "query": "班级岗位怎么设，才能让更多孩子参与进来",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M01",
+            "M09",
+            "M05"
+          ],
+          "query": "班委职责分不清，互相推，到头来还是我一个人盯着",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "M05",
+            "M09",
+            "M01"
+          ],
+          "query": "帮忙弄个班委分工方案，带轮换和ping价机制",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "M05",
+            "M09",
+            "M01"
+          ],
+          "query": "先把班委岗位和职责定下来，接着排值日轮换，再配一套积分激励",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "M05",
+        "M09",
+        "M01",
+        "M02",
+        "M10"
+      ]
+    }
+  ]
+}

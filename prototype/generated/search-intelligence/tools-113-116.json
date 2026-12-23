@@ -1,0 +1,509 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "出勤分析",
+        "考勤风险排查",
+        "缺勤预警",
+        "到课率分析",
+        "旷课统计",
+        "学生考勤追踪",
+        "出勤趋势看板",
+        "风险学员提醒"
+      ],
+      "concepts": [
+        "缺勤趋势",
+        "到课率",
+        "风险学员",
+        "跟进清单",
+        "旷课预警",
+        "出勤记录"
+      ],
+      "id": "O03",
+      "intentPhrases": [
+        "谁最近老不来上课",
+        "缺课太多的学生",
+        "到课率怎么变低的",
+        "哪些人要重点跟进",
+        "连续请假的学员",
+        "出勤异常没人发现",
+        "补课没来怎么办",
+        "帮我理出缺勤名单"
+      ],
+      "nextToolIds": [
+        "T09",
+        "F01",
+        "O07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "O07",
+            "O02"
+          ],
+          "query": "找出最近总缺课的学员，列一份要重点跟进的名单",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "F01",
+            "O02"
+          ],
+          "query": "好几个学生最近老不来，帮我看看到底咋回事",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "T09",
+            "O10"
+          ],
+          "query": "前两个月到课率还行，这周突然掉了一截，不知道问题出在哪",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "T08",
+            "O02"
+          ],
+          "query": "我把签到表整理成了表格，帮我挑出有风险的",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T09",
+            "O02",
+            "F01"
+          ],
+          "query": "缺课三天以上的都给我标出来，顺便排个先后的跟进顺序",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F01",
+            "T09",
+            "O07"
+          ],
+          "query": "每次都是家长来问才知道孩子没来，太被动了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "T09",
+            "O02"
+          ],
+          "query": "到课率怎么拉，帮我查下kao勤记录找找原因",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "F01",
+            "O07",
+            "T09"
+          ],
+          "query": "先把缺勤多的学生揪出来，再生成给家长的通知，最后汇总到周报里",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "O02",
+        "T09",
+        "O07",
+        "F01",
+        "T08",
+        "O01"
+      ]
+    },
+    {
+      "aliases": [
+        "消课核对",
+        "课时对账",
+        "课时异常排查",
+        "剩余课时核对",
+        "消课记录检查",
+        "课时差异查找",
+        "账面课时对账",
+        "刷课异常筛查"
+      ],
+      "concepts": [
+        "消课记录",
+        "课时差异",
+        "异常订单",
+        "对账",
+        "剩余课时",
+        "核对清单"
+      ],
+      "id": "O04",
+      "intentPhrases": [
+        "课时怎么对不上",
+        "消课记录漏了",
+        "剩多少课时没消",
+        "哪些订单有问题",
+        "刷课刷多了",
+        "账上和实际不符",
+        "帮我核一遍课时",
+        "课时差异在哪"
+      ],
+      "nextToolIds": [
+        "O07",
+        "O10",
+        "T08"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O03",
+            "O05",
+            "T08"
+          ],
+          "query": "把消课记录和实际上过的课对一遍，挑出对不上的订单",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O07",
+            "O05",
+            "O10"
+          ],
+          "query": "课时表乱七八糟的，帮我捋捋哪里多扣了哪里漏记",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O05",
+            "O07",
+            "O10"
+          ],
+          "query": "月底一对账，系统里消的课时跟老师实际上课数差了一大截",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O03",
+            "O07",
+            "O05"
+          ],
+          "query": "我这边有消课明细和上课签到两份表，帮我交叉核对",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "T08",
+            "O10",
+            "O07"
+          ],
+          "query": "把课时有差异的学员列出来，标明是多扣还是少记",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "F09",
+            "T08",
+            "O10"
+          ],
+          "query": "每次退费才发现课时算错了，家长一闹特别难收场",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O03",
+            "O07",
+            "O05"
+          ],
+          "query": "消ke记录对不上，帮我查下到底哪里出了问题",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "O07",
+            "F01",
+            "O10"
+          ],
+          "query": "先把课时差异查清楚，再把结果写进周报，顺带给异常订单的家长出个说明",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "O03",
+        "O05",
+        "O07",
+        "T08",
+        "O10",
+        "O02"
+      ]
+    },
+    {
+      "aliases": [
+        "课时统计",
+        "工作量分析",
+        "教师排课量对比",
+        "课时绩效核算",
+        "教师负荷分析",
+        "课时汇总",
+        "排课公平性分析",
+        "班型工作量统计"
+      ],
+      "concepts": [
+        "课时分布",
+        "班型",
+        "工作负荷",
+        "绩效依据",
+        "排课公平",
+        "任务量"
+      ],
+      "id": "O05",
+      "intentPhrases": [
+        "谁课上得多谁少",
+        "排课公不公平",
+        "工作量怎么分配",
+        "课时绩效怎么算",
+        "老师负荷重不重",
+        "帮我统计每人课时",
+        "大班小班怎么折算",
+        "排课谁多谁少"
+      ],
+      "nextToolIds": [
+        "R10",
+        "O07",
+        "O10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O01",
+            "O07",
+            "R10"
+          ],
+          "query": "统计每位老师这学期上了多少课，看看排得均不均",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O01",
+            "O07",
+            "O10"
+          ],
+          "query": "有老师老抱怨课排多了，帮我整出来看看是不是真这样",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R10",
+            "O10",
+            "O01"
+          ],
+          "query": "绩效核算吵了好几天，大班小班一对一到底怎么折算才公平",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O01",
+            "O07",
+            "R10"
+          ],
+          "query": "排课表和任务分工表都在这儿，帮我算算每人的总负荷",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R10",
+            "O07",
+            "O01"
+          ],
+          "query": "把每个人的课时和带的班型整理出来，做成对比表",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R10",
+            "O10",
+            "O07"
+          ],
+          "query": "每次发绩效都有人觉得自己吃亏，拿不出数据说话",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "O01",
+            "R10",
+            "O07"
+          ],
+          "query": "老师课时咋算，每人gongzuo量对比一下",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R10",
+            "O07",
+            "O10"
+          ],
+          "query": "先算清楚每位老师承担的总量，再据此做绩效方案，最后写进周报",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "O01",
+        "O04",
+        "O03",
+        "O07",
+        "R10",
+        "O10"
+      ]
+    },
+    {
+      "aliases": [
+        "质量巡检",
+        "课堂巡查",
+        "教学检查表",
+        "听课评分工具",
+        "巡课记录",
+        "课堂质量评估",
+        "教学督导表",
+        "课堂巡检清单"
+      ],
+      "concepts": [
+        "巡检表",
+        "评分规则",
+        "课堂质量",
+        "问题归类",
+        "教学督导",
+        "常态化检查"
+      ],
+      "id": "O06",
+      "intentPhrases": [
+        "怎么检查课堂质量",
+        "巡课看哪些方面",
+        "课堂打分标准",
+        "教学问题怎么归类",
+        "听课巡检表",
+        "常态化质量监控",
+        "课堂表现怎么评",
+        "巡检问题汇总"
+      ],
+      "nextToolIds": [
+        "R03",
+        "R05",
+        "R04",
+        "O07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R03",
+            "O07"
+          ],
+          "query": "做一套能长期用的课堂巡查表，附上打分标准",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R03",
+            "R05"
+          ],
+          "query": "校长让我每周巡课，我连看啥都不知道，帮我弄一下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R04",
+            "O07"
+          ],
+          "query": "机构要求每月对所有老师做一轮课堂检查，但一直没有统一标准",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R03",
+            "R05"
+          ],
+          "query": "我之前听课记了些零散笔记，帮我整理成结构化的检查清单",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R03",
+            "R04"
+          ],
+          "query": "把巡课要观察的维度和评分规则定下来",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R04",
+            "R05"
+          ],
+          "query": "听完课只会说讲得还行，拿不出具体问题和改进点",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R03",
+            "O07"
+          ],
+          "query": "怎么做课常巡检，要个打分biao",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R03",
+            "R05",
+            "R04"
+          ],
+          "query": "先定好巡查表和评分规则，听完课再出评课建议，最后归到教学反思里",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R02",
+        "R03",
+        "R04",
+        "O07",
+        "C07",
+        "R05"
+      ]
+    }
+  ]
+}

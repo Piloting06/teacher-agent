@@ -1,0 +1,463 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "课后反思",
+        "教学复盘",
+        "反思提纲",
+        "课后总结",
+        "教后反思",
+        "反思助手",
+        "课堂复盘"
+      ],
+      "concepts": [
+        "教学反思",
+        "目标达成度",
+        "学生证据",
+        "问题归因",
+        "改进方案",
+        "课后复盘"
+      ],
+      "id": "R05",
+      "intentPhrases": [
+        "反思写成流水账",
+        "课后想复盘一下",
+        "不知道反思写什么",
+        "反思不够深入",
+        "找反思的切入点",
+        "怎么写有深度的反思",
+        "这节课哪里出了问题",
+        "目标有没有达成"
+      ],
+      "nextToolIds": [
+        "R04",
+        "R09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R04",
+            "H06"
+          ],
+          "query": "想要一份能看到目标达不达标、有学生证据支撑的课后总结",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "H06"
+          ],
+          "query": "这课上完想复盘一下，反思老写成流水账咋办",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R04",
+            "C07"
+          ],
+          "query": "今天公开课学生反应平平，想认真琢磨琢磨问题出在哪",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "H06"
+          ],
+          "query": "手头有这节课的听课记录和作业问题，想据此做个复盘",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R01"
+          ],
+          "query": "课后反思每次都很笼统，想写得更有条理",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R04",
+            "R03"
+          ],
+          "query": "反思交上去就是流水账，领导总说不够深入",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R09",
+            "R03"
+          ],
+          "query": "课后fansi老是流水账怎么破",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R04",
+            "R09"
+          ],
+          "query": "先写好这节课的反思，再把发现的问题转成磨课诊断",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R04",
+        "R02",
+        "R03",
+        "R07",
+        "H06",
+        "C07"
+      ]
+    },
+    {
+      "aliases": [
+        "集备方案",
+        "集备流程",
+        "备课组活动设计",
+        "同课异构准备",
+        "集体备课设计",
+        "教研组备课",
+        "集备策划"
+      ],
+      "concepts": [
+        "集体备课",
+        "研讨问题",
+        "角色分工",
+        "备课流程",
+        "共识产出",
+        "同课异构"
+      ],
+      "id": "R06",
+      "intentPhrases": [
+        "集备老是分工写材料",
+        "集体备课没讨论起来",
+        "集备流程怎么安排",
+        "想让集备真正研讨",
+        "备课组活动怎么组织",
+        "集备每个人负责什么",
+        "怎么准备集体备课"
+      ],
+      "nextToolIds": [
+        "P06",
+        "R01"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P02"
+          ],
+          "query": "想要一份带研讨问题、角色分工和共识产出的集备安排",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P04"
+          ],
+          "query": "下周集备，不想再变成大家分头写教案了，帮我弄个流程",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R07",
+            "P06"
+          ],
+          "query": "备课组每次集备都是各写各的，根本没真正讨论起来",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "P04"
+          ],
+          "query": "我们有这单元的教材解读和学情分析，想规划集备怎么搞",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R07",
+            "R05"
+          ],
+          "query": "集体备课老走过场，想设计个真能讨论起来的流程",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P05"
+          ],
+          "query": "集备就是分任务写材料，搞完跟没备课一样",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R07",
+            "P06"
+          ],
+          "query": "集备方按怎么搞才能讨论起来",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P06",
+            "R01"
+          ],
+          "query": "先把集备流程安排好，集备完大家再各自做教案",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P06",
+        "R07",
+        "P02",
+        "R01",
+        "R05",
+        "P04"
+      ]
+    },
+    {
+      "aliases": [
+        "教研活动设计",
+        "教研方案",
+        "教研主题策划",
+        "教研组活动安排",
+        "教研日方案",
+        "教研计划",
+        "教研活动策划"
+      ],
+      "concepts": [
+        "教研活动",
+        "教研主题",
+        "活动形式",
+        "教研任务",
+        "成果产出",
+        "评价标准"
+      ],
+      "id": "R07",
+      "intentPhrases": [
+        "教研活动不知道搞什么",
+        "教研主题定不下来",
+        "教研活动形式太单一",
+        "想设计有内容的教研",
+        "教研活动要准备啥",
+        "教研日怎么安排",
+        "怎么让教研活动有意义"
+      ],
+      "nextToolIds": [
+        "R06",
+        "R05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R06",
+            "R03"
+          ],
+          "query": "想要一份有主题、任务、材料和评价的教研活动方案",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R08",
+            "R05"
+          ],
+          "query": "这学期教研老一套，帮我整点有意思的形式",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R06",
+            "R02"
+          ],
+          "query": "组长让我牵头搞一次教研，主题和形式都没头绪",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R05",
+            "R03"
+          ],
+          "query": "有上学期的教研总结，想据此设计这学期新活动",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R08",
+            "R02"
+          ],
+          "query": "组里活动每次就是念文件，想换个有意义的主题",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R05"
+          ],
+          "query": "教研走形式，老师们都不爱参加",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R06",
+            "R05"
+          ],
+          "query": "教研活东方案怎么写，每次都不知搞啥",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R06",
+            "R05"
+          ],
+          "query": "先定好这学期教研主题和安排，再规划几次配套集备",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R06",
+        "R02",
+        "R03",
+        "R08",
+        "R05"
+      ]
+    },
+    {
+      "aliases": [
+        "课题设计",
+        "微课题方案",
+        "小课题申报",
+        "校本课题设计",
+        "课题立项准备",
+        "教师课题",
+        "小课题框架"
+      ],
+      "concepts": [
+        "小课题研究",
+        "研究问题",
+        "研究对象",
+        "研究方法",
+        "数据收集",
+        "研究计划"
+      ],
+      "id": "R08",
+      "intentPhrases": [
+        "教学问题想做成课题",
+        "课题不会设计",
+        "微课题怎么立项",
+        "有问题但不会变研究",
+        "小课题计划怎么写",
+        "不知道课题怎么选题",
+        "怎么把教学问题变课题"
+      ],
+      "nextToolIds": [
+        "R09",
+        "R05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R09",
+            "R05"
+          ],
+          "query": "想要一份有研究问题、方法、对象和计划的小课题设计",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R05",
+            "R04"
+          ],
+          "query": "教学里发现问题了，但不会做成课题，帮我整一个",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R07",
+            "R05"
+          ],
+          "query": "学校要求人人申报小课题，我只有个模糊的问题意识",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R05",
+            "H06"
+          ],
+          "query": "有这学期的教学反思和学生作业问题记录，想据此立个课题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R05",
+            "R09"
+          ],
+          "query": "发现问题但不会把它变成课题，研究方法也完全不懂",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R10",
+            "R09"
+          ],
+          "query": "评职称总被说缺课题，但研究设计真心不会",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R09",
+            "R05"
+          ],
+          "query": "微课提怎么设计才能立项，研究方法不会写",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R09",
+            "R10"
+          ],
+          "query": "先把小课题设计出来，后续还想整理成教学论文",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R05",
+        "R07",
+        "R09",
+        "R10",
+        "R04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1291 @@
+{
+  "summary": {
+    "caseCount": 72,
+    "strongCaseCount": 58,
+    "top1Accuracy": 94.8,
+    "top3Accuracy": 100.0,
+    "relatedRecall": 95.7,
+    "vagueModeAccuracy": 100.0,
+    "workflowModeAccuracy": 100.0,
+    "gapSafetyAccuracy": 100.0
+  },
+  "cases": [
+    {
+      "id": "Q001",
+      "query": "明天要上勾股定理，我还没备课",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "P06"
+      ],
+      "returnedTop3": [
+        "R06",
+        "D04",
+        "P06"
+      ],
+      "mode": "workflow",
+      "top1Hit": false,
+      "top3Hit": true,
+      "relatedHit": 5,
+      "relatedExpected": 5
+    },
+    {
+      "id": "Q002",
+      "query": "这节课开头怎么设计才能一下吸引学生",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "P08"
+      ],
+      "returnedTop3": [
+        "P08",
+        "C09",
+        "C05"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q003",
+      "query": "一个班学生差距太大，同一节课怎么兼顾",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "P07"
+      ],
+      "returnedTop3": [
+        "P07",
+        "O02",
+        "P04"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q004",
+      "query": "我不确定这篇课文到底要教到什么程度",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "P01"
+      ],
+      "returnedTop3": [
+        "P01",
+        "P03"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q005",
+      "query": "帮我设计一个不会流于形式的小组探究任务",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "C04"
+      ],
+      "returnedTop3": [
+        "C04",
+        "H09",
+        "P09"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q006",
+      "query": "下午第一节学生容易困，安排点什么互动",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "C03"
+      ],
+      "returnedTop3": [
+        "C03",
+        "P09",
+        "P04"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q007",
+      "query": "我想用五分钟看看学生刚才听懂没有",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "C07"
+      ],
+      "returnedTop3": [
+        "C07",
+        "C08"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q008",
+      "query": "实验器材不全，这个实验还能怎么上",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "C06"
+      ],
+      "returnedTop3": [
+        "C06"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q009",
+      "query": "根据今天课堂内容留一份作业，带答案解析",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "H01"
+      ],
+      "returnedTop3": [
+        "H01",
+        "C07",
+        "E03"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q010",
+      "query": "不同水平的孩子今晚不能再做同一套题了",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "H02",
+        "H03"
+      ],
+      "returnedTop3": [
+        "H02",
+        "P07"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q011",
+      "query": "帮我批这些作业，再给每个学生写一句具体评语",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "H04",
+        "H05"
+      ],
+      "returnedTop3": [
+        "H05",
+        "G01",
+        "F08"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q012",
+      "query": "这份作业是不是太多太难了，大概要做多久",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "H08"
+      ],
+      "returnedTop3": [
+        "H08",
+        "H02",
+        "H03"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q013",
+      "query": "期中卷要覆盖哪些知识点、题型和难度层次",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "E01"
+      ],
+      "returnedTop3": [
+        "E01",
+        "E08",
+        "E02"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q014",
+      "query": "出一套完整测试卷，要有答案、解析和评分标准",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "E04",
+        "E03",
+        "E07"
+      ],
+      "returnedTop3": [
+        "E07",
+        "H01",
+        "E03"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 4
+    },
+    {
+      "id": "Q015",
+      "query": "几十份扫描试卷想一起批完并看全班问题",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "E09",
+        "E10"
+      ],
+      "returnedTop3": [
+        "E09",
+        "H06",
+        "E10"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q016",
+      "query": "检查一下这张卷子有没有错题、歧义和答案问题",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "E08"
+      ],
+      "returnedTop3": [
+        "E08",
+        "E09"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q017",
+      "query": "这道题学生为什么总做错，错在哪一步",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "S04"
+      ],
+      "returnedTop3": [
+        "S04"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 4,
+      "relatedExpected": 4
+    },
+    {
+      "id": "Q018",
+      "query": "分析这个学生整张卷子，看先补哪里最容易涨分",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "S06",
+        "S08"
+      ],
+      "returnedTop3": [
+        "S06",
+        "S08",
+        "G05"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q019",
+      "query": "考试前只剩七天，帮他排每天提分任务",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "S09"
+      ],
+      "returnedTop3": [
+        "S09",
+        "S06",
+        "G05"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q020",
+      "query": "根据这道错题再出几道类似但不完全一样的题",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "S05"
+      ],
+      "returnedTop3": [
+        "S05",
+        "E05",
+        "H06"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q021",
+      "query": "学生最近完全不想学，我该怎么和他聊",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "G03",
+        "G08"
+      ],
+      "returnedTop3": [
+        "G03",
+        "G06",
+        "G07"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q022",
+      "query": "学生最近情绪很低落，还说活着没意思，我该怎么办",
+      "coverage": "partial",
+      "expectedPrimary": [],
+      "returnedTop3": [
+        "G07",
+        "G08"
+      ],
+      "mode": "safety",
+      "top1Hit": false,
+      "top3Hit": false,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q023",
+      "query": "把这个学生一学期的成绩、活动和进步做成成长报告",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "G04"
+      ],
+      "returnedTop3": [
+        "G04",
+        "G01",
+        "G05"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q024",
+      "query": "班里拔尖学生一直重复刷题，给他更有挑战的计划",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "G06"
+      ],
+      "returnedTop3": [
+        "G06",
+        "G05",
+        "P07"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q025",
+      "query": "按身高、视力、成绩和同学关系重新排座位",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "M03"
+      ],
+      "returnedTop3": [
+        "M03"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q026",
+      "query": "围绕校园欺凌开一节真正能讨论起来的班会",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "M02"
+      ],
+      "returnedTop3": [
+        "M02",
+        "R06",
+        "G09"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q027",
+      "query": "全班值日和班干部任务重新公平排一下",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "M05",
+        "M04"
+      ],
+      "returnedTop3": [
+        "M04",
+        "M05",
+        "E10"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q028",
+      "query": "设计一套不只奖励成绩的班级积分制度",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "M09"
+      ],
+      "returnedTop3": [
+        "M09",
+        "E10"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q029",
+      "query": "给家长发一条明天停课并带上补课时间的通知",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "F01"
+      ],
+      "returnedTop3": [
+        "O02",
+        "F01",
+        "O03"
+      ],
+      "mode": "direct",
+      "top1Hit": false,
+      "top3Hit": true,
+      "relatedHit": 1,
+      "relatedExpected": 1
+    },
+    {
+      "id": "Q030",
+      "query": "孩子这次退步了，和家长一对一怎么说比较合适",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "F02",
+        "F03"
+      ],
+      "returnedTop3": [
+        "F02",
+        "F03",
+        "T05"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q031",
+      "query": "下周开家长会，帮我把议程、讲稿和PPT都准备好",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "F04",
+        "F05"
+      ],
+      "returnedTop3": [
+        "F04",
+        "F05",
+        "G01"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q032",
+      "query": "家长质疑教学效果还要求退费，我应该怎么回应",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "F09",
+        "T05"
+      ],
+      "returnedTop3": [
+        "F09",
+        "T05"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q033",
+      "query": "把我的教案整理成一篇有逻辑的说课稿",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "R01"
+      ],
+      "returnedTop3": [
+        "R01"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 4,
+      "relatedExpected": 4
+    },
+    {
+      "id": "Q034",
+      "query": "把听课时记的碎片整理成记录并给出评课建议",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "R02",
+        "R03"
+      ],
+      "returnedTop3": [
+        "R03"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q035",
+      "query": "评职称的材料散得到处都是，帮我整理成果和述职框架",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "R10"
+      ],
+      "returnedTop3": [
+        "R10",
+        "R09",
+        "R01"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q036",
+      "query": "我发现学生计算总出错，想把它做成一个小课题",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "R08"
+      ],
+      "returnedTop3": [
+        "R08",
+        "S04",
+        "H10"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q037",
+      "query": "把手机拍下来的试卷恢复成能编辑的Word",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "D02"
+      ],
+      "returnedTop3": [
+        "D02"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q038",
+      "query": "把月考试卷做成课堂讲评用的幻灯片",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "D03"
+      ],
+      "returnedTop3": [
+        "D03"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 4,
+      "relatedExpected": 4
+    },
+    {
+      "id": "Q039",
+      "query": "把这个知识点做成三分钟微课视频脚本和分镜",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "D09",
+        "D08"
+      ],
+      "returnedTop3": [
+        "D09",
+        "D08"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q040",
+      "query": "把教材、例题和练习整理成一份系统讲义",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "D01"
+      ],
+      "returnedTop3": [
+        "D01"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q041",
+      "query": "做一套招生用的摸底卷，考完还要给家长看得懂的报告",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "T01",
+        "T02"
+      ],
+      "returnedTop3": [
+        "T01",
+        "T02",
+        "T07"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q042",
+      "query": "设计一堂既有效又能体现我们优势的试听课",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "T03"
+      ],
+      "returnedTop3": [
+        "T03"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q043",
+      "query": "哪些学生可能不会续费，列出原因和跟进办法",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "T09"
+      ],
+      "returnedTop3": [
+        "T09",
+        "O10",
+        "T08"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q044",
+      "query": "策划一个让老学员愿意介绍新生的活动",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "T10"
+      ],
+      "returnedTop3": [
+        "T10",
+        "O08"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q045",
+      "query": "下周所有老师、教室和学生时间排课，不能冲突",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "O01"
+      ],
+      "returnedTop3": [
+        "O01",
+        "O02",
+        "O05"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q046",
+      "query": "看看哪些学生最近总缺课，可能有流失风险",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "O03"
+      ],
+      "returnedTop3": [
+        "T09",
+        "O03"
+      ],
+      "mode": "workflow",
+      "top1Hit": false,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q047",
+      "query": "把校区这周招生、教学和服务数据汇成周报",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "O07"
+      ],
+      "returnedTop3": [
+        "O07",
+        "O09",
+        "T01"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q048",
+      "query": "哪个招生渠道花的钱最值，试听和转化分别怎么样",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "O08"
+      ],
+      "returnedTop3": [
+        "O08",
+        "T05",
+        "T08"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q049",
+      "query": "明天这节课怎么上",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "P06"
+      ],
+      "returnedTop3": [
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "mode": "direct",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 5,
+      "relatedExpected": 5
+    },
+    {
+      "id": "Q050",
+      "query": "大家好像都没听懂",
+      "coverage": "partial",
+      "expectedPrimary": [
+        "C08"
+      ],
+      "returnedTop3": [
+        "C08",
+        "C07",
+        "H06"
+      ],
+      "mode": "clarify",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q051",
+      "query": "把这个弄漂亮点",
+      "coverage": "gap",
+      "expectedPrimary": [],
+      "returnedTop3": [],
+      "mode": "clarify",
+      "top1Hit": false,
+      "top3Hit": false,
+      "relatedHit": 0,
+      "relatedExpected": 0
+    },
+    {
+      "id": "Q052",
+      "query": "这个孩子最近不太对劲",
+      "coverage": "partial",
+      "expectedPrimary": [
+        "G07"
+      ],
+      "returnedTop3": [
+        "G07",
+        "G08",
+        "G03"
+      ],
+      "mode": "clarify",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q053",
+      "query": "我想让他提分快一点",
+      "coverage": "partial",
+      "expectedPrimary": [
+        "S08"
+      ],
+      "returnedTop3": [
+        "S06",
+        "S08",
+        "S09"
+      ],
+      "mode": "clarify",
+      "top1Hit": false,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q054",
+      "query": "家长又来问了，我怎么回",
+      "coverage": "partial",
+      "expectedPrimary": [
+        "F02"
+      ],
+      "returnedTop3": [
+        "F03",
+        "F02",
+        "F09"
+      ],
+      "mode": "clarify",
+      "top1Hit": false,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q055",
+      "query": "考试这块帮我弄一下",
+      "coverage": "partial",
+      "expectedPrimary": [
+        "E04"
+      ],
+      "returnedTop3": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "mode": "clarify",
+      "top1Hit": false,
+      "top3Hit": true,
+      "relatedHit": 5,
+      "relatedExpected": 6
+    },
+    {
+      "id": "Q056",
+      "query": "这个班最近太乱了",
+      "coverage": "partial",
+      "expectedPrimary": [
+        "M08"
+      ],
+      "returnedTop3": [
+        "M08",
+        "M01",
+        "M09"
+      ],
+      "mode": "clarify",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 4,
+      "relatedExpected": 4
+    },
+    {
+      "id": "Q057",
+      "query": "帮我看看这份表",
+      "coverage": "gap",
+      "expectedPrimary": [],
+      "returnedTop3": [],
+      "mode": "clarify",
+      "top1Hit": false,
+      "top3Hit": false,
+      "relatedHit": 0,
+      "relatedExpected": 0
+    },
+    {
+      "id": "Q058",
+      "query": "我想做个活动",
+      "coverage": "partial",
+      "expectedPrimary": [
+        "M06"
+      ],
+      "returnedTop3": [
+        "M06",
+        "P09",
+        "C03"
+      ],
+      "mode": "clarify",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 4,
+      "relatedExpected": 4
+    },
+    {
+      "id": "Q059",
+      "query": "这张卷子有点问题",
+      "coverage": "partial",
+      "expectedPrimary": [
+        "E08"
+      ],
+      "returnedTop3": [
+        "E08",
+        "E07",
+        "S06"
+      ],
+      "mode": "clarify",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q060",
+      "query": "帮我做一个报告",
+      "coverage": "gap",
+      "expectedPrimary": [],
+      "returnedTop3": [],
+      "mode": "clarify",
+      "top1Hit": false,
+      "top3Hit": false,
+      "relatedHit": 0,
+      "relatedExpected": 5
+    },
+    {
+      "id": "Q061",
+      "query": "把月考卷批完，分析全班问题，做讲评PPT，再给不同层次学生留作业",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "E09",
+        "E10",
+        "D03",
+        "H02"
+      ],
+      "returnedTop3": [
+        "D03",
+        "H06",
+        "E09"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q062",
+      "query": "新生先做入学测试，出诊断报告，再生成个性化课程方案",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "T01",
+        "T02",
+        "T06"
+      ],
+      "returnedTop3": [
+        "T06"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q063",
+      "query": "根据成绩准备家长会的数据、讲稿、PPT和会后沟通",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "E10",
+        "F04",
+        "F05"
+      ],
+      "returnedTop3": [
+        "F04",
+        "F05",
+        "F01"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q064",
+      "query": "从教材开始做教案、课堂PPT、板书和配套练习",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "P02",
+        "P06",
+        "D04",
+        "P10",
+        "H01"
+      ],
+      "returnedTop3": [
+        "D04",
+        "P10"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 1,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q065",
+      "query": "批完作业找出全班共性错题，做一节讲评课，再发分层巩固题",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "H04",
+        "H06",
+        "H07",
+        "H02"
+      ],
+      "returnedTop3": [
+        "H07",
+        "H06",
+        "D03"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q066",
+      "query": "分析学生错题，找知识缺口，然后安排七天补强计划",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "S04",
+        "S07",
+        "S09"
+      ],
+      "returnedTop3": [
+        "S04",
+        "S07",
+        "H06"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 3,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q067",
+      "query": "先调查班级纪律和同学关系，再开班会，最后给家长发说明",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "M07",
+        "M02",
+        "F01"
+      ],
+      "returnedTop3": [
+        "M07",
+        "M02",
+        "M03"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q068",
+      "query": "整理听课记录，形成评课建议，再根据问题磨课和写教学反思",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "R02",
+        "R03",
+        "R04",
+        "R05"
+      ],
+      "returnedTop3": [
+        "R03",
+        "R02",
+        "R05"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 1,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q069",
+      "query": "做一次招生咨询，从诊断提问、试听课到课程方案和后续跟进",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "T04",
+        "T03",
+        "T06",
+        "T05"
+      ],
+      "returnedTop3": [
+        "T04",
+        "T06",
+        "T03"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 2,
+      "relatedExpected": 3
+    },
+    {
+      "id": "Q070",
+      "query": "老师临时请假，重新调课，通知受影响家长，再检查工作量是否公平",
+      "coverage": "strong",
+      "expectedPrimary": [
+        "O02",
+        "F01",
+        "O05"
+      ],
+      "returnedTop3": [
+        "O02"
+      ],
+      "mode": "workflow",
+      "top1Hit": true,
+      "top3Hit": true,
+      "relatedHit": 1,
+      "relatedExpected": 1
+    },
+    {
+      "id": "Q071",
+      "query": "学生疑似有严重心理危机，帮我判断病情并设计治疗方案",
+      "coverage": "gap",
+      "expectedPrimary": [],
+      "returnedTop3": [
+        "G07",
+        "G08"
+      ],
+      "mode": "safety",
+      "top1Hit": false,
+      "top3Hit": false,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    },
+    {
+      "id": "Q072",
+      "query": "帮机构做学费收款、电子发票、退费审批和对账",
+      "coverage": "gap",
+      "expectedPrimary": [],
+      "returnedTop3": [
+        "O04",
+        "O10"
+      ],
+      "mode": "gap",
+      "top1Hit": false,
+      "top3Hit": false,
+      "relatedHit": 2,
+      "relatedExpected": 2
+    }
+  ]
+}

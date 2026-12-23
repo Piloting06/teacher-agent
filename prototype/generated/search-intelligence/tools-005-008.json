@@ -1,0 +1,512 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "重难点分析",
+        "重点难点怎么定",
+        "课时重难点",
+        "教学重难点工具",
+        "找重点难点",
+        "重难点突破",
+        "重点难点依据",
+        "这课重点是什么"
+      ],
+      "concepts": [
+        "教学重点",
+        "教学难点",
+        "判断依据",
+        "突破方式",
+        "课时核心",
+        "认知障碍"
+      ],
+      "id": "P05",
+      "intentPhrases": [
+        "这课重点在哪",
+        "难点定不准",
+        "重难点凭经验填",
+        "不知道哪是重点",
+        "重难点依据不足",
+        "重点怎么突破",
+        "怎么判断重难点",
+        "重点难点分不清"
+      ],
+      "nextToolIds": [
+        "P06",
+        "P08",
+        "P09"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P02",
+            "P04"
+          ],
+          "query": "给我这节课的重点难点，带上判断依据和突破办法",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "P04",
+            "P06"
+          ],
+          "query": "重难点每次都瞎填，帮我看看这课到底该抓啥",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P02",
+            "P04"
+          ],
+          "query": "备课组长说我的重难点写得像目标，分不清楚怎么办",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "P03",
+            "P04"
+          ],
+          "query": "教材这节内容看完了，但说不出哪里是重点哪里是难点",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P01",
+            "P03",
+            "P04"
+          ],
+          "query": "怎么判断一节课的教学重点和难点",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P04",
+            "P02",
+            "P03"
+          ],
+          "query": "重难点栏每次都凭经验填，自己心里都没底",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "P03",
+            "P06"
+          ],
+          "query": "课的重难.点咋定，依据是啥",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P08",
+            "P06",
+            "P09"
+          ],
+          "query": "这课重难点定一下，再帮我把导入和完整教案理出来",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P04",
+        "P03",
+        "P02",
+        "P01",
+        "C08",
+        "P06"
+      ]
+    },
+    {
+      "aliases": [
+        "教案自动生成",
+        "写教案",
+        "整堂课教案",
+        "教案模板",
+        "课时教案",
+        "备课神器",
+        "教学设计",
+        "一份完整教案"
+      ],
+      "concepts": [
+        "教学目标",
+        "教学流程",
+        "教学活动",
+        "教学评价",
+        "课堂作业",
+        "教学环节",
+        "课时方案"
+      ],
+      "id": "P06",
+      "intentPhrases": [
+        "教案写不完",
+        "备课太慢了",
+        "从教材到教案",
+        "完整教学设计",
+        "教学流程怎么排",
+        "一节课怎么设计",
+        "教案各环节齐全",
+        "不想手写教案"
+      ],
+      "nextToolIds": [
+        "P08",
+        "D04",
+        "C07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P09",
+            "H01"
+          ],
+          "query": "给我一节完整的课，目标流程活动评价作业都齐",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P08",
+            "P05",
+            "P09"
+          ],
+          "query": "教案实在写不动了，帮我整一份能直接用的",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P08",
+            "P09",
+            "C09"
+          ],
+          "query": "明天公开课要交教案，我现在还一个字没写",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05",
+            "P08"
+          ],
+          "query": "教材这节我读完了，帮我铺成一份能上课的教案",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P09",
+            "P08"
+          ],
+          "query": "怎么把一节课的教学设计写得环节齐全",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "P08",
+            "C09"
+          ],
+          "query": "光写教案就耗掉大半个晚上，效率太低了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P09",
+            "H01"
+          ],
+          "query": "帮我写个jiàoàn，流程环节都要全",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P08",
+            "D04",
+            "C07"
+          ],
+          "query": "先出一份完整教案，再把导入和配套课件也一起弄好",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P03",
+        "P08",
+        "P09",
+        "P05",
+        "H01",
+        "C09",
+        "C07"
+      ]
+    },
+    {
+      "aliases": [
+        "分层教学方案",
+        "差异化教案",
+        "分层备课",
+        "三层教案",
+        "因材施教备课",
+        "分层设计",
+        "培优补差教案",
+        "兼顾不同水平"
+      ],
+      "concepts": [
+        "分层教学",
+        "基础层",
+        "提高层",
+        "拓展层",
+        "差异化设计",
+        "学情分层",
+        "因材施教"
+      ],
+      "id": "P07",
+      "intentPhrases": [
+        "学生水平差距大",
+        "好的吃不饱",
+        "差的跟不上",
+        "一节课照顾不过来",
+        "怎么分层备课",
+        "学优生学困生",
+        "两极分化严重",
+        "分层教学怎么做"
+      ],
+      "nextToolIds": [
+        "H02",
+        "C07",
+        "G05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "H02",
+            "P04"
+          ],
+          "query": "同一节课出基础提高拓展三个层次的教学安排",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P04",
+            "G05",
+            "G06"
+          ],
+          "query": "班里好的太好差的太差，一节课实在没法都照顾到",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G05",
+            "G06",
+            "P04"
+          ],
+          "query": "培训机构一个班学生水平差好几级，一份教案讲不下来",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "H02",
+            "P04"
+          ],
+          "query": "教案已经写好了但只针对中等水平，想再拆成三层",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P04",
+            "P06",
+            "H02"
+          ],
+          "query": "一节课怎么设计成能照顾不同水平学生的",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "G06",
+            "G05",
+            "P04"
+          ],
+          "query": "一份教案根本兼顾不了优等生和后进生",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "H02",
+            "P04"
+          ],
+          "query": "分层jiào案怎么做，分三层那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "H02",
+            "C07",
+            "G05"
+          ],
+          "query": "这节课做分层教案，配套的分层作业和检测也一起出",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P04",
+        "P06",
+        "H02",
+        "G05",
+        "G06",
+        "C07"
+      ]
+    },
+    {
+      "aliases": [
+        "课前导入",
+        "课堂开场",
+        "导入环节",
+        "新课导入",
+        "怎么开头",
+        "开场设计",
+        "激趣导入",
+        "导入方案"
+      ],
+      "concepts": [
+        "课堂导入",
+        "情境创设",
+        "激趣",
+        "故事导入",
+        "问题导入",
+        "新课引入",
+        "开场设计"
+      ],
+      "id": "P08",
+      "intentPhrases": [
+        "课怎么开头",
+        "开场没意思",
+        "导入和内容脱节",
+        "学生进不了状态",
+        "怎么设计导入",
+        "开场几分钟",
+        "情境导入",
+        "吸引学生注意"
+      ],
+      "nextToolIds": [
+        "P09",
+        "C01",
+        "C03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P09",
+            "C03",
+            "C01"
+          ],
+          "query": "帮我设计一个能迅速抓住学生注意力的课堂开场",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P09",
+            "C01",
+            "C02"
+          ],
+          "query": "每次上课开头都干巴巴的，整几个有意思的开场",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "P09",
+            "C01"
+          ],
+          "query": "学生刚上完体育课回来散得很，得想办法把心收回来",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "C02",
+            "C01"
+          ],
+          "query": "这节课要讲的核心概念确定了，就是不知道怎么自然引出来",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P09",
+            "C01",
+            "P06"
+          ],
+          "query": "怎么设计一个不落俗套又紧扣内容的课堂导入",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P02",
+            "C02",
+            "P09"
+          ],
+          "query": "导入环节总跟正课接不上，学生一开场就出戏",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P09",
+            "C01",
+            "P06"
+          ],
+          "query": "课前dǎorù怎么弄，要和这节课内容贴的",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C01",
+            "C02",
+            "P09"
+          ],
+          "query": "这课导入帮我设计下，后面要追问的问题链也连上",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P09",
+        "P06",
+        "C01",
+        "C02",
+        "C03",
+        "P03"
+      ]
+    }
+  ]
+}

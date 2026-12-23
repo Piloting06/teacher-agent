@@ -1,0 +1,40 @@
+# ===== 密钥与环境变量（严禁提交）=====
+.env
+.env.*
+!.env.example
+
+# ===== 依赖 =====
+node_modules/
+.pnpm-store/
+
+# ===== 构建产物 =====
+dist/
+build/
+*.tsbuildinfo
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ===== AI 工具运行状态（本机会话产物，不属于项目源码）=====
+.mimosa/
+.video_agent/
+
+# ===== 测试运行截图 / 中间产物 =====
+prototype/qa/
+
+# ===== 编辑器与系统文件 =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== 日志 =====
+*.log
+npm-debug.log*
+pnpm-debug.log*

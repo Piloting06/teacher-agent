@@ -1,0 +1,472 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "审题助手",
+        "读题器",
+        "看题神器",
+        "读题拆条件",
+        "审题小帮手",
+        "题目条件拆解",
+        "审题帮手"
+      ],
+      "concepts": [
+        "审题",
+        "读题",
+        "题目条件",
+        "任务词",
+        "隐含信息",
+        "解题起点"
+      ],
+      "id": "S01",
+      "intentPhrases": [
+        "学生总漏条件",
+        "读题看走眼",
+        "审题不规范",
+        "题目条件看不全",
+        "不知道题目在问啥",
+        "学生读题马虎",
+        "揪出题目隐藏信息",
+        "任务词没圈出来"
+      ],
+      "nextToolIds": [
+        "S02",
+        "S03"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S02",
+            "S03"
+          ],
+          "query": "我想让学生一眼看清题里有哪些条件和要求",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S02",
+            "S04"
+          ],
+          "query": "这帮娃老看漏条件，审题咋整一下啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S02",
+            "C08"
+          ],
+          "query": "数学应用题一变长，一半学生就开始乱抄数字，得练练审题",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "S04"
+          ],
+          "query": "手里这页练习册，想标出每道题的关键条件和坑",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "S02"
+          ],
+          "query": "学生做题总漏掉那些藏着的前提条件",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "C08"
+          ],
+          "query": "最烦的是学生不是不会，而是题目没看清楚就开始算",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S02",
+            "S04"
+          ],
+          "query": "审tí不细心的娃怎么练，老是看错要求",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S02",
+            "S03"
+          ],
+          "query": "先帮学生拆清审题要点，再给出解题思路和得分写法",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S02",
+        "S03",
+        "S04",
+        "H07",
+        "C08",
+        "S06"
+      ]
+    },
+    {
+      "aliases": [
+        "解题引导",
+        "分步提示器",
+        "解题搭梯子",
+        "解题脚手架",
+        "一步步解题",
+        "带学生分步做",
+        "解题思路引导",
+        "解题提示帮手"
+      ],
+      "concepts": [
+        "解题步骤",
+        "分步引导",
+        "脚手架",
+        "解题思路",
+        "提示节点",
+        "起步点"
+      ],
+      "id": "S02",
+      "intentPhrases": [
+        "学生卡住不会动笔",
+        "不知道第一步怎么写",
+        "解题没思路",
+        "一步一步带着做",
+        "解题半路卡壳",
+        "提示性讲解",
+        "给点解题台阶",
+        "学生不会下笔"
+      ],
+      "nextToolIds": [
+        "S03",
+        "S05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S01",
+            "S03"
+          ],
+          "query": "给一道题拆成一步步的提示，让学生跟着想到答案",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "S04"
+          ],
+          "query": "这题娃看了半天不动笔，咋带着他一步步往下走",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S01",
+            "C02"
+          ],
+          "query": "辅导时学生说会做但一上手就愣住，我想要几个台阶递给他",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S01",
+            "S03"
+          ],
+          "query": "手上这道几何大题，想分成几段给学生铺路",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "S05"
+          ],
+          "query": "学生每次都卡在第二问，得给他搭个梯子",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S05",
+            "C02"
+          ],
+          "query": "头疼的是直接讲完学生下次还是不会自己起步",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S03",
+            "S01"
+          ],
+          "query": "step by step带娃做題的提示怎么设",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S03",
+            "S05"
+          ],
+          "query": "先把这道题的步骤拆开引导，再列出得分点和同类变式练",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "C02"
+      ]
+    },
+    {
+      "aliases": [
+        "得分点拆解",
+        "采分点拆解",
+        "答题踩分器",
+        "答题得分帮手",
+        "怎么写才能得分",
+        "得分拆解",
+        "主观题得分拆分",
+        "规范答题"
+      ],
+      "concepts": [
+        "得分点",
+        "采分点",
+        "规范表达",
+        "主观题",
+        "扣分点",
+        "答题格式"
+      ],
+      "id": "S03",
+      "intentPhrases": [
+        "答案怎么写才拿分",
+        "踩不到采分点",
+        "大题老丢分",
+        "写得太随意不得分",
+        "表述不规范扣分",
+        "主观题怎么写全",
+        "答题步骤分丢了",
+        "答到要点才给分"
+      ],
+      "nextToolIds": [
+        "E07",
+        "S10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E07",
+            "S02"
+          ],
+          "query": "把这道大题的每个给分点都标出来，告诉学生每步该怎么表述",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "H07"
+          ],
+          "query": "娃答案写一大坨一分没拿，踩分点到底在哪儿啊",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "E07"
+          ],
+          "query": "月考主观题丢分最多，学生说自己都会就是写不全，得教他怎么写",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E07",
+            "S01"
+          ],
+          "query": "对着这张参考答案，想拆成能让学生照着写的踩分清单",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S04",
+            "S10"
+          ],
+          "query": "大题表述不规范老是扣分，怎么练答题格式",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S10",
+            "H07"
+          ],
+          "query": "最难受的是学生明明会做，因为没写关键词白白丢分",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "E07",
+            "S04"
+          ],
+          "query": "这道主观题的采粉点怎么给学僧列清楚",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "E07",
+            "S10"
+          ],
+          "query": "先拆出这题的得分点和表述要求，再配上标准答案和考前提醒",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S01",
+        "S02",
+        "S04",
+        "E07",
+        "H07",
+        "S10"
+      ]
+    },
+    {
+      "aliases": [
+        "错因判断",
+        "错在哪分析",
+        "错题归因",
+        "错因诊断",
+        "为啥做错",
+        "找错因",
+        "单题错因",
+        "错因分类"
+      ],
+      "concepts": [
+        "错因",
+        "归因",
+        "知识盲点",
+        "审题失误",
+        "计算",
+        "解题方法"
+      ],
+      "id": "S04",
+      "intentPhrases": [
+        "这道题为啥做错",
+        "错因怎么判断",
+        "不知道为什么错",
+        "知识漏洞还是粗心",
+        "错题归因分析",
+        "算错还是不会",
+        "错在哪一环",
+        "失分原因"
+      ],
+      "nextToolIds": [
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S01",
+            "S03"
+          ],
+          "query": "告诉我这道题学生是概念没懂、算错了，还是题目没看清",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S02",
+            "S06"
+          ],
+          "query": "这娃又错，到底是粗心还是真没学会，帮我瞅瞅",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "H07",
+            "S03"
+          ],
+          "query": "讲评时学生问我哪里错了，我一时说不出准确原因，想给个清楚说法",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S02",
+            "S06"
+          ],
+          "query": "对着这道错题和他写的解答，分析下到底卡在哪一步",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S01",
+            "S07"
+          ],
+          "query": "同一类题反复错，得搞清是审题问题还是方法没掌握",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S07",
+            "H06"
+          ],
+          "query": "看着红叉叉却讲不出学生错在哪个环节，越改越没方向",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "S01",
+            "S05"
+          ],
+          "query": "这道题错引帮我分析下，是计算错还是真不会",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "S05",
+            "S06"
+          ],
+          "query": "先判断这道题的错因，再出几道同类变式让他练，并汇总到他个人诊断",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S07",
+        "H06"
+      ]
+    }
+  ]
+}

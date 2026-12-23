@@ -1,0 +1,509 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "活动设计",
+        "学生活动方案",
+        "探究活动",
+        "合作任务设计",
+        "课堂活动安排",
+        "让学生动起来",
+        "教学活动策划"
+      ],
+      "concepts": [
+        "学生活动",
+        "合作探究",
+        "任务驱动",
+        "分组讨论",
+        "课堂参与",
+        "探究式学习"
+      ],
+      "id": "P09",
+      "intentPhrases": [
+        "学生不动",
+        "课堂全靠我讲",
+        "想让学生参与",
+        "活动太单一",
+        "分组任务怎么设计",
+        "探究步骤",
+        "课堂互动不起来",
+        "学生主导"
+      ],
+      "nextToolIds": [
+        "C04",
+        "C09",
+        "C07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "P08",
+            "C05"
+          ],
+          "query": "给这节课设计几个学生参与的活动环节",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "P06",
+            "C09"
+          ],
+          "query": "课堂老是我在讲，帮我弄几个让学生动起来的任务",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C04",
+            "C03",
+            "C09",
+            "R01"
+          ],
+          "query": "今天公开课评委要看学生探究，我还没想好活动怎么组织",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "C03",
+            "C04"
+          ],
+          "query": "教案写好了但全是讲授环节，帮我补几个学生活动",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C04",
+            "C03",
+            "P06"
+          ],
+          "query": "帮我把这节设计成小组探究的形式",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "C09",
+            "P08"
+          ],
+          "query": "上课就是我一讲到底，学生听着听着就走神了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C03",
+            "C04",
+            "P06"
+          ],
+          "query": "求一个学生activity设计的思路，最好能动手探究",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C09",
+            "C07",
+            "C03",
+            "C04"
+          ],
+          "query": "先设计几个学生活动，再排一下时间节奏，最后配随堂检测",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P06",
+        "C03",
+        "C04",
+        "P08",
+        "P07",
+        "C05"
+      ]
+    },
+    {
+      "aliases": [
+        "板书设计",
+        "黑板布局",
+        "板书框架",
+        "板书规划",
+        "板书结构图",
+        "黑板排版",
+        "写板书顺序"
+      ],
+      "concepts": [
+        "板书结构",
+        "书写顺序",
+        "黑板分区",
+        "关键词",
+        "重难点呈现",
+        "提纲式板书",
+        "图文板书"
+      ],
+      "id": "P10",
+      "intentPhrases": [
+        "板书太乱",
+        "黑板写不下",
+        "不知道板书怎么排",
+        "板书没重点",
+        "临时想板书",
+        "黑板分区",
+        "写板书没顺序",
+        "板书结构不清"
+      ],
+      "nextToolIds": [
+        "D04",
+        "P06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "P05",
+            "D05",
+            "P02"
+          ],
+          "query": "帮我规划这节课的板书布局和书写顺序",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "P05",
+            "P06"
+          ],
+          "query": "板书每次都临场发挥，今天帮我提前整一份",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "D04",
+            "D05",
+            "P06"
+          ],
+          "query": "明天公开课要规范板书，我老是写着写着就乱套",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "P06",
+            "D05"
+          ],
+          "query": "教案的重难点定好了，帮我把板书框架排出来",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "D05",
+            "D04"
+          ],
+          "query": "帮我把这节的重点词和板书结构画出来",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P05",
+            "D05",
+            "P02"
+          ],
+          "query": "黑板上字越写越乱，学生根本看不出哪里是重点",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "D04",
+            "D05",
+            "P05"
+          ],
+          "query": "板书layout怎么分区比较清楚",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D04",
+            "P06",
+            "D05"
+          ],
+          "query": "先把板书框架设计好，再把配套的课件也排出来",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "D04",
+        "P05",
+        "D05",
+        "P06",
+        "P02"
+      ]
+    },
+    {
+      "aliases": [
+        "提问设计",
+        "课堂提问",
+        "分层提问",
+        "问题设计",
+        "追问设计",
+        "高阶提问",
+        "提问梯度"
+      ],
+      "concepts": [
+        "分层提问",
+        "高阶问题",
+        "追问",
+        "预期回答",
+        "认知层级",
+        "问题链",
+        "课堂提问"
+      ],
+      "id": "C01",
+      "intentPhrases": [
+        "提问太浅",
+        "学生只会答是或不是",
+        "问题停在记忆",
+        "不会追问",
+        "提问没层次",
+        "想问有深度的问题",
+        "预设答案",
+        "高阶问题不会设计"
+      ],
+      "nextToolIds": [
+        "C02",
+        "C07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C02",
+            "C07",
+            "P06",
+            "P05"
+          ],
+          "query": "帮我把这节课的提问分层设计一下",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C02",
+            "C07",
+            "P05"
+          ],
+          "query": "我提问老是停留在记得吗，帮我整点有深度的问题",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C02",
+            "C10",
+            "P06"
+          ],
+          "query": "公开课上学生回答特别简短，我觉得是问题没问好",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "C02",
+            "C07"
+          ],
+          "query": "教案的目标定了，帮我配一组分层问题和追问",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C02",
+            "P05",
+            "P06"
+          ],
+          "query": "帮我把这节核心问题设计成有梯度的",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C02",
+            "C07",
+            "C10"
+          ],
+          "query": "课堂问的全是会不会对不对，学生都不愿答",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C02",
+            "P06"
+          ],
+          "query": "帮我弄个提问design，能追着往下问那种",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C07",
+            "C02",
+            "P06"
+          ],
+          "query": "先设计分层提问，再配随堂检测看看学生掌握没",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "C02",
+        "C07",
+        "P06",
+        "C10",
+        "P05"
+      ]
+    },
+    {
+      "aliases": [
+        "问题链",
+        "启发式提问",
+        "引导提问",
+        "连环问题",
+        "问题串",
+        "思维路径设计",
+        "步步引导"
+      ],
+      "concepts": [
+        "启发式",
+        "问题链",
+        "思维路径",
+        "提示节点",
+        "连续追问",
+        "引导式",
+        "步步递进"
+      ],
+      "id": "C02",
+      "intentPhrases": [
+        "学生得不出结论",
+        "不会一步步引导",
+        "问题之间没衔接",
+        "学生卡住了",
+        "想让学生自己想出来",
+        "引导路径",
+        "问题串怎么设计",
+        "提示给早了"
+      ],
+      "nextToolIds": [
+        "C01",
+        "C07"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "P09",
+            "S02",
+            "P06"
+          ],
+          "query": "帮我设计一条引导学生自己得出结论的问题链",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "S02",
+            "P09"
+          ],
+          "query": "学生老要我直接给答案，帮我弄几个能带着一步步想的问题",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "C10",
+            "P02"
+          ],
+          "query": "讲到核心概念学生一脸茫然，我不知道怎么把思路引过去",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "P06",
+            "P02"
+          ],
+          "query": "教案核心问题定了一个，但要拆成一串引导才行",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "P09",
+            "S02"
+          ],
+          "query": "帮我把这个难点设计成启发式问题串",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "C10",
+            "P06"
+          ],
+          "query": "问题是问了，但学生还是答不上，感觉问题之间断了",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C01",
+            "P09"
+          ],
+          "query": "求一个启发式question chain的思路",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "C01",
+            "C07",
+            "P06"
+          ],
+          "query": "先设计这条思维路径上的引导问题，再补分层提问覆盖全班",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "C01",
+        "P09",
+        "S02",
+        "P06",
+        "C10",
+        "P02"
+      ]
+    }
+  ]
+}

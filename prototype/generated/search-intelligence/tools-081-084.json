@@ -1,0 +1,506 @@
+{
+  "profiles": [
+    {
+      "aliases": [
+        "说课稿",
+        "说课逐字稿",
+        "说课讲稿",
+        "说课稿子",
+        "说课怎么讲",
+        "说课流程",
+        "说课答辩稿"
+      ],
+      "concepts": [
+        "说课",
+        "教学设计",
+        "教材分析",
+        "学情分析",
+        "教学目标",
+        "教法",
+        "教学过程",
+        "教学反思"
+      ],
+      "id": "R01",
+      "intentPhrases": [
+        "参加说课比赛",
+        "教案不会说课",
+        "说课没有逻辑",
+        "要在组里说课",
+        "评职称说课",
+        "不会讲设计意图",
+        "说课超时",
+        "把教案转成说课",
+        "说课逐字稿",
+        "说课答辩"
+      ],
+      "nextToolIds": [
+        "D04",
+        "R04",
+        "R05",
+        "P10"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05",
+            "R05"
+          ],
+          "query": "帮我整理一份十分钟的教学设计说明稿，把目标教法流程都讲清楚",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P02",
+            "P03"
+          ],
+          "query": "下周要在组里说课，稿子还没写，帮我整一份",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "R10",
+            "P02"
+          ],
+          "query": "新教师评比上台要讲设计意图，教案有了但开不了口",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P02",
+            "R05"
+          ],
+          "query": "这份教案怎么变成能在评委面前讲出来的稿子",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P03",
+            "P05",
+            "R05"
+          ],
+          "query": "怎么说教学设计才不干巴巴，能让评委听进去",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "C09",
+            "P06",
+            "R04"
+          ],
+          "query": "一说课就紧张忘词，逻辑全乱，时间还老超",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "P06",
+            "P03",
+            "P10"
+          ],
+          "query": "说客稿怎么列大纲，速回",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "D04",
+            "P10",
+            "P06"
+          ],
+          "query": "帮我把教案转成说课稿，顺便出一个配套课件和板书设计",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "P06",
+        "P02",
+        "P04",
+        "P03",
+        "P10",
+        "R05",
+        "R04"
+      ]
+    },
+    {
+      "aliases": [
+        "听课记录",
+        "听课笔记",
+        "听课本",
+        "课堂观察记录",
+        "听课记录表",
+        "听评课记录",
+        "听课要点"
+      ],
+      "concepts": [
+        "课堂观察",
+        "听课记录",
+        "教学环节",
+        "时间线",
+        "课堂亮点",
+        "教学证据",
+        "听评课"
+      ],
+      "id": "R02",
+      "intentPhrases": [
+        "听课记了一堆乱的",
+        "听课笔记没条理",
+        "课堂观察记录散",
+        "要交听课记录表",
+        "听完课不会整理",
+        "听课抓不住重点",
+        "想把听课笔记理清",
+        "一节课听下来乱",
+        "听课后要评课",
+        "听课要点提炼"
+      ],
+      "nextToolIds": [
+        "R03",
+        "R04"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R04",
+            "R05"
+          ],
+          "query": "帮我把这节听课记的零散内容整理成有条理的时间线",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R05"
+          ],
+          "query": "听完课笔记本上乱七八糟，帮我捋一下",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R04"
+          ],
+          "query": "今天去听师傅一节课，随手记了一堆，回头找不到重点",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R04",
+            "R06"
+          ],
+          "query": "这份听课记录怎么提炼出亮点和问题",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R05"
+          ],
+          "query": "一节课听下来记了很多，不知道怎么归类找重点",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R04",
+            "R05"
+          ],
+          "query": "每次听课记完就丢，啥也没沉淀下来",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R04"
+          ],
+          "query": "听课笔纪太乱了，怎么捋成要点",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R03",
+            "R04",
+            "R05"
+          ],
+          "query": "先把听课笔记整理清楚，再帮我想想评课时怎么说",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "O06"
+      ]
+    },
+    {
+      "aliases": [
+        "评课建议",
+        "评课稿",
+        "评课意见",
+        "评课发言稿",
+        "评课提纲",
+        "评课怎么说",
+        "听评课建议"
+      ],
+      "concepts": [
+        "评课",
+        "教学评价",
+        "课堂优点",
+        "教学改进",
+        "评价证据",
+        "教研评议",
+        "评课建议"
+      ],
+      "id": "R03",
+      "intentPhrases": [
+        "不知道评课说什么",
+        "评课只能说好话",
+        "评课太空泛",
+        "想评课有理有据",
+        "评课提不出建议",
+        "帮我组织评课语言",
+        "评课怕得罪人",
+        "评课发言没开头",
+        "给同事评课没底气",
+        "评课要说优缺点"
+      ],
+      "nextToolIds": [
+        "R04",
+        "R05"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R04",
+            "R05"
+          ],
+          "query": "帮我给这节课写一段有理有据的评价，优点问题和建议都说到",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R04"
+          ],
+          "query": "明天要评课，怕说得太虚，帮我整几句实在的",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R04",
+            "R06"
+          ],
+          "query": "组里公开课评课轮流发言，我总说不出具体问题",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R04"
+          ],
+          "query": "根据这份听课记录，帮我写一段评课发言",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R05"
+          ],
+          "query": "评课怎么说才能既肯定优点又提改进",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R04",
+            "R07"
+          ],
+          "query": "一到评课就只会说很好很好，像走过场",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R04"
+          ],
+          "query": "评棵意见怎么说才专业不空",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "R02",
+            "R04",
+            "R05"
+          ],
+          "query": "先写好评课发言，再帮我整理这节课能改进的磨课方向",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R02",
+        "R04",
+        "R05",
+        "R06",
+        "R07"
+      ]
+    },
+    {
+      "aliases": [
+        "磨课诊断",
+        "磨课找问题",
+        "磨课方向",
+        "磨课改进点",
+        "磨课记录",
+        "试讲诊断",
+        "磨课提纲"
+      ],
+      "concepts": [
+        "磨课",
+        "试讲",
+        "教学诊断",
+        "改进假设",
+        "观察点",
+        "优化方向",
+        "反思迭代"
+      ],
+      "id": "R04",
+      "intentPhrases": [
+        "磨了好几轮没方向",
+        "反复试讲没头绪",
+        "磨课找不出问题",
+        "试讲不知道优化哪",
+        "磨课定下一轮重点",
+        "帮我诊断这节课",
+        "磨课越改越乱",
+        "试讲效果不稳定",
+        "磨课看不到进步",
+        "想定磨课改进方案"
+      ],
+      "nextToolIds": [
+        "R05",
+        "P06"
+      ],
+      "queries": [
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R03",
+            "R05"
+          ],
+          "query": "帮我找出这节课反复磨却没解决的核心问题，定个改进方向",
+          "style": "direct_result"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R05",
+            "P06"
+          ],
+          "query": "这课磨了三遍还是不顺，帮我想想到底卡在哪",
+          "style": "colloquial"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R05",
+            "R07"
+          ],
+          "query": "组里一起磨课，每轮评完改一点，越改越没方向",
+          "style": "situation"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R03",
+            "R05"
+          ],
+          "query": "这几轮试讲记录摆一起，帮我看出卡在哪一环",
+          "style": "material_start"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R05",
+            "C09"
+          ],
+          "query": "磨了好几轮，怎么定下一轮重点改什么",
+          "style": "missing_context"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R03",
+            "R05",
+            "R02"
+          ],
+          "query": "磨课磨到怀疑自己，改来改去说不清进步没",
+          "style": "negative_pain"
+        },
+        {
+          "expectedMode": "direct",
+          "expectedRelatedIds": [
+            "R02",
+            "R03",
+            "P06"
+          ],
+          "query": "墨课老卡壳，试讲几轮还是不顺",
+          "style": "typo_or_abbreviation"
+        },
+        {
+          "expectedMode": "workflow",
+          "expectedRelatedIds": [
+            "P06",
+            "R05",
+            "R03"
+          ],
+          "query": "先诊断这节课的磨课问题，再帮我改一版新教案写反思",
+          "style": "combined_followup"
+        }
+      ],
+      "relatedToolIds": [
+        "R02",
+        "R03",
+        "R05",
+        "P06",
+        "C09",
+        "R07"
+      ]
+    }
+  ]
+}
